@@ -86,6 +86,9 @@
 - https://heso73.github.io/pa-a-pa/modeles-gratuits.html
 
 ## Guides (English)
+- https://heso73.github.io/pa-a-pa/world/malaysia/guides/sst-registration-threshold-malaysia/
+- https://heso73.github.io/pa-a-pa/world/united-arab-emirates/guides/vat-registration-threshold-uae/
+- https://heso73.github.io/pa-a-pa/world/ghana/guides/vat-registration-threshold-ghana/
 - https://heso73.github.io/pa-a-pa/world/india/guides/gst-registration-threshold-india/
 - https://heso73.github.io/pa-a-pa/world/kenya/guides/vat-registration-threshold-kenya/
 - https://heso73.github.io/pa-a-pa/world/singapore/guides/gst-registration-threshold-singapore/
