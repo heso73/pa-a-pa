@@ -86,6 +86,7 @@
 - https://heso73.github.io/pa-a-pa/modeles-gratuits.html
 
 ## Guides (English)
+- https://heso73.github.io/pa-a-pa/world/tools/sales-tracker/
 - https://heso73.github.io/pa-a-pa/world/tools/launch-checklist/
 - https://heso73.github.io/pa-a-pa/world/tools/break-even-calculator/
 - https://heso73.github.io/pa-a-pa/world/compare/
