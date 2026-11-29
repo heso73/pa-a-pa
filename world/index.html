@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061440">
+<title>Pa a Pa World: business tax guides by country</title>
+<meta name="description" content="Free guides to the thresholds that matter for a small business, country by country: VAT and GST registration limits, deadlines and calculators, with links to the official tax authorities.">
+<link rel="canonical" href="https://heso73.github.io/pa-a-pa/world/">
+<meta name="robots" content="index,follow,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pa a Pa World">
+<meta property="og:title" content="Pa a Pa World: business tax guides by country">
+<meta property="og:description" content="Free guides to the thresholds that matter for a small business, country by country: VAT and GST registration limits, deadlines and calculators, with links to the official tax authorities.">
+<meta property="og:url" content="https://heso73.github.io/pa-a-pa/world/">
+<meta property="og:image" content="https://heso73.github.io/pa-a-pa/caribbean/icons/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="../caribbean/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../caribbean/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7FC; --surface:#FFFFFF; --ink:#0B1B3A; --muted:#51628A; --line:#D6E0EE;
+  --lagon:#0B4FA0; --lagon-soft:#E6EFFB; --madras:#22B8CF; --coral:#C8453A; --leaf:#2F8F5B; --amber-soft:#FFF3D6; --amber-soft:#FFF3D6;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#060F26; --surface:#0D1B3D; --ink:#E8EEF9; --muted:#9FB0CF; --line:#1E2F57; --lagon:#6BAEF5; --lagon-soft:#122552; --madras:#5CD3E6; --coral:#F0786C; --leaf:#6CCB92; --amber-soft:#3A2F14; }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{background:linear-gradient(135deg,#061440 0%,#0A3585 60%,#0B5EA8 100%);color:#F4F7FC}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--serif);font-size:1.35rem;color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--lagon);color:#fff;font:600 1rem var(--sans);text-decoration:none;padding:12px 22px;border-radius:999px}
+.btn.small{padding:8px 16px;font-size:.95rem}
+.btn.ghost{background:none;color:var(--lagon);border:1.5px solid var(--lagon)}
+@media (prefers-color-scheme:dark){.btn{color:#06122B}}
+.top .btn{background:#F5B83D;color:#0B1B3A}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:32px 0 16px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.25;margin:40px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:1.15rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.box ul{margin:0;padding-left:1.2em}
+.box li{margin:6px 0}
+.formula{background:var(--lagon-soft);border-radius:16px;padding:16px 20px;font-weight:600;font-size:1.1rem;margin:16px 0}
+p.small{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:1rem;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--lagon-soft);border-bottom:0}
+.scrollx{overflow-x:auto}
+.cta{background:var(--lagon-soft);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin:36px 0;text-align:center}
+.cta p{margin:0 0 14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 2px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--muted);font-size:.92rem}
+a{color:var(--lagon)}
+
+.related{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:30px 0}.related ul{margin:8px 0 0;padding-left:1.2em}.related li{margin:6px 0}.crumbs{font-size:.92rem;color:var(--muted);margin:22px 0 0}.crumbs a{color:var(--muted)}
+.calc label{display:block;font-weight:600;margin:12px 0 6px}
+.calc input[type=number],.calc select{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.calc .chk{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-weight:400}
+.calc .chk input{margin-top:6px}
+#res{margin-top:16px;border-radius:12px;padding:14px 16px;background:var(--lagon-soft);font-weight:600}
+#res.warn{background:var(--amber-soft)}
+.cl{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cl li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.cl a{font-weight:600;text-decoration:none;font-size:1.08rem}
+.cl p{margin:4px 0 0;color:var(--muted);font-size:.98rem}
+.three{display:grid;gap:12px;margin:18px 0}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://heso73.github.io/pa-a-pa/world/#page", "name": "Pa a Pa World: business tax guides by country", "description": "Free guides to the thresholds that matter for a small business, country by country: VAT and GST registration limits, deadlines and calculators, with links to the official tax authorities.", "url": "https://heso73.github.io/pa-a-pa/world/", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Pa a Pa", "url": "https://heso73.github.io/pa-a-pa/"}}, {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Australia: GST registration threshold in Australia 2026", "url": "https://heso73.github.io/pa-a-pa/world/australia/guides/gst-registration-threshold-australia/"}, {"@type": "ListItem", "position": 2, "name": "Canada: GST/HST small supplier threshold in Canada 2026", "url": "https://heso73.github.io/pa-a-pa/world/canada/guides/gst-hst-small-supplier-threshold-canada/"}, {"@type": "ListItem", "position": 3, "name": "India: GST registration threshold in India 2026", "url": "https://heso73.github.io/pa-a-pa/world/india/guides/gst-registration-threshold-india/"}, {"@type": "ListItem", "position": 4, "name": "Ireland: VAT registration thresholds in Ireland 2026", "url": "https://heso73.github.io/pa-a-pa/world/ireland/guides/vat-registration-threshold-ireland/"}, {"@type": "ListItem", "position": 5, "name": "Kenya: VAT registration threshold in Kenya 2026", "url": "https://heso73.github.io/pa-a-pa/world/kenya/guides/vat-registration-threshold-kenya/"}, {"@type": "ListItem", "position": 6, "name": "New Zealand: GST registration threshold in New Zealand 2026", "url": "https://heso73.github.io/pa-a-pa/world/new-zealand/guides/gst-registration-threshold-new-zealand/"}, {"@type": "ListItem", "position": 7, "name": "Philippines: VAT threshold and 8% income tax option in the Philippines", "url": "https://heso73.github.io/pa-a-pa/world/philippines/guides/vat-threshold-8-percent-tax-philippines/"}, {"@type": "ListItem", "position": 8, "name": "Singapore: GST registration threshold in Singapore 2026", "url": "https://heso73.github.io/pa-a-pa/world/singapore/guides/gst-registration-threshold-singapore/"}, {"@type": "ListItem", "position": 9, "name": "South Africa: VAT registration threshold in South Africa 2026", "url": "https://heso73.github.io/pa-a-pa/world/south-africa/guides/vat-registration-threshold-south-africa/"}, {"@type": "ListItem", "position": 10, "name": "United Kingdom: VAT registration threshold in the UK 2026", "url": "https://heso73.github.io/pa-a-pa/world/united-kingdom/guides/vat-registration-threshold-uk/"}, {"@type": "ListItem", "position": 11, "name": "United States: Self-employment tax in the US: the $400 threshold and 15.3% rate", "url": "https://heso73.github.io/pa-a-pa/world/united-states/guides/self-employment-tax-threshold-us/"}]}]}</script>
+<script src="../stats.js" defer></script>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="./">Pa a Pa World</a>
+<a class="btn small" href="../">Pa a Pa (français)</a>
+</div>
+</header>
+<main class="wrap">
+<h1>Pa a Pa World</h1>
+<p class="lead">Free guides to the tax limits that matter when you start a business: when you must register for VAT or GST, how long you have, and what it costs. One page per country, a calculator on each, and links to the official tax authority.</p>
+<h2>Guides by country</h2>
+<ul class="cl">
+<li><a href="australia/guides/gst-registration-threshold-australia/">Australia: GST registration threshold in Australia 2026</a><p>Register when your GST turnover is $75,000 or more ($150,000 for non-profit organisations).</p></li>
+<li><a href="canada/guides/gst-hst-small-supplier-threshold-canada/">Canada: GST/HST small supplier threshold in Canada 2026</a><p>You are a small supplier if your taxable revenue is $30,000 or less in any single calendar quarter and over the last four consecutive calendar quarters.</p></li>
+<li><a href="india/guides/gst-registration-threshold-india/">India: GST registration threshold in India 2026</a><p>Goods: register when turnover exceeds ₹40 lakh a year. Services: ₹20 lakh.</p></li>
+<li><a href="ireland/guides/vat-registration-threshold-ireland/">Ireland: VAT registration thresholds in Ireland 2026</a><p>Services only: register when annual turnover exceeds €42,500.</p></li>
+<li><a href="kenya/guides/vat-registration-threshold-kenya/">Kenya: VAT registration threshold in Kenya 2026</a><p>Register for VAT if you supply, or expect to supply, taxable goods and services worth KES 5 million or more in a year.</p></li>
+<li><a href="new-zealand/guides/gst-registration-threshold-new-zealand/">New Zealand: GST registration threshold in New Zealand 2026</a><p>Register if you carry out a taxable activity and your turnover was $60,000 or more in the last 12 months, or will be in the next 12 months.</p></li>
+<li><a href="philippines/guides/vat-threshold-8-percent-tax-philippines/">Philippines: VAT threshold and 8% income tax option in the Philippines</a><p>VAT threshold: ₱3,000,000 in gross sales or receipts. Below it you are exempt from VAT but liable to percentage tax.</p></li>
+<li><a href="singapore/guides/gst-registration-threshold-singapore/">Singapore: GST registration threshold in Singapore 2026</a><p>Register if your taxable turnover for the calendar year (1 Jan to 31 Dec) exceeds S$1 million.</p></li>
+<li><a href="south-africa/guides/vat-registration-threshold-south-africa/">South Africa: VAT registration threshold in South Africa 2026</a><p>Compulsory registration threshold: R2.3 million (was R1 million), from 1 April 2026.</p></li>
+<li><a href="united-kingdom/guides/vat-registration-threshold-uk/">United Kingdom: VAT registration threshold in the UK 2026</a><p>You must register if your taxable turnover for the last 12 months goes over £90,000.</p></li>
+<li><a href="united-states/guides/self-employment-tax-threshold-us/">United States: Self-employment tax in the US: the $400 threshold and 15.3% rate</a><p>You must pay self-employment tax and file Schedule SE (Form 1040) if your net earnings from self-employment were $400 or more.</p></li>
+</ul>
+<p class="small">Figures checked on 29 November 2026 against the official sources linked on each page. Confirm the current amount with the tax authority before you decide.</p>
+<h2>Other Pa a Pa sites</h2>
+<ul class="cl">
+<li><a href="../">Pa a Pa : France et Outre-mer</a><p>L'outil gratuit pour tester un projet d'entreprise, en français.</p></li>
+<li><a href="../caribbean/">Pa a Pa Caribbean</a><p>The free business test for 29 Caribbean countries and territories, in English, Spanish, French and Dutch.</p></li>
+</ul>
+</main>
+<footer>
+<div class="wrap">
+<p>Pa a Pa World : free business tax guides, no sign-up. Figures are planning estimates, not accounting, tax or legal advice.</p>
+<p><a href="../">Pa a Pa (français)</a> · <a href="../caribbean/">Pa a Pa Caribbean</a> · <a href="../confidentialite.html">Privacy</a></p>
+</div>
+</footer>
+</body>
+</html>

@@ -86,17 +86,17 @@
 - https://heso73.github.io/pa-a-pa/modeles-gratuits.html
 
 ## Guides (English)
-- https://heso73.github.io/pa-a-pa/kenya/guides/vat-registration-threshold-kenya/
-- https://heso73.github.io/pa-a-pa/singapore/guides/gst-registration-threshold-singapore/
-- https://heso73.github.io/pa-a-pa/south-africa/guides/vat-registration-threshold-south-africa/
-- https://heso73.github.io/pa-a-pa/new-zealand/guides/gst-registration-threshold-new-zealand/
-- https://heso73.github.io/pa-a-pa/ireland/guides/vat-registration-threshold-ireland/
-- https://heso73.github.io/pa-a-pa/united-states/guides/self-employment-tax-threshold-us/
-- https://heso73.github.io/pa-a-pa/philippines/guides/vat-threshold-8-percent-tax-philippines/
-- https://heso73.github.io/pa-a-pa/australia/guides/gst-registration-threshold-australia/
-- https://heso73.github.io/pa-a-pa/canada/guides/gst-hst-small-supplier-threshold-canada/
-- https://heso73.github.io/pa-a-pa/united-kingdom/guides/vat-registration-threshold-uk/
-- https://heso73.github.io/pa-a-pa/india/guides/gst-registration-threshold-india/
+- https://heso73.github.io/pa-a-pa/world/india/guides/gst-registration-threshold-india/
+- https://heso73.github.io/pa-a-pa/world/kenya/guides/vat-registration-threshold-kenya/
+- https://heso73.github.io/pa-a-pa/world/singapore/guides/gst-registration-threshold-singapore/
+- https://heso73.github.io/pa-a-pa/world/south-africa/guides/vat-registration-threshold-south-africa/
+- https://heso73.github.io/pa-a-pa/world/new-zealand/guides/gst-registration-threshold-new-zealand/
+- https://heso73.github.io/pa-a-pa/world/ireland/guides/vat-registration-threshold-ireland/
+- https://heso73.github.io/pa-a-pa/world/united-states/guides/self-employment-tax-threshold-us/
+- https://heso73.github.io/pa-a-pa/world/philippines/guides/vat-threshold-8-percent-tax-philippines/
+- https://heso73.github.io/pa-a-pa/world/australia/guides/gst-registration-threshold-australia/
+- https://heso73.github.io/pa-a-pa/world/canada/guides/gst-hst-small-supplier-threshold-canada/
+- https://heso73.github.io/pa-a-pa/world/united-kingdom/guides/vat-registration-threshold-uk/
 - https://heso73.github.io/pa-a-pa/caribbean/guides/why-small-businesses-fail/
 - https://heso73.github.io/pa-a-pa/caribbean/guides/how-to-start-a-business-in-the-caribbean/
 - https://heso73.github.io/pa-a-pa/caribbean/guides/fixed-costs-vs-variable-costs/
