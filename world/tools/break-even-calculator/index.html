@@ -85,7 +85,7 @@ a{color:var(--lagon)}
 <main class="wrap">
 <p class="crumbs"><a href="../../">Pa a Pa World</a> › Break-even calculator</p>
 <h1>Break-even calculator</h1>
-<p class="lead">How much do you need to sell each month just to cover your costs? Fill in four numbers, in any currency. It works the same in every country.</p>
+<p class="lead">How much do you need to sell each month just to cover your costs? Fill in your costs, your price and the pay you need, in any currency. It works the same in every country.</p>
 <div class="box calc">
 <label for="cur">Currency (optional)</label>
 <select id="cur"><option value="">No symbol</option><option value="$">$ US dollar</option><option value="€">€ Euro</option><option value="£">£ Pound sterling</option><option value="C$">C$ Canadian dollar</option><option value="A$">A$ Australian dollar</option><option value="NZ$">NZ$ New Zealand dollar</option><option value="S$">S$ Singapore dollar</option><option value="₹">₹ Indian rupee</option><option value="₦">₦ Nigerian naira</option><option value="GH₵">GH₵ Ghanaian cedi</option><option value="KES ">KES Kenyan shilling</option><option value="R">R South African rand</option><option value="AED ">AED UAE dirham</option><option value="RM">RM Malaysian ringgit</option><option value="₱">₱ Philippine peso</option><option value="CFA ">CFA franc</option><option value="J$">J$ Jamaican dollar</option><option value="TT$">TT$ Trinidad and Tobago dollar</option><option value="XCD ">XCD Eastern Caribbean dollar</option></select>
@@ -95,7 +95,7 @@ a{color:var(--lagon)}
 <input type="number" id="pr" min="0" step="any" placeholder="e.g. 25">
 <label for="vc">Variable cost per unit (materials, packaging, delivery, payment fees)</label>
 <input type="number" id="vc" min="0" step="any" placeholder="e.g. 10">
-<label for="tp">Profit you want per month (optional)</label>
+<label for="tp">What you need to take home each month, your own pay (optional)</label>
 <input type="number" id="tp" min="0" step="any" placeholder="e.g. 1000">
 <div id="res" aria-live="polite">Enter your figures to see the result.</div>
 </div>
@@ -109,13 +109,13 @@ a{color:var(--lagon)}
  if(m<=0)return ['warn','Each unit costs as much as, or more than, its selling price, so you never cover your fixed costs. Raise the price or lower the variable cost.'];
  var u=Math.ceil(f/m),r=u*p,ut=Math.ceil((f+t)/m);
  var s='Each unit leaves '+fmt(m)+' ('+Math.round(m/p*100)+'% of the price). You break even at '+u.toLocaleString('en-US')+' units a month, which is '+fmt(r)+' of sales a month and '+fmt(r*12)+' a year.';
- if(t>0)s+=' To earn '+fmt(t)+' a month, sell '+ut.toLocaleString('en-US')+' units ('+fmt(ut*p)+' of sales).';
+ if(t>0)s+=' To take home '+fmt(t)+' a month, sell '+ut.toLocaleString('en-US')+' units a month: '+fmt(ut*p)+' of sales a month and '+fmt(ut*p*12)+' a year.';
  return ['',s];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
 })();
 </script>
-<p class="small">Planning estimate with one product or one average price. Taxes, your own pay and seasonality are not included.</p>
+<p class="small">Planning estimate with one product or one average price. Taxes and seasonality are not included. Your own pay goes in the last box, not in the fixed costs.</p>
 <div class="box">
 <strong>Then check the tax side</strong>
 <p style="margin:8px 0 0">Your yearly break-even sales is the number to compare with your country's registration threshold for VAT, GST or sales tax. <a href="../../compare/">Compare thresholds in 15 countries</a> or <a href="../../">open a country guide</a>.</p>
