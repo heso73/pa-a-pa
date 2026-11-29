@@ -86,6 +86,7 @@
 - https://heso73.github.io/pa-a-pa/modeles-gratuits.html
 
 ## Guides (English)
+- https://heso73.github.io/pa-a-pa/united-states/guides/self-employment-tax-threshold-us/
 - https://heso73.github.io/pa-a-pa/philippines/guides/vat-threshold-8-percent-tax-philippines/
 - https://heso73.github.io/pa-a-pa/australia/guides/gst-registration-threshold-australia/
 - https://heso73.github.io/pa-a-pa/canada/guides/gst-hst-small-supplier-threshold-canada/
