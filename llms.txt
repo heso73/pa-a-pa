@@ -86,6 +86,10 @@
 - https://heso73.github.io/pa-a-pa/modeles-gratuits.html
 
 ## Guides (English)
+- https://heso73.github.io/pa-a-pa/philippines/guides/vat-threshold-8-percent-tax-philippines/
+- https://heso73.github.io/pa-a-pa/australia/guides/gst-registration-threshold-australia/
+- https://heso73.github.io/pa-a-pa/canada/guides/gst-hst-small-supplier-threshold-canada/
+- https://heso73.github.io/pa-a-pa/united-kingdom/guides/vat-registration-threshold-uk/
 - https://heso73.github.io/pa-a-pa/india/guides/gst-registration-threshold-india/
 - https://heso73.github.io/pa-a-pa/caribbean/guides/why-small-businesses-fail/
 - https://heso73.github.io/pa-a-pa/caribbean/guides/how-to-start-a-business-in-the-caribbean/
