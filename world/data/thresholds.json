@@ -27,7 +27,7 @@
    "country": "Canada",
    "region": "Americas",
    "tax": "GST/HST",
-   "main_threshold": "C$30,000 over 4 quarters or in 1 quarter (small supplier)",
+   "main_threshold": "C$30,000: not a small supplier once you pass it in one quarter or over four quarters. Taxi and ride-sharing drivers: always register",
    "deadline_to_register": "29 days",
    "guide_url": "https://heso73.github.io/pa-a-pa/world/canada/guides/gst-hst-small-supplier-threshold-canada/",
    "official_sources": [
