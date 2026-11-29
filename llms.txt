@@ -86,6 +86,11 @@
 - https://heso73.github.io/pa-a-pa/modeles-gratuits.html
 
 ## Guides (English)
+- https://heso73.github.io/pa-a-pa/kenya/guides/vat-registration-threshold-kenya/
+- https://heso73.github.io/pa-a-pa/singapore/guides/gst-registration-threshold-singapore/
+- https://heso73.github.io/pa-a-pa/south-africa/guides/vat-registration-threshold-south-africa/
+- https://heso73.github.io/pa-a-pa/new-zealand/guides/gst-registration-threshold-new-zealand/
+- https://heso73.github.io/pa-a-pa/ireland/guides/vat-registration-threshold-ireland/
 - https://heso73.github.io/pa-a-pa/united-states/guides/self-employment-tax-threshold-us/
 - https://heso73.github.io/pa-a-pa/philippines/guides/vat-threshold-8-percent-tax-philippines/
 - https://heso73.github.io/pa-a-pa/australia/guides/gst-registration-threshold-australia/
