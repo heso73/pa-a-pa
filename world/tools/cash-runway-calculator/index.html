@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061440">
+<title>Cash runway calculator for a new business: 12-month forecast, free</title>
+<meta name="description" content="See month by month how much cash your new business needs before sales cover your costs, and the lowest point it reaches. Any currency. Free, no sign-up.">
+<link rel="canonical" href="https://heso73.github.io/pa-a-pa/world/tools/cash-runway-calculator/">
+<meta name="robots" content="index,follow,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pa a Pa World">
+<meta property="og:title" content="Cash runway calculator for a new business: 12-month forecast, free">
+<meta property="og:description" content="See month by month how much cash your new business needs before sales cover your costs, and the lowest point it reaches. Any currency. Free, no sign-up.">
+<meta property="og:url" content="https://heso73.github.io/pa-a-pa/world/tools/cash-runway-calculator/">
+<meta property="og:image" content="https://heso73.github.io/pa-a-pa/caribbean/icons/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../caribbean/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../../../caribbean/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7FC; --surface:#FFFFFF; --ink:#0B1B3A; --muted:#51628A; --line:#D6E0EE;
+  --lagon:#0B4FA0; --lagon-soft:#E6EFFB; --madras:#22B8CF; --coral:#C8453A; --leaf:#2F8F5B; --amber-soft:#FFF3D6; --amber-soft:#FFF3D6;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#060F26; --surface:#0D1B3D; --ink:#E8EEF9; --muted:#9FB0CF; --line:#1E2F57; --lagon:#6BAEF5; --lagon-soft:#122552; --madras:#5CD3E6; --coral:#F0786C; --leaf:#6CCB92; --amber-soft:#3A2F14; }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{background:linear-gradient(135deg,#061440 0%,#0A3585 60%,#0B5EA8 100%);color:#F4F7FC}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--serif);font-size:1.35rem;color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--lagon);color:#fff;font:600 1rem var(--sans);text-decoration:none;padding:12px 22px;border-radius:999px}
+.btn.small{padding:8px 16px;font-size:.95rem}
+.btn.ghost{background:none;color:var(--lagon);border:1.5px solid var(--lagon)}
+@media (prefers-color-scheme:dark){.btn{color:#06122B}}
+.top .btn{background:#F5B83D;color:#0B1B3A}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:32px 0 16px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.25;margin:40px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:1.15rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.box ul{margin:0;padding-left:1.2em}
+.box li{margin:6px 0}
+.formula{background:var(--lagon-soft);border-radius:16px;padding:16px 20px;font-weight:600;font-size:1.1rem;margin:16px 0}
+p.small{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:1rem;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--lagon-soft);border-bottom:0}
+.scrollx{overflow-x:auto}
+.cta{background:var(--lagon-soft);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin:36px 0;text-align:center}
+.cta p{margin:0 0 14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 2px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--muted);font-size:.92rem}
+a{color:var(--lagon)}
+
+.related{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:30px 0}.related ul{margin:8px 0 0;padding-left:1.2em}.related li{margin:6px 0}.crumbs{font-size:.92rem;color:var(--muted);margin:22px 0 0}.crumbs a{color:var(--muted)}
+.calc label{display:block;font-weight:600;margin:12px 0 6px}
+.calc input[type=number],.calc select{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.calc .chk{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-weight:400}
+.calc .chk input{margin-top:6px}
+#res{margin-top:16px;border-radius:12px;padding:14px 16px;background:var(--lagon-soft);font-weight:600}
+#res.warn{background:var(--amber-soft)}
+.next{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:30px 0}.next h2{margin-top:0}.next ol{margin:10px 0 0;padding-left:1.3em}.next li{margin:12px 0}.next li strong{display:block}.skip{position:absolute;left:-999px;top:8px;background:#F5B83D;color:#0B1B3A;padding:10px 16px;border-radius:8px;font-weight:600;z-index:10}.skip:focus{left:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #F5B83D;outline-offset:2px}.ck input{width:26px;height:26px}.tb{width:100%;border-collapse:collapse;margin-top:12px;font-size:.92rem}.tb th,.tb td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right}.tb th:first-child,.tb td:first-child{text-align:left}.calc input[type=text]{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Cash runway calculator", "url": "https://heso73.github.io/pa-a-pa/world/tools/cash-runway-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "isPartOf": {"@type": "WebSite", "name": "Pa a Pa", "url": "https://heso73.github.io/pa-a-pa/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is cash runway?", "acceptedAnswer": {"@type": "Answer", "text": "The number of months your cash lasts before it runs out, given your costs and your sales. A new business usually loses cash at first, so the runway tells you how much money you need to hold on until sales cover the costs."}}, {"@type": "Question", "name": "How much cash does a new business need to start?", "acceptedAnswer": {"@type": "Answer", "text": "At least the lowest point of the cash forecast: the most the business is behind before it turns profitable. Add a safety margin, because sales are rarely as high as planned."}}, {"@type": "Question", "name": "Why test lower sales?", "acceptedAnswer": {"@type": "Answer", "text": "Most new businesses sell less than planned at first. Running the forecast with sales cut by 20 to 30 percent shows whether you could survive a slow start."}}]}]}</script>
+<script src="../../../stats.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../../">Pa a Pa World</a>
+<a class="btn small" href="../../">All countries</a>
+</div>
+</header>
+<main class="wrap" id="main">
+<p class="crumbs"><a href="../../">Pa a Pa World</a> › Cash runway calculator</p>
+<h1>Cash runway calculator</h1>
+<p class="lead">How much cash do you need before sales cover your costs? Fill in your figures, in any currency, and see 12 months at a glance. It works the same in every country.</p>
+<div class="box calc">
+<label for="cur">Currency (optional)</label>
+<select id="cur"><option value="">No symbol</option><option value="$">$ US dollar</option><option value="€">€ Euro</option><option value="£">£ Pound sterling</option><option value="C$">C$ Canadian dollar</option><option value="A$">A$ Australian dollar</option><option value="NZ$">NZ$ New Zealand dollar</option><option value="S$">S$ Singapore dollar</option><option value="₹">₹ Indian rupee</option><option value="₦">₦ Nigerian naira</option><option value="GH₵">GH₵ Ghanaian cedi</option><option value="KES ">KES Kenyan shilling</option><option value="R">R South African rand</option><option value="AED ">AED UAE dirham</option><option value="RM">RM Malaysian ringgit</option><option value="₱">₱ Philippine peso</option><option value="CFA ">CFA franc</option><option value="J$">J$ Jamaican dollar</option><option value="TT$">TT$ Trinidad and Tobago dollar</option><option value="XCD ">XCD Eastern Caribbean dollar</option></select>
+<label for="ca">Cash you start with</label>
+<input type="number" id="ca" min="0" step="any" placeholder="e.g. 5000">
+<label for="fx">Fixed costs per month (rent, insurance, subscriptions, salaries)</label>
+<input type="number" id="fx" min="0" step="any" placeholder="e.g. 1500">
+<label for="pr">Selling price per unit</label>
+<input type="number" id="pr" min="0" step="any" placeholder="e.g. 25">
+<label for="vc">Variable cost per unit (materials, packaging, delivery, fees)</label>
+<input type="number" id="vc" min="0" step="any" placeholder="e.g. 10">
+<label for="u0">Units you sell in month 1</label>
+<input type="number" id="u0" min="0" step="any" placeholder="e.g. 40">
+<label for="gr">Growth of your sales each month, % (optional)</label>
+<input type="number" id="gr" min="0" max="100" step="any" placeholder="e.g. 10">
+<label for="sl">Test a slow start: cut all sales by, % (optional)</label>
+<input type="number" id="sl" min="0" max="90" step="any" placeholder="e.g. 25">
+<div id="res" aria-live="polite">Enter your figures to see the result.</div>
+<div id="tbl"></div>
+</div>
+<script>
+(function(){
+ function v(i){return parseFloat(document.getElementById(i).value);}
+ function fmt(n){var c=document.getElementById('cur').value;return (n<0?'-':'')+c+Math.round(Math.abs(n)).toLocaleString('en-US');}
+ function calc(){var ca=v('ca'),f=v('fx'),p=v('pr'),c=v('vc'),u=v('u0'),g=(v('gr')||0)/100,sl=(v('sl')||0)/100;
+ if(!(ca>=0)||!(f>=0)||!(p>0)||!(c>=0)||!(u>=0)){return null;}
+ var rows=[],cash=ca,min=ca,minM=0,first=0;
+ for(var m=1;m<=12;m++){var n=u*Math.pow(1+g,m-1)*(1-sl),net=n*(p-c)-f;cash+=net;
+ if(cash<min){min=cash;minM=m;} if(!first&&net>=0)first=m;
+ rows.push({m:m,n:n,net:net,cash:cash});}
+ return {rows:rows,min:min,minM:minM,first:first,ca:ca,end:cash};}
+ function run(){var r=calc(),e=document.getElementById('res'),t=document.getElementById('tbl');
+ if(!r){e.className='';e.textContent='Enter your cash, costs, price and first-month sales to see the result.';t.innerHTML='';return;}
+ var s='',w='';
+ if(r.min<0){w='warn';s='Your cash runs out in month '+r.rows.filter(function(x){return x.cash<0;})[0].m+'. At its lowest, in month '+r.minM+', you are '+fmt(-r.min)+' short. You need at least '+fmt(r.ca-r.min)+' to start, and more for a safety margin.';}
+ else if(r.minM>0){s='Your cash falls to '+fmt(r.min)+' in month '+r.minM+', so you never run out. Keep that margin in mind.';}
+ else{s='Your cash never goes below your starting amount over these 12 months.';}
+ s+=r.first?(' Each month makes a profit from month '+r.first+'.'):' No month makes a profit in the first 12: raise the price, lower the costs or sell more.';
+ e.className=w;e.textContent=s;
+ var h='<table class="tb"><caption class="small">Forecast over 12 months</caption><thead><tr><th scope="col">Month</th><th scope="col">Units</th><th scope="col">Profit or loss</th><th scope="col">Cash</th></tr></thead><tbody>';
+ r.rows.forEach(function(x){h+='<tr><td>'+x.m+'</td><td>'+Math.round(x.n)+'</td><td>'+fmt(x.net)+'</td><td'+(x.cash<0?' style="font-weight:700"':'')+'>'+fmt(x.cash)+'</td></tr>';});
+ t.innerHTML=h+'</tbody></table>';}
+ Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
+})();
+</script>
+<p class="small">Planning estimate: one product or one average price, steady monthly growth, and sales paid the same month. Taxes, loans and big purchases are not included. Always test a slow start.</p>
+<div class="box">
+<strong>Then check the rest</strong>
+<p style="margin:8px 0 0">Make sure the price pays you: <a href="../price-and-margin-calculator/">price and margin calculator</a>. Know how many sales cover your costs: <a href="../break-even-calculator/">break-even calculator</a>. Then <a href="../../compare/">compare tax thresholds in 15 countries</a> or <a href="../sales-tracker/">track your sales</a>.</p>
+</div>
+<h2>How it works</h2>
+<p>Each month, your sales are the units sold times the price. What each unit leaves after its own cost pays the fixed costs. The rest, or the shortfall, is added to or taken from your cash. The lowest cash balance in the year is the amount you need to start with.</p>
+<h2>Frequently asked questions</h2>
+<details><summary>What is cash runway?</summary>
+<p>The number of months your cash lasts before it runs out, given your costs and your sales. A new business usually loses cash at first, so the runway tells you how much money you need to hold on until sales cover the costs.</p></details>
+<details><summary>How much cash does a new business need to start?</summary>
+<p>At least the lowest point of the cash forecast: the most the business is behind before it turns profitable. Add a safety margin, because sales are rarely as high as planned.</p></details>
+<details><summary>Why test lower sales?</summary>
+<p>Most new businesses sell less than planned at first. Running the forecast with sales cut by 20 to 30 percent shows whether you could survive a slow start.</p></details>
+<p class="report small">Found a mistake or an outdated figure? <a href="https://github.com/heso73/pa-a-pa/issues/new?title=Correction%3A%20Cash%20runway%20calculator&amp;body=Page%3A%20https%3A%2F%2Fheso73.github.io%2Fpa-a-pa%2Fworld%2Ftools%2Fcash-runway-calculator%2F%0A%0AWhat%20is%20wrong%20or%20out%20of%20date%3A%0A%0AOfficial%20source%20that%20shows%20the%20correct%20figure%20%28link%29%3A%0A" rel="noopener" target="_blank">Report it here</a> with a link to the official source. We check it and correct the page.</p>
+<div class="cta">
+<p><strong>Tax guides, country by country</strong><br>Free, no sign-up, with links to the official tax authorities.</p>
+<a class="btn" href="../../">See all countries</a>
+</div>
+<p class="support" style="margin:28px 0 0;padding-top:14px;border-top:1px solid rgba(128,128,128,.3);font-size:.92rem">Pa a Pa stays free. If this tool helped you, you can <a href="https://buy.stripe.com/7sYbJ08u2gp3cDU71n3oA00" target="_blank" rel="noopener">support it freely</a> (secure payment by Stripe).</p>
+</main>
+<footer>
+<div class="wrap">
+<p>Pa a Pa World : free business tax guides and tools, no sign-up. Figures are planning estimates, not accounting, tax or legal advice.</p>
+<p><a href="../../">Pa a Pa World</a> · <a href="../../../">Pa a Pa (français)</a> · <a href="../../../caribbean/">Pa a Pa Caribbean</a> · <a href="../../about/">About and method</a> · <a href="../../about/#privacy">Privacy</a></p>
+</div>
+</footer>
+</body>
+</html>
