@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061440">
+<title>About Pa a Pa World: how we check the figures, corrections and privacy</title>
+<meta name="description" content="Who Pa a Pa World is for, how every tax figure is checked against official sources, how to report a mistake, and what data the site and its tools keep.">
+<link rel="canonical" href="https://heso73.github.io/pa-a-pa/world/about/">
+<meta name="robots" content="index,follow,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pa a Pa World">
+<meta property="og:title" content="About Pa a Pa World: how we check the figures, corrections and privacy">
+<meta property="og:description" content="Who Pa a Pa World is for, how every tax figure is checked against official sources, how to report a mistake, and what data the site and its tools keep.">
+<meta property="og:url" content="https://heso73.github.io/pa-a-pa/world/about/">
+<meta property="og:image" content="https://heso73.github.io/pa-a-pa/caribbean/icons/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="../../caribbean/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../../caribbean/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7FC; --surface:#FFFFFF; --ink:#0B1B3A; --muted:#51628A; --line:#D6E0EE;
+  --lagon:#0B4FA0; --lagon-soft:#E6EFFB; --madras:#22B8CF; --coral:#C8453A; --leaf:#2F8F5B; --amber-soft:#FFF3D6; --amber-soft:#FFF3D6;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#060F26; --surface:#0D1B3D; --ink:#E8EEF9; --muted:#9FB0CF; --line:#1E2F57; --lagon:#6BAEF5; --lagon-soft:#122552; --madras:#5CD3E6; --coral:#F0786C; --leaf:#6CCB92; --amber-soft:#3A2F14; }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{background:linear-gradient(135deg,#061440 0%,#0A3585 60%,#0B5EA8 100%);color:#F4F7FC}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--serif);font-size:1.35rem;color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--lagon);color:#fff;font:600 1rem var(--sans);text-decoration:none;padding:12px 22px;border-radius:999px}
+.btn.small{padding:8px 16px;font-size:.95rem}
+.btn.ghost{background:none;color:var(--lagon);border:1.5px solid var(--lagon)}
+@media (prefers-color-scheme:dark){.btn{color:#06122B}}
+.top .btn{background:#F5B83D;color:#0B1B3A}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:32px 0 16px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.25;margin:40px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:1.15rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.box ul{margin:0;padding-left:1.2em}
+.box li{margin:6px 0}
+.formula{background:var(--lagon-soft);border-radius:16px;padding:16px 20px;font-weight:600;font-size:1.1rem;margin:16px 0}
+p.small{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:1rem;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--lagon-soft);border-bottom:0}
+.scrollx{overflow-x:auto}
+.cta{background:var(--lagon-soft);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin:36px 0;text-align:center}
+.cta p{margin:0 0 14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 2px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--muted);font-size:.92rem}
+a{color:var(--lagon)}
+
+.related{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:30px 0}.related ul{margin:8px 0 0;padding-left:1.2em}.related li{margin:6px 0}.crumbs{font-size:.92rem;color:var(--muted);margin:22px 0 0}.crumbs a{color:var(--muted)}
+.calc label{display:block;font-weight:600;margin:12px 0 6px}
+.calc input[type=number],.calc select{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.calc .chk{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-weight:400}
+.calc .chk input{margin-top:6px}
+#res{margin-top:16px;border-radius:12px;padding:14px 16px;background:var(--lagon-soft);font-weight:600}
+#res.warn{background:var(--amber-soft)}
+.next{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:30px 0}.next h2{margin-top:0}.next ol{margin:10px 0 0;padding-left:1.3em}.next li{margin:12px 0}.next li strong{display:block}.skip{position:absolute;left:-999px;top:8px;background:#F5B83D;color:#0B1B3A;padding:10px 16px;border-radius:8px;font-weight:600;z-index:10}.skip:focus{left:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #F5B83D;outline-offset:2px}.ck input{width:26px;height:26px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "name": "About Pa a Pa World: how we check the figures, corrections and privacy", "description": "Who Pa a Pa World is for, how every tax figure is checked against official sources, how to report a mistake, and what data the site and its tools keep.", "url": "https://heso73.github.io/pa-a-pa/world/about/", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Pa a Pa", "url": "https://heso73.github.io/pa-a-pa/"}, "dateModified": "2026-11-29"}</script>
+<script src="../../stats.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../">Pa a Pa World</a>
+<a class="btn small" href="../">All countries</a>
+</div>
+</header>
+<main class="wrap" id="main">
+<p class="crumbs"><a href="../">Pa a Pa World</a> › About</p>
+<h1>About Pa a Pa World</h1>
+<p class="lead">Free guides and tools for people starting a small business: the tax limits that decide when you must register, and simple tools to test, launch and run. No sign-up, no ads.</p>
+<h2>What this is</h2>
+<p>Pa a Pa World gives one guide per country, a comparison table, a break-even calculator, a launch checklist and a sales tracker with a threshold alert. Pa a Pa is an independent project. It also exists in French for France and overseas territories, and as Pa a Pa Caribbean.</p>
+<h2>How we check the figures</h2>
+<ul>
+<li>Every figure comes from an official source: a tax administration, a ministry or an official gazette. Each guide lists its sources at the bottom.</li>
+<li>Each guide says when it was checked and what it was checked against. If we could not read the full official text, or the source is older than the page date, the page says so.</li>
+<li>Advisory firms and news sites are never the basis for a figure. We may use them to find the official text, then we read that text.</li>
+<li>When official sources disagree or cannot be read, we do not publish a figure as certain.</li>
+<li>Limits and rates change. The page tells you which body to confirm them with before you decide.</li>
+</ul>
+<h2>Open data</h2>
+<p>The thresholds, deadlines and official sources of all guides are in one file you can reuse: <a href="../data/thresholds.json">thresholds.json</a>. Each entry gives the source links and the check date.</p>
+<h2>Corrections</h2>
+<p>If you find a mistake or an outdated figure, use the “Report it here” link at the bottom of the page, or write to <a href="mailto:contact@caribbeanmetadata.org">contact@caribbeanmetadata.org</a>. Send the link to the official source that shows the right figure. We check it against that source, correct the page, the comparison table and the data file, and update the check date.</p>
+<h2>Not advice</h2>
+<p>These pages are planning information. They do not replace an accountant, a tax adviser or the tax authority. Special cases and exceptions exist in every country.</p>
+<h2 id="privacy">Privacy</h2>
+<ul>
+<li>No account, no name, no e-mail is asked on Pa a Pa World.</li>
+<li>The launch checklist and the sales tracker keep your ticks, country and sales figures only in your browser, on your device. They are never sent to us or to anyone else. Clearing the site data of your browser erases them.</li>
+<li>Visits are counted with GoatCounter, a tool without cookies. It counts page views and does not follow you across sites.</li>
+<li>The site is hosted on GitHub Pages and loads its fonts from Google Fonts. As on any web page, these services technically receive your IP address to show the page.</li>
+<li>There is an optional “support” link that opens a Stripe payment page. Stripe handles the payment; we do not see or keep your card data.</li>
+<li>Pa a Pa World currently has no ads and no affiliate links.</li>
+</ul>
+<h2>Contact</h2>
+<p><a href="mailto:contact@caribbeanmetadata.org">contact@caribbeanmetadata.org</a></p>
+<div class="cta">
+<p><strong>Tax guides, country by country</strong><br>Free, no sign-up, with links to the official tax authorities.</p>
+<a class="btn" href="../">See all countries</a>
+</div>
+</main>
+<footer>
+<div class="wrap">
+<p>Pa a Pa World : free business tax guides and tools, no sign-up. Figures are planning estimates, not accounting, tax or legal advice.</p>
+<p><a href="../">Pa a Pa World</a> · <a href="../../">Pa a Pa (français)</a> · <a href="../../caribbean/">Pa a Pa Caribbean</a></p>
+</div>
+</footer>
+</body>
+</html>

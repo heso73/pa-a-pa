@@ -1,0 +1,371 @@
+{
+ "name": "Pa a Pa World: small business tax registration thresholds",
+ "updated": "2026-11-29",
+ "licence_note": "Planning information, not tax advice. Always confirm with the tax authority.",
+ "countries": [
+  {
+   "country": "Australia",
+   "region": "Oceania",
+   "tax": "GST",
+   "main_threshold": "A$75,000 turnover (A$150,000 non-profit)",
+   "deadline_to_register": "21 days",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/australia/guides/gst-registration-threshold-australia/",
+   "official_sources": [
+    {
+     "title": "ATO: Registering for GST",
+     "url": "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/registering-for-gst"
+    },
+    {
+     "title": "business.gov.au: Register for GST",
+     "url": "https://business.gov.au/registrations/register-for-taxes/register-for-goods-and-services-tax-gst"
+    }
+   ],
+   "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "Canada",
+   "region": "Americas",
+   "tax": "GST/HST",
+   "main_threshold": "C$30,000 over 4 quarters or in 1 quarter (small supplier)",
+   "deadline_to_register": "29 days",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/canada/guides/gst-hst-small-supplier-threshold-canada/",
+   "official_sources": [
+    {
+     "title": "CRA: When to register for and start charging the GST/HST",
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html"
+    },
+    {
+     "title": "CRA: General Information for GST/HST Registrants (RC4022)",
+     "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html"
+    },
+    {
+     "title": "CRA: Small suppliers",
+     "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/2-2/small-suppliers.html"
+    }
+   ],
+   "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "Ghana",
+   "region": "Africa",
+   "tax": "VAT",
+   "main_threshold": "GH₵750,000 for goods, from 1 Jan 2026",
+   "deadline_to_register": "See guide",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/ghana/guides/vat-registration-threshold-ghana/",
+   "official_sources": [
+    {
+     "title": "GRA: Value Added Tax",
+     "url": "https://gra.gov.gh/domestic-tax/tax-types/vat/"
+    },
+    {
+     "title": "GRA: Notice to all VAT registered taxpayers",
+     "url": "https://gra.gov.gh/news/portfolio/notice-to-all-vat-registered-taxpayers/"
+    },
+    {
+     "title": "Ministry of Finance: 2027 Budget Statement",
+     "url": "https://www.mofep.gov.gh/sites/default/files/budget-statements/2027-Budget-Statement-and-Economic-Policy_.pdf"
+    }
+   ],
+   "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "India",
+   "region": "Asia and Middle East",
+   "tax": "GST",
+   "main_threshold": "₹40 lakh goods, ₹20 lakh services",
+   "deadline_to_register": "30 days",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/india/guides/gst-registration-threshold-india/",
+   "official_sources": [
+    {
+     "title": "CBIC: Registration under GST Law (GST Council site)",
+     "url": "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf"
+    },
+    {
+     "title": "GST Portal (Government of India)",
+     "url": "https://www.gst.gov.in"
+    },
+    {
+     "title": "GSTR-3B guide",
+     "url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm"
+    },
+    {
+     "title": "CBIC: GST FAQs",
+     "url": "https://cbic-gst.gov.in/aces/Documents/faq-on-gst.pdf"
+    },
+    {
+     "title": "CGST Act, 2017",
+     "url": "https://cbic-gst.gov.in/pdf/CGST-Act-2017-amended-01012022.pdf"
+    },
+    {
+     "title": "PIB: GST rate reform effective 22 September 2025",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2164586®=48&lang=2"
+    }
+   ],
+   "verification_note": "Based on the CBIC registration guide (updated November 2023) and the CGST Act. We found no change to these limits as of 29 November 2026.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "Ireland",
+   "region": "Europe",
+   "tax": "VAT",
+   "main_threshold": "€85,000 goods, €42,500 services",
+   "deadline_to_register": "See guide",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/ireland/guides/vat-registration-threshold-ireland/",
+   "official_sources": [
+    {
+     "title": "Revenue: Who should register for VAT?",
+     "url": "https://www.revenue.ie/en/vat/vat-registration/who-should-register-for-vat/persons-required-register-goods-services-abroad.aspx"
+    },
+    {
+     "title": "Revenue: VAT guidance notes, Finance Act 2024",
+     "url": "https://www.revenue.ie/en/tax-professionals/documents/notes-for-guidance/vat/vat-guidance-notes-fa2024.pdf"
+    }
+   ],
+   "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "Kenya",
+   "region": "Africa",
+   "tax": "VAT",
+   "main_threshold": "KES 5 million a year",
+   "deadline_to_register": "See guide",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/kenya/guides/vat-registration-threshold-kenya/",
+   "official_sources": [
+    {
+     "title": "KRA: Value Added Tax (VAT)",
+     "url": "https://www.kra.go.ke/individual/filing-paying/types-of-taxes/value-added-tax"
+    },
+    {
+     "title": "KRA: Value Added Tax FAQ",
+     "url": "https://www.kra.go.ke/images/publications/KRA_VAT-FAQ.pdf"
+    },
+    {
+     "title": "KRA: VAT brochure",
+     "url": "https://www.kra.go.ke/images/publications/VAT-E-brochure-Final.pdf"
+    }
+   ],
+   "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "Malaysia",
+   "region": "Asia and Middle East",
+   "tax": "Sales and service tax",
+   "main_threshold": "RM500,000 (RM1,500,000 for some services)",
+   "deadline_to_register": "See guide",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/malaysia/guides/sst-registration-threshold-malaysia/",
+   "official_sources": [
+    {
+     "title": "Royal Malaysian Customs: Sales tax FAQ (MySST)",
+     "url": "https://mysst.customs.gov.my/faq-sales-tax/"
+    },
+    {
+     "title": "Royal Malaysian Customs: Business FAQ (MySST)",
+     "url": "https://mysst.customs.gov.my/faq-business/"
+    },
+    {
+     "title": "Royal Malaysian Customs: Expansion of service tax scope 2025",
+     "url": "https://mysst.customs.gov.my/faq-expansion-of-service-tax-scope-2025/"
+    }
+   ],
+   "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "New Zealand",
+   "region": "Oceania",
+   "tax": "GST",
+   "main_threshold": "NZ$60,000 turnover",
+   "deadline_to_register": "21 days",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/new-zealand/guides/gst-registration-threshold-new-zealand/",
+   "official_sources": [
+    {
+     "title": "Inland Revenue: Who needs to register for GST?",
+     "url": "https://www.classic.ird.govt.nz/gst/gst-registering/register-who/register-who.html"
+    },
+    {
+     "title": "Inland Revenue: GST guide (IR375)",
+     "url": "https://www.ird.govt.nz/-/media/project/ir/home/documents/forms-and-guides/ir300---ir399/ir375/ir375.pdf"
+    },
+    {
+     "title": "business.govt.nz: GST",
+     "url": "https://www.business.govt.nz/tax-and-money/guide-to-business-tax/gst"
+    }
+   ],
+   "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "Nigeria",
+   "region": "Africa",
+   "tax": "VAT",
+   "main_threshold": "Small business: turnover ₦100 million or less and fixed assets below ₦250 million (no VAT returns)",
+   "deadline_to_register": "See guide",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/nigeria/guides/vat-small-business-exemption-nigeria/",
+   "official_sources": [
+    {
+     "title": "Nigeria Tax Administration Act 2025, Official Gazette no. 117 (NRS, PDF): section 22 and definition of small business",
+     "url": "https://www.nrs.gov.ng/uploads/NIGERIA_TAX_ADMINISTRATION_ACT_2025_8c945071a7.pdf"
+    },
+    {
+     "title": "Nigeria Revenue Service",
+     "url": "https://www.nrs.gov.ng/"
+    },
+    {
+     "title": "NRS Tax ID portal",
+     "url": "https://taxid.nrs.gov.ng"
+    }
+   ],
+   "verification_note": "Figures read in the Nigeria Tax Administration Act 2025 (Official Gazette no. 117, 26 June 2025): section 22 and the definition of small business, as of 29 November 2026.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "Philippines",
+   "region": "Asia and Middle East",
+   "tax": "VAT",
+   "main_threshold": "₱3,000,000 gross sales or receipts",
+   "deadline_to_register": "See guide",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/philippines/guides/vat-threshold-8-percent-tax-philippines/",
+   "official_sources": [
+    {
+     "title": "BIR: Revenue Memorandum Circular No. 97-2021",
+     "url": "https://bir-cdn.bir.gov.ph/local/pdf/RMC%20No.%2097-2021%20(1).pdf"
+    },
+    {
+     "title": "BIR: Revenue Memorandum Order No. 23-2018 (8% option)",
+     "url": "https://bir-cdn.bir.gov.ph/local/pdf/RMO%20NO.23-2018.pdf"
+    },
+    {
+     "title": "BIR: Taxpayers guide for online sellers",
+     "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/TAXPAYERS%20GUIDE%20FOR%20ONLINE%20SELLERS.pdf"
+    }
+   ],
+   "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "Singapore",
+   "region": "Asia and Middle East",
+   "tax": "GST",
+   "main_threshold": "S$1 million taxable turnover",
+   "deadline_to_register": "30 days after year end",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/singapore/guides/gst-registration-threshold-singapore/",
+   "official_sources": [
+    {
+     "title": "IRAS: Do I need to register for GST?",
+     "url": "https://www.iras.gov.sg/media/docs/default-source/uploadedfiles/pdf/do-you-need-to-register-for-gst_companies.pdf?sfvrsn=e9401e46_7"
+    },
+    {
+     "title": "IRAS: Applying for exemption from GST registration",
+     "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-registration-deregistration/applying-for-exemption-from-gst-registration"
+    },
+    {
+     "title": "IRAS: Module 1, Registering for GST",
+     "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/basics-of-gst/e-learning-course-overview-of-gst/module-1"
+    }
+   ],
+   "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "South Africa",
+   "region": "Africa",
+   "tax": "VAT",
+   "main_threshold": "R2.3 million compulsory, from 1 Apr 2026",
+   "deadline_to_register": "See guide",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/south-africa/guides/vat-registration-threshold-south-africa/",
+   "official_sources": [
+    {
+     "title": "SARS: Value-Added Tax",
+     "url": "https://www.sars.gov.za/types-of-tax/value-added-tax/"
+    },
+    {
+     "title": "SARS: Small Businesses and VAT",
+     "url": "https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/small-businesses-and-vat/"
+    },
+    {
+     "title": "SARS: Small Businesses, what is new",
+     "url": "https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/"
+    }
+   ],
+   "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "United Arab Emirates",
+   "region": "Asia and Middle East",
+   "tax": "VAT",
+   "main_threshold": "AED 375,000 mandatory, AED 187,500 voluntary",
+   "deadline_to_register": "30 days",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/united-arab-emirates/guides/vat-registration-threshold-uae/",
+   "official_sources": [
+    {
+     "title": "Federal Tax Authority: Registration for VAT",
+     "url": "https://tax.gov.ae/en/taxes/Vat/vat.topics/registration.for.vat.aspx"
+    },
+    {
+     "title": "Federal Tax Authority: VAT registration service",
+     "url": "https://tax.gov.ae/en/services/vat.registration.aspx"
+    },
+    {
+     "title": "UAE Ministry of Finance: Value Added Tax",
+     "url": "https://mof.gov.ae/en/public-finance/tax/value-added-tax-vat/"
+    }
+   ],
+   "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "United Kingdom",
+   "region": "Europe",
+   "tax": "VAT",
+   "main_threshold": "£90,000 taxable turnover",
+   "deadline_to_register": "30 days after month end",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/united-kingdom/guides/vat-registration-threshold-uk/",
+   "official_sources": [
+    {
+     "title": "GOV.UK: Register for VAT",
+     "url": "https://www.gov.uk/register-for-vat"
+    },
+    {
+     "title": "GOV.UK: VAT thresholds",
+     "url": "https://www.gov.uk/how-vat-works/vat-thresholds"
+    },
+    {
+     "title": "GOV.UK: VAT Notice 700/1 supplement",
+     "url": "https://www.gov.uk/government/publications/vat-notice-7001-should-i-be-registered-for-vat/vat-notice-7001-supplement--2"
+    }
+   ],
+   "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
+   "checked_on": "2026-11-29"
+  },
+  {
+   "country": "United States",
+   "region": "Americas",
+   "tax": "Self-employment tax",
+   "main_threshold": "$400 net earnings",
+   "deadline_to_register": "See guide",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/united-states/guides/self-employment-tax-threshold-us/",
+   "official_sources": [
+    {
+     "title": "IRS: Self-employment tax (Social Security and Medicare taxes)",
+     "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes"
+    },
+    {
+     "title": "IRS: Schedule C and Schedule SE",
+     "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/schedule-c-schedule-se"
+    },
+    {
+     "title": "IRS: Instructions for Schedule SE (Form 1040)",
+     "url": "https://www.irs.gov/pub/irs-pdf/i1040sse.pdf"
+    }
+   ],
+   "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
+   "checked_on": "2026-11-29"
+  }
+ ]
+}

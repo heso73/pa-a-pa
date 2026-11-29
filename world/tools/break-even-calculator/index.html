@@ -71,18 +71,19 @@ a{color:var(--lagon)}
 .calc .chk input{margin-top:6px}
 #res{margin-top:16px;border-radius:12px;padding:14px 16px;background:var(--lagon-soft);font-weight:600}
 #res.warn{background:var(--amber-soft)}
-.calc input[type=text]{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}</style>
+.calc input[type=text]{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}.skip{position:absolute;left:-999px;top:8px;background:#F5B83D;color:#0B1B3A;padding:10px 16px;border-radius:8px;font-weight:600;z-index:10}.skip:focus{left:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #F5B83D;outline-offset:2px}.ck input{width:26px;height:26px}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Break-even calculator", "url": "https://heso73.github.io/pa-a-pa/world/tools/break-even-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "isPartOf": {"@type": "WebSite", "name": "Pa a Pa", "url": "https://heso73.github.io/pa-a-pa/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the break-even point?", "acceptedAnswer": {"@type": "Answer", "text": "The level of sales at which your income equals your costs: no profit and no loss. Below it you lose money, above it you make a profit."}}, {"@type": "Question", "name": "How is it calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Divide your fixed costs by what each unit leaves after its own costs (price minus variable cost per unit). The result is the number of units to sell to cover your fixed costs."}}, {"@type": "Question", "name": "What counts as a fixed cost?", "acceptedAnswer": {"@type": "Answer", "text": "Costs you pay whether you sell or not: rent, insurance, subscriptions, salaries. Variable costs change with each sale: materials, packaging, delivery, payment fees."}}]}]}</script>
 <script src="../../../stats.js" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top">
 <div class="wrap">
 <a class="brand" href="../../">Pa a Pa World</a>
 <a class="btn small" href="../../">All countries</a>
 </div>
 </header>
-<main class="wrap">
+<main class="wrap" id="main">
 <p class="crumbs"><a href="../../">Pa a Pa World</a> › Break-even calculator</p>
 <h1>Break-even calculator</h1>
 <p class="lead">How much do you need to sell each month just to cover your costs? Fill in your costs, your price and the pay you need, in any currency. It works the same in every country.</p>
@@ -139,7 +140,7 @@ a{color:var(--lagon)}
 <footer>
 <div class="wrap">
 <p>Pa a Pa World : free business tax guides and tools, no sign-up. Figures are planning estimates, not accounting, tax or legal advice.</p>
-<p><a href="../../">Pa a Pa World</a> · <a href="../../../">Pa a Pa (français)</a> · <a href="../../../caribbean/">Pa a Pa Caribbean</a> · <a href="../../../confidentialite.html">Privacy</a></p>
+<p><a href="../../">Pa a Pa World</a> · <a href="../../../">Pa a Pa (français)</a> · <a href="../../../caribbean/">Pa a Pa Caribbean</a> · <a href="../../about/">About and method</a> · <a href="../../about/#privacy">Privacy</a></p>
 </div>
 </footer>
 </body>
