@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061440">
+<title>Break-even calculator for a small business: free, any country</title>
+<meta name="description" content="Find how many sales you need each month to cover your costs. Enter fixed costs, price and cost per unit, in any currency. Free, no sign-up.">
+<link rel="canonical" href="https://heso73.github.io/pa-a-pa/world/tools/break-even-calculator/">
+<meta name="robots" content="index,follow,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pa a Pa World">
+<meta property="og:title" content="Break-even calculator for a small business: free, any country">
+<meta property="og:description" content="Find how many sales you need each month to cover your costs. Enter fixed costs, price and cost per unit, in any currency. Free, no sign-up.">
+<meta property="og:url" content="https://heso73.github.io/pa-a-pa/world/tools/break-even-calculator/">
+<meta property="og:image" content="https://heso73.github.io/pa-a-pa/caribbean/icons/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../caribbean/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../../../caribbean/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7FC; --surface:#FFFFFF; --ink:#0B1B3A; --muted:#51628A; --line:#D6E0EE;
+  --lagon:#0B4FA0; --lagon-soft:#E6EFFB; --madras:#22B8CF; --coral:#C8453A; --leaf:#2F8F5B; --amber-soft:#FFF3D6; --amber-soft:#FFF3D6;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#060F26; --surface:#0D1B3D; --ink:#E8EEF9; --muted:#9FB0CF; --line:#1E2F57; --lagon:#6BAEF5; --lagon-soft:#122552; --madras:#5CD3E6; --coral:#F0786C; --leaf:#6CCB92; --amber-soft:#3A2F14; }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{background:linear-gradient(135deg,#061440 0%,#0A3585 60%,#0B5EA8 100%);color:#F4F7FC}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--serif);font-size:1.35rem;color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--lagon);color:#fff;font:600 1rem var(--sans);text-decoration:none;padding:12px 22px;border-radius:999px}
+.btn.small{padding:8px 16px;font-size:.95rem}
+.btn.ghost{background:none;color:var(--lagon);border:1.5px solid var(--lagon)}
+@media (prefers-color-scheme:dark){.btn{color:#06122B}}
+.top .btn{background:#F5B83D;color:#0B1B3A}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:32px 0 16px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.25;margin:40px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:1.15rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.box ul{margin:0;padding-left:1.2em}
+.box li{margin:6px 0}
+.formula{background:var(--lagon-soft);border-radius:16px;padding:16px 20px;font-weight:600;font-size:1.1rem;margin:16px 0}
+p.small{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:1rem;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--lagon-soft);border-bottom:0}
+.scrollx{overflow-x:auto}
+.cta{background:var(--lagon-soft);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin:36px 0;text-align:center}
+.cta p{margin:0 0 14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 2px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--muted);font-size:.92rem}
+a{color:var(--lagon)}
+
+.related{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:30px 0}.related ul{margin:8px 0 0;padding-left:1.2em}.related li{margin:6px 0}.crumbs{font-size:.92rem;color:var(--muted);margin:22px 0 0}.crumbs a{color:var(--muted)}
+.calc label{display:block;font-weight:600;margin:12px 0 6px}
+.calc input[type=number],.calc select{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.calc .chk{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-weight:400}
+.calc .chk input{margin-top:6px}
+#res{margin-top:16px;border-radius:12px;padding:14px 16px;background:var(--lagon-soft);font-weight:600}
+#res.warn{background:var(--amber-soft)}
+.next{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:30px 0}.next h2{margin-top:0}.next ol{margin:10px 0 0;padding-left:1.3em}.next li{margin:12px 0}.next li strong{display:block}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Break-even calculator", "url": "https://heso73.github.io/pa-a-pa/world/tools/break-even-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "isPartOf": {"@type": "WebSite", "name": "Pa a Pa", "url": "https://heso73.github.io/pa-a-pa/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the break-even point?", "acceptedAnswer": {"@type": "Answer", "text": "The level of sales at which your income equals your costs: no profit and no loss. Below it you lose money, above it you make a profit."}}, {"@type": "Question", "name": "How is it calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Divide your fixed costs by what each unit leaves after its own costs (price minus variable cost per unit). The result is the number of units to sell to cover your fixed costs."}}, {"@type": "Question", "name": "What counts as a fixed cost?", "acceptedAnswer": {"@type": "Answer", "text": "Costs you pay whether you sell or not: rent, insurance, subscriptions, salaries. Variable costs change with each sale: materials, packaging, delivery, payment fees."}}]}]}</script>
+<script src="../../../stats.js" defer></script>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../../">Pa a Pa World</a>
+<a class="btn small" href="../../">All countries</a>
+</div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="../../">Pa a Pa World</a> › Break-even calculator</p>
+<h1>Break-even calculator</h1>
+<p class="lead">How much do you need to sell each month just to cover your costs? Fill in four numbers, in any currency. It works the same in every country.</p>
+<div class="box calc">
+<label for="cur">Currency symbol (optional)</label>
+<input type="text" id="cur" maxlength="4" placeholder="e.g. $, €, ₦, GH₵">
+<label for="fx">Fixed costs per month (rent, insurance, subscriptions, salaries)</label>
+<input type="number" id="fx" min="0" step="any" placeholder="e.g. 1500">
+<label for="pr">Selling price per unit</label>
+<input type="number" id="pr" min="0" step="any" placeholder="e.g. 25">
+<label for="vc">Variable cost per unit (materials, packaging, delivery, payment fees)</label>
+<input type="number" id="vc" min="0" step="any" placeholder="e.g. 10">
+<label for="tp">Profit you want per month (optional)</label>
+<input type="number" id="tp" min="0" step="any" placeholder="e.g. 1000">
+<div id="res" aria-live="polite">Enter your figures to see the result.</div>
+</div>
+<script>
+(function(){
+ function v(i){return parseFloat(document.getElementById(i).value);}
+ function fmt(n){var c=document.getElementById('cur').value.trim();return c+Math.round(n).toLocaleString('en-US');}
+ function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0;
+ if(!(f>=0)||!(p>0)||!(c>=0)){return ['','Enter your fixed costs, price and variable cost to see the result.'];}
+ var m=p-c;
+ if(m<=0)return ['warn','Each unit costs as much as, or more than, its selling price, so you never cover your fixed costs. Raise the price or lower the variable cost.'];
+ var u=Math.ceil(f/m),r=u*p,ut=Math.ceil((f+t)/m);
+ var s='Each unit leaves '+fmt(m)+' ('+Math.round(m/p*100)+'% of the price). You break even at '+u.toLocaleString('en-US')+' units a month, which is '+fmt(r)+' of sales a month and '+fmt(r*12)+' a year.';
+ if(t>0)s+=' To earn '+fmt(t)+' a month, sell '+ut.toLocaleString('en-US')+' units ('+fmt(ut*p)+' of sales).';
+ return ['',s];}
+ function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
+ Array.prototype.forEach.call(document.querySelectorAll('.calc input'),function(e){e.addEventListener('input',run);});
+})();
+</script>
+<p class="small">Planning estimate with one product or one average price. Taxes, your own pay and seasonality are not included.</p>
+<div class="box">
+<strong>Then check the tax side</strong>
+<p style="margin:8px 0 0">Your yearly break-even sales is the number to compare with your country's registration threshold for VAT, GST or sales tax. <a href="../../compare/">Compare thresholds in 15 countries</a> or <a href="../../">open a country guide</a>.</p>
+</div>
+<h2>How it works</h2>
+<p>Fixed costs are what you pay whether you sell or not. Variable costs rise with each sale. What a unit leaves after its variable cost pays the fixed costs. Break-even units are the fixed costs divided by that amount, rounded up.</p>
+<h2>Frequently asked questions</h2>
+<details><summary>What is the break-even point?</summary>
+<p>The level of sales at which your income equals your costs: no profit and no loss. Below it you lose money, above it you make a profit.</p></details>
+<details><summary>How is it calculated?</summary>
+<p>Divide your fixed costs by what each unit leaves after its own costs (price minus variable cost per unit). The result is the number of units to sell to cover your fixed costs.</p></details>
+<details><summary>What counts as a fixed cost?</summary>
+<p>Costs you pay whether you sell or not: rent, insurance, subscriptions, salaries. Variable costs change with each sale: materials, packaging, delivery, payment fees.</p></details>
+<div class="cta">
+<p><strong>Tax guides, country by country</strong><br>Free, no sign-up, with links to the official tax authorities.</p>
+<a class="btn" href="../../">See all countries</a>
+</div>
+<p class="support" style="margin:28px 0 0;padding-top:14px;border-top:1px solid rgba(128,128,128,.3);font-size:.92rem">Pa a Pa stays free. If this tool helped you, you can <a href="https://buy.stripe.com/7sYbJ08u2gp3cDU71n3oA00" target="_blank" rel="noopener">support it freely</a> (secure payment by Stripe).</p>
+</main>
+<footer>
+<div class="wrap">
+<p>Pa a Pa World : free business tax guides and tools, no sign-up. Figures are planning estimates, not accounting, tax or legal advice.</p>
+<p><a href="../../">Pa a Pa World</a> · <a href="../../../">Pa a Pa (français)</a> · <a href="../../../caribbean/">Pa a Pa Caribbean</a> · <a href="../../../confidentialite.html">Privacy</a></p>
+</div>
+</footer>
+</body>
+</html>

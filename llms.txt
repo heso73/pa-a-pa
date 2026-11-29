@@ -86,6 +86,7 @@
 - https://heso73.github.io/pa-a-pa/modeles-gratuits.html
 
 ## Guides (English)
+- https://heso73.github.io/pa-a-pa/world/tools/break-even-calculator/
 - https://heso73.github.io/pa-a-pa/world/compare/
 - https://heso73.github.io/pa-a-pa/world/nigeria/guides/vat-small-business-exemption-nigeria/
 - https://heso73.github.io/pa-a-pa/world/malaysia/guides/sst-registration-threshold-malaysia/
