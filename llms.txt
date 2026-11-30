@@ -111,6 +111,7 @@
 - https://heso73.github.io/pa-a-pa/world/australia/guides/gst-registration-threshold-australia/
 - https://heso73.github.io/pa-a-pa/world/canada/guides/gst-hst-small-supplier-threshold-canada/
 - https://heso73.github.io/pa-a-pa/world/united-kingdom/guides/vat-registration-threshold-uk/
+- https://heso73.github.io/pa-a-pa/world/united-kingdom/guides/self-assessment-trading-allowance-uk/
 - https://heso73.github.io/pa-a-pa/caribbean/guides/why-small-businesses-fail/
 - https://heso73.github.io/pa-a-pa/caribbean/guides/how-to-start-a-business-in-the-caribbean/
 - https://heso73.github.io/pa-a-pa/caribbean/guides/fixed-costs-vs-variable-costs/
