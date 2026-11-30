@@ -106,6 +106,7 @@
 - https://heso73.github.io/pa-a-pa/world/south-africa/guides/vat-registration-threshold-south-africa/
 - https://heso73.github.io/pa-a-pa/world/new-zealand/guides/gst-registration-threshold-new-zealand/
 - https://heso73.github.io/pa-a-pa/world/ireland/guides/vat-registration-threshold-ireland/
+- https://heso73.github.io/pa-a-pa/world/ireland/guides/self-employed-registration-preliminary-tax-ireland/
 - https://heso73.github.io/pa-a-pa/world/united-states/guides/self-employment-tax-threshold-us/
 - https://heso73.github.io/pa-a-pa/world/united-states/guides/estimated-tax-payments-self-employed-us/
 - https://heso73.github.io/pa-a-pa/world/philippines/guides/vat-threshold-8-percent-tax-philippines/
