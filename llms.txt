@@ -193,3 +193,11 @@
 - https://heso73.github.io/pa-a-pa/caribbean/guides/how-to-register-for-vat-saint-lucia/
 - https://heso73.github.io/pa-a-pa/caribbean/guides/how-to-register-your-business-bbo-aruba/
 - https://heso73.github.io/pa-a-pa/caribbean/es/guias/como-crear-una-mipyme-en-cuba/
+- https://heso73.github.io/pa-a-pa/world/es/herramientas/calculadora-punto-de-equilibrio/
+- https://heso73.github.io/pa-a-pa/world/es/herramientas/calculadora-precio-y-margen/
+- https://heso73.github.io/pa-a-pa/world/es/herramientas/calculadora-flujo-de-caja/
+- https://heso73.github.io/pa-a-pa/world/es/herramientas/calculadora-sueldo-emprendedor/
+- https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-seuil-de-rentabilite/
+- https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-prix-et-marge/
+- https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-tresorerie/
+- https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-remuneration-dirigeant/

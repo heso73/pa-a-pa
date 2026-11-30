@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061440">
+<title>Calculateur de seuil de rentabilité pour une petite entreprise : gratuit, tous pays</title>
+<meta name="description" content="Découvrez combien vous devez vendre chaque mois pour couvrir vos coûts. Saisissez charges fixes, prix et coût par unité, dans n’importe quelle devise. Gratuit, sans inscription.">
+<link rel="canonical" href="https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-seuil-de-rentabilite/">
+<link rel="alternate" hreflang="en" href="https://heso73.github.io/pa-a-pa/world/tools/break-even-calculator/">
+<link rel="alternate" hreflang="es" href="https://heso73.github.io/pa-a-pa/world/es/herramientas/calculadora-punto-de-equilibrio/">
+<link rel="alternate" hreflang="fr" href="https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-seuil-de-rentabilite/">
+<link rel="alternate" hreflang="x-default" href="https://heso73.github.io/pa-a-pa/world/tools/break-even-calculator/">
+<meta name="robots" content="index,follow,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Pa a Pa World">
+<meta property="og:title" content="Calculateur de seuil de rentabilité pour une petite entreprise : gratuit, tous pays">
+<meta property="og:description" content="Découvrez combien vous devez vendre chaque mois pour couvrir vos coûts. Saisissez charges fixes, prix et coût par unité, dans n’importe quelle devise. Gratuit, sans inscription.">
+<meta property="og:url" content="https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-seuil-de-rentabilite/">
+<meta property="og:image" content="https://heso73.github.io/pa-a-pa/caribbean/icons/og-fr.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../../caribbean/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../../../../caribbean/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7FC; --surface:#FFFFFF; --ink:#0B1B3A; --muted:#51628A; --line:#D6E0EE;
+  --lagon:#0B4FA0; --lagon-soft:#E6EFFB; --madras:#22B8CF; --coral:#C8453A; --leaf:#2F8F5B; --amber-soft:#FFF3D6; --amber-soft:#FFF3D6;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#060F26; --surface:#0D1B3D; --ink:#E8EEF9; --muted:#9FB0CF; --line:#1E2F57; --lagon:#6BAEF5; --lagon-soft:#122552; --madras:#5CD3E6; --coral:#F0786C; --leaf:#6CCB92; --amber-soft:#3A2F14; }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{background:linear-gradient(135deg,#061440 0%,#0A3585 60%,#0B5EA8 100%);color:#F4F7FC}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--serif);font-size:1.35rem;color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--lagon);color:#fff;font:600 1rem var(--sans);text-decoration:none;padding:12px 22px;border-radius:999px}
+.btn.small{padding:8px 16px;font-size:.95rem}
+.btn.ghost{background:none;color:var(--lagon);border:1.5px solid var(--lagon)}
+@media (prefers-color-scheme:dark){.btn{color:#06122B}}
+.top .btn{background:#F5B83D;color:#0B1B3A}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:32px 0 16px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.25;margin:40px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:1.15rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.box ul{margin:0;padding-left:1.2em}
+.box li{margin:6px 0}
+.formula{background:var(--lagon-soft);border-radius:16px;padding:16px 20px;font-weight:600;font-size:1.1rem;margin:16px 0}
+p.small{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:1rem;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--lagon-soft);border-bottom:0}
+.scrollx{overflow-x:auto}
+.cta{background:var(--lagon-soft);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin:36px 0;text-align:center}
+.cta p{margin:0 0 14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 2px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--muted);font-size:.92rem}
+a{color:var(--lagon)}
+
+.related{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:30px 0}.related ul{margin:8px 0 0;padding-left:1.2em}.related li{margin:6px 0}.crumbs{font-size:.92rem;color:var(--muted);margin:22px 0 0}.crumbs a{color:var(--muted)}
+.calc label{display:block;font-weight:600;margin:12px 0 6px}
+.calc input[type=number],.calc select{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.calc .chk{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-weight:400}
+.calc .chk input{margin-top:6px}
+#res{margin-top:16px;border-radius:12px;padding:14px 16px;background:var(--lagon-soft);font-weight:600}
+#res.warn{background:var(--amber-soft)}
+.next{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:30px 0}.next h2{margin-top:0}.next ol{margin:10px 0 0;padding-left:1.3em}.next li{margin:12px 0}.next li strong{display:block}.skip{position:absolute;left:-999px;top:8px;background:#F5B83D;color:#0B1B3A;padding:10px 16px;border-radius:8px;font-weight:600;z-index:10}.skip:focus{left:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #F5B83D;outline-offset:2px}.ck input{width:26px;height:26px}.calc input[type=text]{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Calculateur de seuil de rentabilité", "url": "https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-seuil-de-rentabilite/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "isPartOf": {"@type": "WebSite", "name": "Pa a Pa", "url": "https://heso73.github.io/pa-a-pa/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Qu’est-ce que le seuil de rentabilité ?", "acceptedAnswer": {"@type": "Answer", "text": "Le niveau de ventes où vos revenus égalent vos coûts : ni bénéfice ni perte. En dessous, vous perdez de l’argent ; au-dessus, vous faites un bénéfice."}}, {"@type": "Question", "name": "Comment le calcule-t-on ?", "acceptedAnswer": {"@type": "Answer", "text": "Divisez vos charges fixes par ce que dégage chaque unité après ses propres coûts (prix moins coût variable par unité). Le résultat est le nombre d’unités à vendre pour couvrir vos charges fixes."}}, {"@type": "Question", "name": "Qu’est-ce qu’une charge fixe ?", "acceptedAnswer": {"@type": "Answer", "text": "Coûts que vous payez que vous vendiez ou non : loyer, assurances, abonnements, salaires. Les coûts variables changent à chaque vente : matières, emballage, livraison, frais de paiement."}}]}]}</script>
+<script src="../../../../stats.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../../../">Pa a Pa World</a>
+<a class="btn small" href="../../../">Tous les pays</a>
+</div>
+</header>
+<main class="wrap" id="main">
+<p class="crumbs"><a href="../../../">Pa a Pa World</a> › Calculateur de seuil de rentabilité</p>
+<p class="small langs">Langues : <a href="../../../tools/break-even-calculator/" hreflang="en" lang="en">English</a> · <a href="../../../es/herramientas/calculadora-punto-de-equilibrio/" hreflang="es" lang="es">Español</a> · <strong>Français</strong></p>
+<h1>Calculateur de seuil de rentabilité</h1>
+<p class="lead">Combien devez-vous vendre chaque mois rien que pour couvrir vos coûts ? Renseignez vos charges, votre prix et la rémunération dont vous avez besoin, dans n’importe quelle devise. Ça fonctionne de la même façon dans tous les pays.</p>
+<div class="box calc">
+<label for="cur">Devise (facultatif)</label>
+<select id="cur"><option value="">Sans symbole</option><option value="$">$ dollar américain</option><option value="€">€ Euro</option><option value="£">£ livre sterling</option><option value="C$">C$ dollar canadien</option><option value="A$">A$ dollar australien</option><option value="NZ$">NZ$ dollar néo-zélandais</option><option value="S$">S$ dollar de Singapour</option><option value="₹">₹ roupie indienne</option><option value="₦">₦ naira nigérian</option><option value="GH₵">GH₵ cedi ghanéen</option><option value="KES ">KES shilling kényan</option><option value="R">R rand sud-africain</option><option value="AED ">AED dirham des EAU</option><option value="RM">RM ringgit malaisien</option><option value="₱">₱ peso philippin</option><option value="CFA ">franc CFA</option><option value="J$">J$ dollar jamaïcain</option><option value="TT$">TT$ dollar de Trinité-et-Tobago</option><option value="XCD ">XCD dollar des Caraïbes orientales</option><option value="MAD ">MAD dirham marocain</option><option value="CHF ">CHF franc suisse</option></select>
+<label for="fx">Charges fixes par mois (loyer, assurances, abonnements, salaires)</label>
+<input type="number" id="fx" min="0" step="any" placeholder="ex. 1500">
+<label for="pr">Prix de vente par unité</label>
+<input type="number" id="pr" min="0" step="any" placeholder="ex. 25">
+<label for="vc">Coût variable par unité (matières, emballage, livraison, frais de paiement)</label>
+<input type="number" id="vc" min="0" step="any" placeholder="ex. 10">
+<label for="tp">Ce que vous devez vous verser chaque mois, votre propre rémunération (facultatif)</label>
+<input type="number" id="tp" min="0" step="any" placeholder="ex. 1000">
+<div id="res" aria-live="polite">Saisissez vos chiffres pour voir le résultat.</div>
+</div>
+<script>
+(function(){
+ function v(i){return parseFloat(document.getElementById(i).value);}
+ function fmt(n){var c=document.getElementById('cur').value;return c+Math.round(n).toLocaleString('fr-FR');}
+ function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0;
+ if(!(f>=0)||!(p>0)||!(c>=0)){return ['','Saisissez vos charges fixes, votre prix et votre coût variable pour voir le résultat.'];}
+ var m=p-c;
+ if(m<=0)return ['warn','Chaque unité coûte autant que son prix de vente, ou plus : vous ne couvrez donc jamais vos charges fixes. Augmentez le prix ou baissez le coût variable.'];
+ var u=Math.ceil(f/m),r=u*p,ut=Math.ceil((f+t)/m);
+ var s='Chaque unité dégage '+fmt(m)+' ('+Math.round(m/p*100)+' % du prix). Vous atteignez le seuil de rentabilité à '+u.toLocaleString('fr-FR')+' unités par mois, soit '+fmt(r)+' de ventes par mois et '+fmt(r*12)+' par an.';
+ if(t>0)s+=' Pour vous verser '+fmt(t)+' par mois, vendez '+ut.toLocaleString('fr-FR')+' unités par mois : '+fmt(ut*p)+' de ventes par mois et '+fmt(ut*p*12)+' par an.';
+ return ['',s];}
+ function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
+ Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
+})();
+</script>
+<p class="small">Estimation de planification avec un seul produit ou un prix moyen. Les impôts et la saisonnalité ne sont pas inclus. Votre propre rémunération va dans la dernière case, pas dans les charges fixes.</p>
+<div class="box">
+<strong>Vérifiez ensuite le côté fiscal</strong>
+<p style="margin:8px 0 0">Votre chiffre d’affaires annuel au seuil de rentabilité est le chiffre à comparer au seuil d’immatriculation de votre pays pour la TVA, la GST ou la taxe de vente. <a href="../../../compare/">Comparez les seuils de 15 pays (en anglais)</a>, <a href="../calculateur-prix-et-marge/">fixez votre prix</a> or <a href="../../../">ouvrez un guide pays (en anglais)</a>.</p>
+</div>
+<h2>Comment ça marche</h2>
+<p>Les charges fixes sont ce que vous payez que vous vendiez ou non. Les coûts variables augmentent avec chaque vente. Ce que dégage une unité après son coût variable paie les charges fixes. Le nombre d’unités au seuil de rentabilité est égal aux charges fixes divisées par ce montant, arrondi à l’unité supérieure.</p>
+<h2>Questions fréquentes</h2>
+<details><summary>Qu’est-ce que le seuil de rentabilité ?</summary>
+<p>Le niveau de ventes où vos revenus égalent vos coûts : ni bénéfice ni perte. En dessous, vous perdez de l’argent ; au-dessus, vous faites un bénéfice.</p></details>
+<details><summary>Comment le calcule-t-on ?</summary>
+<p>Divisez vos charges fixes par ce que dégage chaque unité après ses propres coûts (prix moins coût variable par unité). Le résultat est le nombre d’unités à vendre pour couvrir vos charges fixes.</p></details>
+<details><summary>Qu’est-ce qu’une charge fixe ?</summary>
+<p>Coûts que vous payez que vous vendiez ou non : loyer, assurances, abonnements, salaires. Les coûts variables changent à chaque vente : matières, emballage, livraison, frais de paiement.</p></details>
+<p class="report small">Vous avez trouvé une erreur ou un chiffre périmé ? <a href="https://github.com/heso73/pa-a-pa/issues/new?title=Correction%20%3A%20Calculateur%20de%20seuil%20de%20rentabilit%C3%A9&amp;body=Page%20%3A%20https%3A%2F%2Fheso73.github.io%2Fpa-a-pa%2Fworld%2Ffr%2Foutils%2Fcalculateur-seuil-de-rentabilite%2F%0A%0ACe%20qui%20est%20faux%20ou%20p%C3%A9rim%C3%A9%20%3A%0A%0ASource%20officielle%20qui%20montre%20le%20bon%20chiffre%20%28lien%29%20%3A%0A" rel="noopener" target="_blank">Signalez-le ici</a> avec un lien vers la source officielle. Nous vérifions et corrigeons la page.</p>
+<div class="cta">
+<p><strong>Guides fiscaux, pays par pays</strong><br>Gratuit, sans inscription, avec des liens vers les administrations fiscales officielles.</p>
+<a class="btn" href="../../../">Voir tous les pays</a>
+</div>
+<p class="support" style="margin:28px 0 0;padding-top:14px;border-top:1px solid rgba(128,128,128,.3);font-size:.92rem">Pa a Pa reste gratuit. Si cet outil vous a aidé, vous pouvez <a href="https://buy.stripe.com/7sYbJ08u2gp3cDU71n3oA00" target="_blank" rel="noopener">le soutenir librement</a> (paiement sécurisé par Stripe).</p>
+</main>
+<footer>
+<div class="wrap">
+<p>Pa a Pa World : guides fiscaux et outils gratuits pour entreprises, sans inscription. Les chiffres sont des estimations de planification, pas des conseils comptables, fiscaux ni juridiques.</p>
+<p><a href="../../../">Pa a Pa World</a> · <a href="../../../../">Pa a Pa (français)</a> · <a href="../../../../caribbean/">Pa a Pa Caribbean</a> · <a href="../../../about/">À propos et méthode (en anglais)</a> · <a href="../../../about/#privacy">Confidentialité (en anglais)</a></p>
+</div>
+</footer>
+</body>
+</html>
