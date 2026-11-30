@@ -100,6 +100,7 @@
 - https://heso73.github.io/pa-a-pa/world/malaysia/guides/sst-registration-threshold-malaysia/
 - https://heso73.github.io/pa-a-pa/world/malaysia/guides/income-tax-return-form-b-self-employed-malaysia/
 - https://heso73.github.io/pa-a-pa/world/united-arab-emirates/guides/vat-registration-threshold-uae/
+- https://heso73.github.io/pa-a-pa/world/united-arab-emirates/guides/corporate-tax-natural-persons-uae/
 - https://heso73.github.io/pa-a-pa/world/ghana/guides/vat-registration-threshold-ghana/
 - https://heso73.github.io/pa-a-pa/world/ghana/guides/income-tax-return-tax-stamp-self-employed-ghana/
 - https://heso73.github.io/pa-a-pa/world/india/guides/gst-registration-threshold-india/
