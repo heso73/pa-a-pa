@@ -115,7 +115,7 @@ a{color:var(--lagon)}
  var T=v('t'),W=v('w'),P=v('p'),owe=T-W;
  if(owe<1000)return ['','After withholding and refundable credits you would owe '+fmt(Math.max(0,owe))+', which is under $1,000. You generally avoid the underpayment penalty.'];
  var target=document.getElementById('p').value===''?0.9*T:Math.min(0.9*T,P),need=Math.max(0,target-W);
- return ['warn','You would owe '+fmt(owe)+', which is $1,000 or more, so you generally have to pay estimated tax. To avoid the penalty, withholding plus estimated payments must reach the smaller of 90% of this year&#39;s tax'+(document.getElementById('p').value===''?'':' and 100% of last year&#39;s tax')+': that is about '+fmt(need)+' in estimated payments, or '+fmt(need/4)+' in each of four equal payments.'];}
+ return ['warn','You would owe '+fmt(owe)+', which is $1,000 or more, so you generally have to pay estimated tax. To avoid the penalty, withholding plus estimated payments must reach '+(document.getElementById('p').value===''?'at least 90% of this year&#39;s tax (or 100% of last year&#39;s tax, if that is smaller)':'the smaller of 90% of this year&#39;s tax and 100% of last year&#39;s tax')+': that is about '+fmt(need)+' in estimated payments, or '+fmt(need/4)+' in each of four equal payments.'];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.innerHTML=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
 })();
