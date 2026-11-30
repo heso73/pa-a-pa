@@ -201,3 +201,6 @@
 - https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-prix-et-marge/
 - https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-tresorerie/
 - https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-remuneration-dirigeant/
+- https://heso73.github.io/pa-a-pa/world/es/guias/colombia-iva-no-responsable-3500-uvt/
+- https://heso73.github.io/pa-a-pa/world/es/guias/mexico-iva-sin-umbral-resico/
+- https://heso73.github.io/pa-a-pa/world/fr/guides/maroc-tva-seuil-500000-auto-entrepreneur/

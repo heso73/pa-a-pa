@@ -1,6 +1,6 @@
 {
  "name": "Pa a Pa World: small business tax registration thresholds",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "licence_note": "Planning information, not tax advice. Always confirm with the tax authority.",
  "countries": [
   {
@@ -366,6 +366,101 @@
    ],
    "verification_note": "Figures checked on 29 November 2026 against the official sources above.",
    "checked_on": "2026-11-29"
+  },
+  {
+   "country": "Colombia",
+   "region": "Americas",
+   "tax": "IVA",
+   "language": "es",
+   "main_threshold": "3.500 UVT en ingresos brutos ($183.309.000 con la UVT de 2026), más otras seis condiciones",
+   "deadline_to_register": "Antes de firmar un contrato gravado de 3.500 UVT o más; ver guía",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/es/guias/colombia-iva-no-responsable-3500-uvt/",
+   "official_sources": [
+    {
+     "title": "DIAN: Comunicado de prensa 128, UVT 2026 de $52.374",
+     "url": "https://www.dian.gov.co/Prensa/Paginas/NG-Comunicado-de-Prensa-128-2025.aspx"
+    },
+    {
+     "title": "DIAN: Responsabilidades del RUT, No responsable de IVA (código 49)",
+     "url": "https://www.dian.gov.co/impuestos/RUT/Paginas/Responsabilidades-y-Usuarios-Aduaneros.aspx"
+    },
+    {
+     "title": "Secretaría del Senado: Estatuto Tributario, artículo 437",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr017.html"
+    },
+    {
+     "title": "DIAN: Concepto 17279 de 2025",
+     "url": "https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_17279_2025.htm"
+    },
+    {
+     "title": "Corte Constitucional, Sentencia C-379 de 2020 (texto del parágrafo 3)",
+     "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?id=30039837"
+    }
+   ],
+   "verification_note": "Figures checked on 30 November 2026 against the official sources above.",
+   "checked_on": "2026-11-30"
+  },
+  {
+   "country": "Mexico",
+   "region": "Americas",
+   "tax": "IVA",
+   "language": "es",
+   "main_threshold": "Sin monto mínimo de ingresos para el IVA; RESICO de personas físicas: ingresos menores a MXN 3.5 millones al año",
+   "deadline_to_register": "Dentro del mes siguiente al inicio de operaciones (inscripción en el RFC)",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/es/guias/mexico-iva-sin-umbral-resico/",
+   "official_sources": [
+    {
+     "title": "Cámara de Diputados: Ley del Impuesto al Valor Agregado",
+     "url": "http://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf"
+    },
+    {
+     "title": "SAT: Declaración de pagos mensuales y definitivos, RESICO",
+     "url": "https://wwwmat.sat.gob.mx/declaracion/53359/simulador-de-declaraciones-de-pagos-mensuales-y-definitivos"
+    },
+    {
+     "title": "SAT: Requisitos y obligaciones para permanecer en el RESICO",
+     "url": "https://www.gob.mx/sat/prensa/requisitos-y-obligaciones-para-personas-fisicas-que-busquen-permanecer-en-el-resico-003-2024"
+    },
+    {
+     "title": "SAT: Anexo 2 de la Resolución Miscelánea Fiscal para 2026 (compilado)",
+     "url": "https://wwwnp.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/compiladas/Compilado_PrimeraModificacion_Anexo2_RMF2026-17072026.pdf"
+    }
+   ],
+   "verification_note": "Figures checked on 30 November 2026 against the official sources above.",
+   "checked_on": "2026-11-30"
+  },
+  {
+   "country": "Morocco",
+   "region": "Africa",
+   "tax": "TVA",
+   "language": "fr",
+   "main_threshold": "500 000 DH (fabricants et prestataires personnes physiques) ; auto-entrepreneur : 500 000 DH ou 200 000 DH",
+   "deadline_to_register": "Voir le guide",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/fr/guides/maroc-tva-seuil-500000-auto-entrepreneur/",
+   "official_sources": [
+    {
+     "title": "DGI : Code général des impôts 2026",
+     "url": "https://tax.gov.ma/wps/wcm/connect/08712531-1e81-4e28-a38b-2bd9edf8e09e/CGI+2026+FR.pdf?MOD=AJPERES"
+    },
+    {
+     "title": "DGI : Régime fiscal de l’auto-entrepreneur (guide)",
+     "url": "https://www.tax.gov.ma/wps/wcm/connect/5bdd705f-743c-4570-bd21-834fc34b2a0c/Guide__AE+_VFF+_+2024-CODE+QR.pdf?MOD=AJPERES"
+    },
+    {
+     "title": "DGI : Note circulaire n° 733 (loi de finances 2023)",
+     "url": "https://www.tax.gov.ma/wps/wcm/connect/070abc0f-a958-4cf9-84be-7e9b76434063/NC+N%C2%B0+733+relative+aux+mesures+fiscales+de+la+LF+2023+vf.pdf?MOD=AJPERES"
+    },
+    {
+     "title": "DGI : Dossier loi de finances 2020 (seuil de 500 000 DH)",
+     "url": "https://www.tax.gov.ma/wps/wcm/connect/9df4ffe9-351a-4a40-a6ce-1a2b1f8158b6/00-Fr-Dossier-DGI+news+LF+2020.pdf?MOD=AJPERES"
+    },
+    {
+     "title": "DGI : Note circulaire n° 736 (loi de finances 2025)",
+     "url": "https://www.tax.gov.ma/wps/wcm/connect/ad04626f-6168-40d0-8f70-8e453a925bdc/Note+Circulaire++n%C2%B0+736+relative+aux+mesures+fiscales+de+la+LF+2025.pdf?MOD=AJPERES"
+    }
+   ],
+   "verification_note": "Figures checked on 30 November 2026 against the official sources above.",
+   "checked_on": "2026-11-30"
   }
  ]
 }
