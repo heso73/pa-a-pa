@@ -201,6 +201,12 @@
 - https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-prix-et-marge/
 - https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-tresorerie/
 - https://heso73.github.io/pa-a-pa/world/fr/outils/calculateur-remuneration-dirigeant/
+- https://heso73.github.io/pa-a-pa/world/es/herramientas/lista-para-lanzar-tu-negocio/
+- https://heso73.github.io/pa-a-pa/world/es/herramientas/seguimiento-de-ventas-con-alerta/
+- https://heso73.github.io/pa-a-pa/world/es/herramientas/comparar-umbrales-por-pais/
+- https://heso73.github.io/pa-a-pa/world/fr/outils/liste-pour-lancer-votre-entreprise/
+- https://heso73.github.io/pa-a-pa/world/fr/outils/suivi-des-ventes-avec-alerte/
+- https://heso73.github.io/pa-a-pa/world/fr/outils/comparer-seuils-par-pays/
 - https://heso73.github.io/pa-a-pa/world/es/guias/colombia-iva-no-responsable-3500-uvt/
 - https://heso73.github.io/pa-a-pa/world/es/guias/mexico-iva-sin-umbral-resico/
 - https://heso73.github.io/pa-a-pa/world/fr/guides/maroc-tva-seuil-500000-auto-entrepreneur/

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061440">
+<title>Comparez les seuils de TVA et de GST par pays</title>
+<meta name="description" content="Un seul tableau pour comparer les seuils d’immatriculation fiscale des petites entreprises dans 18 pays : limites de TVA, de GST et de taxe de vente, délais pour s’immatriculer et lien vers chaque guide complet.">
+<link rel="canonical" href="https://heso73.github.io/pa-a-pa/world/fr/outils/comparer-seuils-par-pays/">
+<link rel="alternate" hreflang="en" href="https://heso73.github.io/pa-a-pa/world/compare/">
+<link rel="alternate" hreflang="es" href="https://heso73.github.io/pa-a-pa/world/es/herramientas/comparar-umbrales-por-pais/">
+<link rel="alternate" hreflang="fr" href="https://heso73.github.io/pa-a-pa/world/fr/outils/comparer-seuils-par-pays/">
+<link rel="alternate" hreflang="x-default" href="https://heso73.github.io/pa-a-pa/world/compare/">
+<meta name="robots" content="index,follow,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Pa a Pa World">
+<meta property="og:title" content="Comparez les seuils de TVA et de GST par pays">
+<meta property="og:description" content="Un seul tableau pour comparer les seuils d’immatriculation fiscale des petites entreprises dans 18 pays : limites de TVA, de GST et de taxe de vente, délais pour s’immatriculer et lien vers chaque guide complet.">
+<meta property="og:url" content="https://heso73.github.io/pa-a-pa/world/fr/outils/comparer-seuils-par-pays/">
+<meta property="og:image" content="https://heso73.github.io/pa-a-pa/caribbean/icons/og-fr.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../../caribbean/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../../../../caribbean/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7FC; --surface:#FFFFFF; --ink:#0B1B3A; --muted:#51628A; --line:#D6E0EE;
+  --lagon:#0B4FA0; --lagon-soft:#E6EFFB; --madras:#22B8CF; --coral:#C8453A; --leaf:#2F8F5B; --amber-soft:#FFF3D6; --amber-soft:#FFF3D6;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#060F26; --surface:#0D1B3D; --ink:#E8EEF9; --muted:#9FB0CF; --line:#1E2F57; --lagon:#6BAEF5; --lagon-soft:#122552; --madras:#5CD3E6; --coral:#F0786C; --leaf:#6CCB92; --amber-soft:#3A2F14; }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{background:linear-gradient(135deg,#061440 0%,#0A3585 60%,#0B5EA8 100%);color:#F4F7FC}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--serif);font-size:1.35rem;color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--lagon);color:#fff;font:600 1rem var(--sans);text-decoration:none;padding:12px 22px;border-radius:999px}
+.btn.small{padding:8px 16px;font-size:.95rem}
+.btn.ghost{background:none;color:var(--lagon);border:1.5px solid var(--lagon)}
+@media (prefers-color-scheme:dark){.btn{color:#06122B}}
+.top .btn{background:#F5B83D;color:#0B1B3A}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:32px 0 16px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.25;margin:40px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:1.15rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.box ul{margin:0;padding-left:1.2em}
+.box li{margin:6px 0}
+.formula{background:var(--lagon-soft);border-radius:16px;padding:16px 20px;font-weight:600;font-size:1.1rem;margin:16px 0}
+p.small{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:1rem;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--lagon-soft);border-bottom:0}
+.scrollx{overflow-x:auto}
+.cta{background:var(--lagon-soft);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin:36px 0;text-align:center}
+.cta p{margin:0 0 14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 2px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--muted);font-size:.92rem}
+a{color:var(--lagon)}
+
+.related{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:30px 0}.related ul{margin:8px 0 0;padding-left:1.2em}.related li{margin:6px 0}.crumbs{font-size:.92rem;color:var(--muted);margin:22px 0 0}.crumbs a{color:var(--muted)}
+.calc label{display:block;font-weight:600;margin:12px 0 6px}
+.calc input[type=number],.calc select{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.calc .chk{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-weight:400}
+.calc .chk input{margin-top:6px}
+#res{margin-top:16px;border-radius:12px;padding:14px 16px;background:var(--lagon-soft);font-weight:600}
+#res.warn{background:var(--amber-soft)}
+.next{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:30px 0}.next h2{margin-top:0}.next ol{margin:10px 0 0;padding-left:1.3em}.next li{margin:12px 0}.next li strong{display:block}.skip{position:absolute;left:-999px;top:8px;background:#F5B83D;color:#0B1B3A;padding:10px 16px;border-radius:8px;font-weight:600;z-index:10}.skip:focus{left:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #F5B83D;outline-offset:2px}.ck input{width:26px;height:26px}.cl{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cl li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.cl a{font-weight:600;text-decoration:none;font-size:1.08rem}
+.cl p{margin:4px 0 0;color:var(--muted);font-size:.98rem}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.tools input,.tools select{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:inherit}
+.tools input{flex:1;min-width:200px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table.cmp{border-collapse:collapse;width:100%;min-width:680px;font-size:.97rem}
+table.cmp th,table.cmp td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+table.cmp th{background:var(--surface);font-weight:600;position:sticky;top:0}
+table.cmp tr:last-child td{border-bottom:0}
+table.cmp td a{font-weight:600;text-decoration:none}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Comparez les seuils de TVA et de GST par pays", "description": "Un seul tableau pour comparer les seuils d’immatriculation fiscale des petites entreprises dans 18 pays : limites de TVA, de GST et de taxe de vente, délais pour s’immatriculer et lien vers chaque guide complet.", "url": "https://heso73.github.io/pa-a-pa/world/fr/outils/comparer-seuils-par-pays/", "inLanguage": "fr", "isPartOf": {"@type": "WebSite", "name": "Pa a Pa", "url": "https://heso73.github.io/pa-a-pa/"}}</script>
+<script src="../../../../stats.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../../../">Pa a Pa World</a>
+<a class="btn small" href="../../../../">Pa a Pa (français)</a>
+</div>
+</header>
+<main class="wrap" id="main">
+<h1>Comparez les seuils fiscaux des petites entreprises par pays</h1>
+<p class="small langs">Langues : <a href="../../../compare/" hreflang="en" lang="en">English</a> · <a href="../../../es/herramientas/comparar-umbrales-por-pais/" hreflang="es" lang="es">Español</a> · <strong>Français</strong></p>
+<p class="lead">Les montants sont dans la devise de chaque pays : le tableau n’est donc pas trié par taille. Cherchez un pays, filtrez par région et ouvrez le guide complet avec son calculateur.</p>
+<div class="tools">
+<input type="search" id="q" placeholder="Chercher un pays ou un impôt" aria-label="Chercher un pays ou un impôt">
+<select id="rg" aria-label="Toutes les régions"><option value="">Toutes les régions</option><option value="Africa">Afrique</option><option value="Americas">Amériques</option><option value="Asia and Middle East">Asie et Moyen-Orient</option><option value="Europe">Europe</option><option value="Oceania">Océanie</option></select>
+</div>
+<div class="tw">
+<table class="cmp">
+<thead><tr><th>Pays</th><th>Impôt</th><th>Seuil principal</th><th>Délai pour s’immatriculer</th></tr></thead>
+<tbody id="tb">
+<tr data-r="Africa"><td><a href="../../../south-africa/guides/vat-registration-threshold-south-africa/">Afrique du Sud</a></td><td>TVA</td><td>R2.3 millions obligatoire, depuis le 1er avril 2026</td><td>Voir le guide</td></tr>
+<tr data-r="Oceania"><td><a href="../../../australia/guides/gst-registration-threshold-australia/">Australie</a></td><td>GST</td><td>A$75,000 de chiffre d’affaires (A$150,000 pour les organismes sans but lucratif)</td><td>21 jours</td></tr>
+<tr data-r="Americas"><td><a href="../../../canada/guides/gst-hst-small-supplier-threshold-canada/">Canada</a></td><td>GST/HST</td><td>C$30,000 : vous n’êtes plus petit fournisseur dès que vous les dépassez sur un trimestre ou sur quatre trimestres. Chauffeurs de taxi et de covoiturage commercial : inscription obligatoire dans tous les cas</td><td>29 jours</td></tr>
+<tr data-r="Americas"><td><a href="../../../es/guias/colombia-iva-no-responsable-3500-uvt/">Colombie</a></td><td>TVA</td><td>3 500 UVT de revenus bruts (183 309 000 COP avec l’UVT 2026), plus six autres conditions</td><td>Avant de signer un contrat taxable de 3 500 UVT ou plus</td></tr>
+<tr data-r="Asia and Middle East"><td><a href="../../../united-arab-emirates/guides/vat-registration-threshold-uae/">Émirats arabes unis</a></td><td>TVA</td><td>AED 375,000 obligatoire, AED 187,500 volontaire</td><td>30 jours</td></tr>
+<tr data-r="Americas"><td><a href="../../../united-states/guides/self-employment-tax-threshold-us/">États-Unis</a></td><td>Cotisation des indépendants (self-employment tax)</td><td>$400 de revenus nets</td><td>Voir le guide</td></tr>
+<tr data-r="Africa"><td><a href="../../../ghana/guides/vat-registration-threshold-ghana/">Ghana</a></td><td>TVA</td><td>GH₵750,000 pour les biens, depuis le 1er janvier 2026</td><td>Voir le guide</td></tr>
+<tr data-r="Asia and Middle East"><td><a href="../../../india/guides/gst-registration-threshold-india/">Inde</a></td><td>GST</td><td>₹40 lakh biens, ₹20 lakh services</td><td>30 jours</td></tr>
+<tr data-r="Europe"><td><a href="../../../ireland/guides/vat-registration-threshold-ireland/">Irlande</a></td><td>TVA</td><td>€85,000 biens, €42,500 services</td><td>Voir le guide</td></tr>
+<tr data-r="Africa"><td><a href="../../../kenya/guides/vat-registration-threshold-kenya/">Kenya</a></td><td>TVA</td><td>KES 5 millions par an</td><td>Voir le guide</td></tr>
+<tr data-r="Asia and Middle East"><td><a href="../../../malaysia/guides/sst-registration-threshold-malaysia/">Malaisie</a></td><td>Taxe sur les ventes et services</td><td>RM500,000 (RM1,500,000 pour certains services)</td><td>Voir le guide</td></tr>
+<tr data-r="Africa"><td><a href="../../guides/maroc-tva-seuil-500000-auto-entrepreneur/">Maroc</a></td><td>TVA</td><td>500 000 MAD (fabricants et prestataires personnes physiques) ; auto-entrepreneur : 500 000 ou 200 000 MAD</td><td>Voir le guide</td></tr>
+<tr data-r="Americas"><td><a href="../../../es/guias/mexico-iva-sin-umbral-resico/">Mexique</a></td><td>TVA</td><td>Pas de seuil de revenus pour l’IVA ; RESICO des personnes physiques : revenus inférieurs à MXN 3,5 millions</td><td>Dans le mois suivant le début d’activité (RFC)</td></tr>
+<tr data-r="Africa"><td><a href="../../../nigeria/guides/vat-small-business-exemption-nigeria/">Nigéria</a></td><td>TVA</td><td>Petite entreprise : chiffre d’affaires de ₦100 millions ou moins et immobilisations inférieures à ₦250 millions (pas de déclarations de TVA)</td><td>Voir le guide</td></tr>
+<tr data-r="Oceania"><td><a href="../../../new-zealand/guides/gst-registration-threshold-new-zealand/">Nouvelle-Zélande</a></td><td>GST</td><td>NZ$60,000 de chiffre d’affaires</td><td>21 jours</td></tr>
+<tr data-r="Asia and Middle East"><td><a href="../../../philippines/guides/vat-threshold-8-percent-tax-philippines/">Philippines</a></td><td>TVA</td><td>₱3,000,000 de ventes ou recettes brutes</td><td>Voir le guide</td></tr>
+<tr data-r="Europe"><td><a href="../../../united-kingdom/guides/vat-registration-threshold-uk/">Royaume-Uni</a></td><td>TVA</td><td>£90,000 de chiffre d’affaires imposable</td><td>30 jours après la fin du mois</td></tr>
+<tr data-r="Asia and Middle East"><td><a href="../../../singapore/guides/gst-registration-threshold-singapore/">Singapour</a></td><td>GST</td><td>S$1 million de chiffre d’affaires imposable</td><td>30 jours après la fin de l’année</td></tr>
+</tbody>
+</table>
+</div>
+<p id="none" class="small" hidden>Aucun pays ne correspond. Essayez une autre recherche.</p>
+<p class="small">Chiffres issus des administrations fiscales officielles liées dans chaque guide, vérifiés les 29 et 30 novembre 2026 (chaque guide donne sa propre note). « Voir le guide » signifie que le délai dépend de votre cas. Confirmez le montant en vigueur auprès de l’administration fiscale avant de décider.</p>
+<p class="report small">Vous avez trouvé une erreur ou un chiffre périmé ? <a href="https://github.com/heso73/pa-a-pa/issues/new?title=Correction%20%3A%20Comparez%20les%20seuils%20de%20TVA%20et%20de%20GST%20par%20pays&amp;body=Page%20%3A%20https%3A%2F%2Fheso73.github.io%2Fpa-a-pa%2Fworld%2Ffr%2Foutils%2Fcomparer-seuils-par-pays%2F%0A%0ACe%20qui%20est%20faux%20ou%20p%C3%A9rim%C3%A9%20%3A%0A%0ASource%20officielle%20qui%20montre%20le%20bon%20chiffre%20%28lien%29%20%3A%0A" rel="noopener" target="_blank">Signalez-le ici</a> avec un lien vers la source officielle. Nous vérifions et corrigeons la page.</p>
+<h2>Plus</h2>
+<ul class="cl">
+<li><a href="../../../">Tous les guides Pa a Pa World</a><p>La liste des guides, une page par pays (en anglais).</p></li>
+<li><a href="../../../../">Pa a Pa : testez votre projet d’entreprise</a><p>L’outil gratuit pour savoir si votre projet tient la route.</p></li>
+</ul>
+</main>
+<footer>
+<div class="wrap">
+<p>Pa a Pa World : guides fiscaux gratuits pour entreprises, sans inscription. Les chiffres sont des estimations de planification, pas des conseils comptables, fiscaux ni juridiques.</p>
+<p><a href="../../../">Pa a Pa World</a> · <a href="../../../../">Pa a Pa (français)</a> · <a href="../../../../caribbean/">Pa a Pa Caribbean</a> · <a href="../../../about/">À propos et méthode (en anglais)</a> · <a href="../../../about/#privacy">Confidentialité (en anglais)</a></p>
+</div>
+</footer>
+<script>
+(function(){
+var q=document.getElementById('q'),r=document.getElementById('rg'),rows=document.querySelectorAll('#tb tr'),none=document.getElementById('none');
+function f(){var s=q.value.trim().toLowerCase(),g=r.value,n=0;
+rows.forEach(function(t){var ok=(!s||t.textContent.toLowerCase().indexOf(s)>-1)&&(!g||t.getAttribute('data-r')===g);t.hidden=!ok;if(ok)n++;});
+none.hidden=n>0;}
+q.addEventListener('input',f);r.addEventListener('change',f);
+})();
+</script>
+</body>
+</html>

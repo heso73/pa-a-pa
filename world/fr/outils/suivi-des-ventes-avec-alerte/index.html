@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061440">
+<title>Suivi des ventes avec alerte de seuil TVA / GST (gratuit, 17 pays)</title>
+<meta name="description" content="Saisissez vos ventes des 12 derniers mois et voyez à quelle distance vous êtes du seuil d’immatriculation à la TVA, à la GST ou à la taxe de vente de votre pays. Gratuit, privé, reste sur votre appareil.">
+<link rel="canonical" href="https://heso73.github.io/pa-a-pa/world/fr/outils/suivi-des-ventes-avec-alerte/">
+<link rel="alternate" hreflang="en" href="https://heso73.github.io/pa-a-pa/world/tools/sales-tracker/">
+<link rel="alternate" hreflang="es" href="https://heso73.github.io/pa-a-pa/world/es/herramientas/seguimiento-de-ventas-con-alerta/">
+<link rel="alternate" hreflang="fr" href="https://heso73.github.io/pa-a-pa/world/fr/outils/suivi-des-ventes-avec-alerte/">
+<link rel="alternate" hreflang="x-default" href="https://heso73.github.io/pa-a-pa/world/tools/sales-tracker/">
+<meta name="robots" content="index,follow,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Pa a Pa World">
+<meta property="og:title" content="Suivi des ventes avec alerte de seuil TVA / GST (gratuit, 17 pays)">
+<meta property="og:description" content="Saisissez vos ventes des 12 derniers mois et voyez à quelle distance vous êtes du seuil d’immatriculation à la TVA, à la GST ou à la taxe de vente de votre pays. Gratuit, privé, reste sur votre appareil.">
+<meta property="og:url" content="https://heso73.github.io/pa-a-pa/world/fr/outils/suivi-des-ventes-avec-alerte/">
+<meta property="og:image" content="https://heso73.github.io/pa-a-pa/caribbean/icons/og-fr.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../../caribbean/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../../../../caribbean/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7FC; --surface:#FFFFFF; --ink:#0B1B3A; --muted:#51628A; --line:#D6E0EE;
+  --lagon:#0B4FA0; --lagon-soft:#E6EFFB; --madras:#22B8CF; --coral:#C8453A; --leaf:#2F8F5B; --amber-soft:#FFF3D6; --amber-soft:#FFF3D6;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#060F26; --surface:#0D1B3D; --ink:#E8EEF9; --muted:#9FB0CF; --line:#1E2F57; --lagon:#6BAEF5; --lagon-soft:#122552; --madras:#5CD3E6; --coral:#F0786C; --leaf:#6CCB92; --amber-soft:#3A2F14; }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{background:linear-gradient(135deg,#061440 0%,#0A3585 60%,#0B5EA8 100%);color:#F4F7FC}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--serif);font-size:1.35rem;color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--lagon);color:#fff;font:600 1rem var(--sans);text-decoration:none;padding:12px 22px;border-radius:999px}
+.btn.small{padding:8px 16px;font-size:.95rem}
+.btn.ghost{background:none;color:var(--lagon);border:1.5px solid var(--lagon)}
+@media (prefers-color-scheme:dark){.btn{color:#06122B}}
+.top .btn{background:#F5B83D;color:#0B1B3A}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:32px 0 16px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.25;margin:40px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:1.15rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.box ul{margin:0;padding-left:1.2em}
+.box li{margin:6px 0}
+.formula{background:var(--lagon-soft);border-radius:16px;padding:16px 20px;font-weight:600;font-size:1.1rem;margin:16px 0}
+p.small{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:1rem;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--lagon-soft);border-bottom:0}
+.scrollx{overflow-x:auto}
+.cta{background:var(--lagon-soft);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin:36px 0;text-align:center}
+.cta p{margin:0 0 14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 2px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--muted);font-size:.92rem}
+a{color:var(--lagon)}
+
+.related{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:30px 0}.related ul{margin:8px 0 0;padding-left:1.2em}.related li{margin:6px 0}.crumbs{font-size:.92rem;color:var(--muted);margin:22px 0 0}.crumbs a{color:var(--muted)}
+.calc label{display:block;font-weight:600;margin:12px 0 6px}
+.calc input[type=number],.calc select{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.calc .chk{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-weight:400}
+.calc .chk input{margin-top:6px}
+#res{margin-top:16px;border-radius:12px;padding:14px 16px;background:var(--lagon-soft);font-weight:600}
+#res.warn{background:var(--amber-soft)}
+.next{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:30px 0}.next h2{margin-top:0}.next ol{margin:10px 0 0;padding-left:1.3em}.next li{margin:12px 0}.next li strong{display:block}.skip{position:absolute;left:-999px;top:8px;background:#F5B83D;color:#0B1B3A;padding:10px 16px;border-radius:8px;font-weight:600;z-index:10}.skip:focus{left:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #F5B83D;outline-offset:2px}.ck input{width:26px;height:26px}.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.mg label{font-size:.9rem;margin:0 0 4px;display:block;color:var(--muted)}
+.bar{height:14px;border-radius:8px;background:var(--lagon-soft);border:1px solid var(--line);overflow:hidden;margin:14px 0 6px}
+.bar i{display:block;height:100%;width:0;background:var(--leaf)}
+#out.warn{background:var(--amber-soft)}.bar i.mid{background:#E0A100}.bar i.hi{background:var(--coral)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Suivi des ventes avec alerte de seuil", "url": "https://heso73.github.io/pa-a-pa/world/fr/outils/suivi-des-ventes-avec-alerte/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "isPartOf": {"@type": "WebSite", "name": "Pa a Pa", "url": "https://heso73.github.io/pa-a-pa/"}}]}</script>
+<script src="../../../../stats.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../../../">Pa a Pa World</a>
+<a class="btn small" href="../../../">Tous les pays</a>
+</div>
+</header>
+<main class="wrap" id="main">
+<p class="crumbs"><a href="../../../">Pa a Pa World</a> › Suivi des ventes</p>
+<p class="small langs">Langues : <a href="../../../tools/sales-tracker/" hreflang="en" lang="en">English</a> · <a href="../../../es/herramientas/seguimiento-de-ventas-con-alerta/" hreflang="es" lang="es">Español</a> · <strong>Français</strong></p>
+<h1>Suivi des ventes avec alerte de seuil</h1>
+<p class="lead">Notez vos ventes mois par mois et voyez à quelle distance vous êtes de la limite à partir de laquelle commence l’immatriculation à la TVA, à la GST ou à la taxe de vente. Vos chiffres restent sur cet appareil.</p>
+<div class="box calc">
+<label for="c">Votre pays</label>
+<select id="c"><option value="">Choisissez un pays</option><option value="0">Afrique du Sud</option><option value="1">Australie</option><option value="2">Canada</option><option value="3">Colombie</option><option value="4">Émirats arabes unis</option><option value="5">Ghana</option><option value="6">Inde</option><option value="7">Irlande</option><option value="8">Kenya</option><option value="9">Malaisie</option><option value="10">Maroc</option><option value="11">Mexique</option><option value="12">Nigéria</option><option value="13">Nouvelle-Zélande</option><option value="14">Philippines</option><option value="15">Royaume-Uni</option><option value="16">Singapour</option></select>
+<div id="lw" hidden><label for="l">Quelle limite ?</label><select id="l"></select></div>
+<p class="small" id="note" style="margin:10px 0 0"></p>
+</div>
+<h2>Vos ventes des 12 derniers mois</h2>
+<p class="small">Les mois vides comptent pour zéro. Utilisez les mêmes montants que l’administration fiscale (voir le guide).</p>
+<div class="mg box" id="mg"></div>
+<div class="bar" aria-hidden="true"><i id="bar"></i></div>
+<div id="out" class="box" aria-live="polite">Choisissez votre pays et saisissez vos ventes pour voir le résultat.</div>
+<p class="small">Une estimation d’alerte précoce, pas un conseil fiscal. Le critère légal, la période et les exceptions figurent dans <span id="gl">le guide du pays</span>.</p>
+<script>
+(function(){
+ var D=[{"n": "Afrique du Sud", "c": "R", "l": [["Immatriculation obligatoire : R2.3 millions", 2300000]], "note": "", "q": null, "g": "../../../south-africa/guides/vat-registration-threshold-south-africa/"}, {"n": "Australie", "c": "A$", "l": [["Chiffre d’affaires soumis à la GST : A$75,000", 75000], ["Organisme sans but lucratif : A$150,000", 150000]], "note": "", "q": null, "g": "../../../australia/guides/gst-registration-threshold-australia/"}, {"n": "Canada", "c": "C$", "l": [["Petit fournisseur : C$30,000 sur quatre trimestres", 30000]], "note": "", "q": 30000, "g": "../../../canada/guides/gst-hst-small-supplier-threshold-canada/"}, {"n": "Colombie", "c": "COP ", "l": [["Revenus bruts : 3 500 UVT (COP 183 309 000)", 183309000]], "note": "Outre le revenu, six autres conditions s’appliquent pour ne pas être responsable de l’IVA. Consultez le guide.", "q": null, "g": "../../../es/guias/colombia-iva-no-responsable-3500-uvt/"}, {"n": "Émirats arabes unis", "c": "AED ", "l": [["Immatriculation obligatoire : AED 375,000", 375000]], "note": "", "q": null, "g": "../../../united-arab-emirates/guides/vat-registration-threshold-uae/"}, {"n": "Ghana", "c": "GH₵", "l": [["Biens : GH₵750,000", 750000]], "note": "Le seuil 2026 du guide concerne les entreprises de biens. Vérifiez les services dans le guide.", "q": null, "g": "../../../ghana/guides/vat-registration-threshold-ghana/"}, {"n": "Inde", "c": "₹", "l": [["Biens : ₹40 lakh", 4000000], ["Services : ₹20 lakh", 2000000]], "note": "Des seuils plus bas s’appliquent dans les États de catégorie spéciale. Consultez le guide.", "q": null, "g": "../../../india/guides/gst-registration-threshold-india/"}, {"n": "Irlande", "c": "€", "l": [["Services : €42,500", 42500], ["Biens : €85,000", 85000]], "note": "", "q": null, "g": "../../../ireland/guides/vat-registration-threshold-ireland/"}, {"n": "Kenya", "c": "KES ", "l": [["Fournitures imposables : KES 5 millions", 5000000]], "note": "", "q": null, "g": "../../../kenya/guides/vat-registration-threshold-kenya/"}, {"n": "Malaisie", "c": "RM", "l": [["Taxe sur les ventes (fabricants) ou la plupart des services : RM500,000", 500000], ["Certains services (p. ex. santé privée) : RM1,500,000", 1500000]], "note": "", "q": null, "g": "../../../malaysia/guides/sst-registration-threshold-malaysia/"}, {"n": "Maroc", "c": "MAD ", "l": [["Fabricants et prestataires personnes physiques (exonération de TVA) : MAD 500,000", 500000], ["Auto-entrepreneur, commerce, industrie et artisanat : MAD 500,000", 500000], ["Auto-entrepreneur, prestataires de services : MAD 200,000", 200000]], "note": "Le guide explique chaque limite. Pour les commerçants, confirmez votre cas auprès de la DGI.", "q": null, "g": "../../guides/maroc-tva-seuil-500000-auto-entrepreneur/"}, {"n": "Mexique", "c": "MX$", "l": [["RESICO (personnes physiques) : MXN 3,500,000", 3500000]], "note": "L’IVA n’a pas de seuil de revenus : cette limite est celle du RESICO. Consultez le guide.", "q": null, "g": "../../../es/guias/mexico-iva-sin-umbral-resico/"}, {"n": "Nigéria", "c": "₦", "l": [["Limite de petite entreprise : ₦100 millions", 100000000]], "note": "Une petite entreprise doit aussi avoir des immobilisations inférieures à ₦250 millions, et les services professionnels ne sont pas éligibles. Consultez le guide.", "q": null, "g": "../../../nigeria/guides/vat-small-business-exemption-nigeria/"}, {"n": "Nouvelle-Zélande", "c": "NZ$", "l": [["Chiffre d’affaires : NZ$60,000", 60000]], "note": "", "q": null, "g": "../../../new-zealand/guides/gst-registration-threshold-new-zealand/"}, {"n": "Philippines", "c": "₱", "l": [["Seuil de TVA : ₱3,000,000", 3000000]], "note": "", "q": null, "g": "../../../philippines/guides/vat-threshold-8-percent-tax-philippines/"}, {"n": "Royaume-Uni", "c": "£", "l": [["Chiffre d’affaires imposable : £90,000", 90000]], "note": "", "q": null, "g": "../../../united-kingdom/guides/vat-registration-threshold-uk/"}, {"n": "Singapour", "c": "S$", "l": [["Chiffre d’affaires imposable : S$1 million", 1000000]], "note": "Le critère officiel de Singapour utilise l’année civile (du 1er janvier au 31 décembre). Ce suivi additionne les 12 derniers mois : utilisez-le comme alerte précoce et consultez le guide pour le critère officiel.", "q": null, "g": "../../../singapore/guides/gst-registration-threshold-singapore/"}];
+ var K='paapa-world-tracker-fr-v1',st={c:'',l:0,m:[]};
+ try{var r=localStorage.getItem(K);if(r)st=JSON.parse(r)||st;}catch(e){}
+ if(!st.m)st.m=[];
+ var $=function(i){return document.getElementById(i);},M=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+ function save(){try{localStorage.setItem(K,JSON.stringify(st));}catch(e){}}
+ function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+ var now=new Date(),labels=[];for(var i=11;i>=0;i--){var d=new Date(now.getFullYear(),now.getMonth()-i,1);labels.push(M[d.getMonth()]+' '+d.getFullYear());}
+ var h='';for(var j=0;j<12;j++)h+='<div><label for="m'+j+'">'+labels[j]+'</label><input type="number" id="m'+j+'" min="0" step="any" inputmode="decimal"></div>';
+ $('mg').innerHTML=h;
+ var inp=[];for(var k=0;k<12;k++){inp.push($('m'+k));if(st.m[k]!==undefined&&st.m[k]!=='')inp[k].value=st.m[k];}
+ function fmt(c,n){return c+Math.round(n).toLocaleString('fr-FR');}
+ function paint(){
+  var x=D[parseInt(st.c,10)],out=$('out'),bar=$('bar');
+  $('lw').hidden=!(x&&x.l.length>1);
+  if(!x){$('note').textContent='';bar.style.width='0';bar.className='';out.className='box';out.textContent='Choisissez votre pays et saisissez vos ventes pour voir le résultat.';return;}
+  if(x.l.length>1&&!$('l').options.length||$('l').getAttribute('data-c')!==st.c){$('l').innerHTML=x.l.map(function(o,i){return '<option value="'+i+'">'+esc(o[0])+'</option>';}).join('');$('l').setAttribute('data-c',st.c);}
+  if(!x.l[st.l])st.l=0;$('l').value=st.l;
+  $('note').textContent=x.note;
+  $('gl').innerHTML='<a href="'+x.g+'">Guide : '+esc(x.n)+'</a>';
+  var lim=x.l[st.l][1],v=inp.map(function(e){var n=parseFloat(e.value);return n>=0?n:0;}),sum=v.reduce(function(a,b){return a+b;},0);
+  var pct=sum/lim;bar.style.width=Math.min(100,Math.round(pct*100))+'%';bar.className=pct>=1?'hi':pct>=.9?'hi':pct>=.7?'mid':'';
+  if(sum===0){out.className='box';out.textContent='Saisissez vos ventes mensuelles pour voir où vous en êtes.';return;}
+  var t='12 derniers mois : '+fmt(x.c,sum)+', soit '+Math.round(pct*100)+' % de la limite ('+fmt(x.c,lim)+'). ';
+  var cls='box';
+  if(pct>=1){cls='box warn';t+='Vous êtes à la limite ou au-dessus. Vous devrez peut-être vous immatriculer : lisez dès maintenant le délai dans le guide.';}
+  else if(pct>=.9){cls='box warn';t+='Vous êtes proche. Préparez dès maintenant votre immatriculation. Marge restante : '+fmt(x.c,lim-sum)+'.';}
+  else if(pct>=.7){t+='Vous vous rapprochez. Marge restante : '+fmt(x.c,lim-sum)+'. Lisez les étapes d’immatriculation dans le guide.';}
+  else{t+='Vous êtes sous la limite. Marge restante : '+fmt(x.c,lim-sum)+'.';}
+  var pace=(v[9]+v[10]+v[11])*4;
+  if(pace>0)t+=' Au rythme de vos 3 derniers mois, un an de ventes serait de '+fmt(x.c,pace)+(pace>=lim?', au-dessus de la limite.':'.');
+  if(x.q){var best=0;for(var a=0;a<10;a++){best=Math.max(best,v[a]+v[a+1]+v[a+2]);}if(best>x.q)t+=' Vos ventes sur 3 mois consécutifs ont dépassé '+fmt(x.c,x.q)+'. La règle canadienne regarde aussi chaque trimestre civil : consultez le guide.';}
+  out.className=cls;out.textContent=t;
+ }
+ $('c').value=st.c||'';
+ $('c').addEventListener('change',function(){st.c=$('c').value;st.l=0;save();paint();});
+ $('l').addEventListener('change',function(){st.l=parseInt($('l').value,10)||0;save();paint();});
+ inp.forEach(function(e,i){e.addEventListener('input',function(){st.m[i]=e.value;save();paint();});});
+ paint();
+})();
+</script>
+<div class="box">
+<strong>Ensuite</strong>
+<p style="margin:8px 0 0">Pas encore lancé ? Utilisez la <a href="../liste-pour-lancer-votre-entreprise/">liste de lancement</a> ou le <a href="../calculateur-seuil-de-rentabilite/">calculateur de seuil de rentabilité</a>. Envie de voir d’autres pays ? <a href="../comparer-seuils-par-pays/">Comparez les seuils</a>.</p>
+</div>
+<p class="report small">Vous avez trouvé une erreur ou un chiffre périmé ? <a href="https://github.com/heso73/pa-a-pa/issues/new?title=Correction%20%3A%20Suivi%20des%20ventes%20avec%20alerte%20de%20seuil&amp;body=Page%20%3A%20https%3A%2F%2Fheso73.github.io%2Fpa-a-pa%2Fworld%2Ffr%2Foutils%2Fsuivi-des-ventes-avec-alerte%2F%0A%0ACe%20qui%20est%20faux%20ou%20p%C3%A9rim%C3%A9%20%3A%0A%0ASource%20officielle%20qui%20montre%20le%20bon%20chiffre%20%28lien%29%20%3A%0A" rel="noopener" target="_blank">Signalez-le ici</a> avec un lien vers la source officielle. Nous vérifions et corrigeons la page.</p>
+<div class="cta">
+<p><strong>Guides fiscaux, pays par pays</strong><br>Gratuit, sans inscription, avec des liens vers les administrations fiscales officielles.</p>
+<a class="btn" href="../../../">Voir tous les pays</a>
+</div>
+<p class="support" style="margin:28px 0 0;padding-top:14px;border-top:1px solid rgba(128,128,128,.3);font-size:.92rem">Pa a Pa reste gratuit. Si cet outil vous a aidé, vous pouvez <a href="https://buy.stripe.com/7sYbJ08u2gp3cDU71n3oA00" target="_blank" rel="noopener">le soutenir librement</a> (paiement sécurisé par Stripe).</p>
+</main>
+<footer>
+<div class="wrap">
+<p>Pa a Pa World : guides fiscaux et outils gratuits pour entreprises, sans inscription. Les chiffres sont des estimations de planification, pas des conseils comptables, fiscaux ni juridiques.</p>
+<p><a href="../../../">Pa a Pa World</a> · <a href="../../../../">Pa a Pa (français)</a> · <a href="../../../../caribbean/">Pa a Pa Caribbean</a> · <a href="../../../about/">À propos et méthode (en anglais)</a> · <a href="../../../about/#privacy">Confidentialité (en anglais)</a></p>
+</div>
+</footer>
+</body>
+</html>
