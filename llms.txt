@@ -104,6 +104,7 @@
 - https://heso73.github.io/pa-a-pa/world/kenya/guides/vat-registration-threshold-kenya/
 - https://heso73.github.io/pa-a-pa/world/singapore/guides/gst-registration-threshold-singapore/
 - https://heso73.github.io/pa-a-pa/world/south-africa/guides/vat-registration-threshold-south-africa/
+- https://heso73.github.io/pa-a-pa/world/south-africa/guides/provisional-tax-self-employed-south-africa/
 - https://heso73.github.io/pa-a-pa/world/new-zealand/guides/gst-registration-threshold-new-zealand/
 - https://heso73.github.io/pa-a-pa/world/new-zealand/guides/ir3-provisional-tax-self-employed-new-zealand/
 - https://heso73.github.io/pa-a-pa/world/ireland/guides/vat-registration-threshold-ireland/
