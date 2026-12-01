@@ -51,7 +51,7 @@
    "country": "Ghana",
    "region": "Africa",
    "tax": "VAT",
-   "main_threshold": "GH₵750,000 for goods, from 1 Jan 2026",
+   "main_threshold": "GH₵750,000 for goods from 1 Jan 2026; services added by the 2026 amendment (Act 1177)",
    "deadline_to_register": "See guide",
    "guide_url": "https://heso73.github.io/pa-a-pa/world/ghana/guides/vat-registration-threshold-ghana/",
    "official_sources": [
@@ -66,6 +66,10 @@
     {
      "title": "Ministry of Finance: 2027 Budget Statement",
      "url": "https://www.mofep.gov.gh/sites/default/files/budget-statements/2027-Budget-Statement-and-Economic-Policy_.pdf"
+    },
+    {
+     "title": "Parliament of Ghana: Value Added Tax (Amendment) Bill, 2026",
+     "url": "https://www.parliament.gh/docs?type=Bills&OT="
     }
    ],
    "verification_note": "Figures checked on 1 December 2026 against the official sources above.",
