@@ -405,7 +405,7 @@
    "region": "Americas",
    "tax": "IVA",
    "language": "es",
-   "main_threshold": "Sin monto mínimo de ingresos para el IVA; RESICO de personas físicas: ingresos menores a MXN 3.5 millones al año",
+   "main_threshold": "Sin monto mínimo de ingresos para el IVA; RESICO de personas físicas: ingresos menores a MXN 3.5 millones al año (MXN 5 millones desde el 1 de enero de 2027)",
    "deadline_to_register": "Dentro del mes siguiente al inicio de operaciones (inscripción en el RFC)",
    "guide_url": "https://heso73.github.io/pa-a-pa/world/es/guias/mexico-iva-sin-umbral-resico/",
    "official_sources": [
@@ -424,10 +424,14 @@
     {
      "title": "SAT: Anexo 2 de la Resolución Miscelánea Fiscal para 2026 (compilado)",
      "url": "https://wwwnp.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/compiladas/Compilado_PrimeraModificacion_Anexo2_RMF2026-17072026.pdf"
+    },
+    {
+     "title": "Cámara de Diputados: Ley del Impuesto sobre la Renta, reforma DOF 13-11-2026 (art. 113-E)",
+     "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lisr/LISR_ref09_13nov26.pdf"
     }
    ],
-   "verification_note": "Figures checked on 30 November 2026 against the official sources above.",
-   "checked_on": "2026-11-30"
+   "verification_note": "Figures checked on 1 December 2026 against the official sources above.",
+   "checked_on": "2026-12-01"
   },
   {
    "country": "Morocco",
