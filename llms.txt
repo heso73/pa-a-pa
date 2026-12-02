@@ -121,6 +121,8 @@
 - https://heso73.github.io/pa-a-pa/world/australia/guides/sole-trader-tax-return-payg-instalments-australia/
 - https://heso73.github.io/pa-a-pa/world/canada/guides/gst-hst-small-supplier-threshold-canada/
 - https://heso73.github.io/pa-a-pa/world/pt/guias/brasil-mei-limite-faturamento/
+- https://heso73.github.io/pa-a-pa/world/sri-lanka/guides/vat-registration-threshold-sri-lanka/
+- https://heso73.github.io/pa-a-pa/world/poland/guides/vat-exemption-limit-poland/
 - https://heso73.github.io/pa-a-pa/world/egypt/guides/vat-registration-threshold-egypt/
 - https://heso73.github.io/pa-a-pa/world/saudi-arabia/guides/vat-registration-threshold-saudi-arabia/
 - https://heso73.github.io/pa-a-pa/world/thailand/guides/vat-registration-threshold-thailand/

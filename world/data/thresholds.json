@@ -625,6 +625,58 @@
    ],
    "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
    "checked_on": "2026-12-02"
+  },
+  {
+   "country": "Poland",
+   "region": "Europe",
+   "tax": "VAT",
+   "main_threshold": "PLN 240,000 of sales (excluding VAT) a year",
+   "deadline_to_register": "Exemption ends from the transaction that exceeds the limit",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/poland/guides/vat-exemption-limit-poland/",
+   "official_sources": [
+    {
+     "title": "podatki.gov.pl: VAT rates and limits (Stawki i limity)",
+     "url": "https://www.podatki.gov.pl/podatki-firmowe/vat/stawki-i-limity"
+    },
+    {
+     "title": "podatki.gov.pl: Zwolnienie podmiotowe od podatku VAT",
+     "url": "https://podatki.gov.pl/poradniki-i-informatory/zwolnienie-podmiotowe-od-podatku-vat"
+    },
+    {
+     "title": "biznes.gov.pl: Kto musi płacić VAT",
+     "url": "https://www.biznes.gov.pl/pl/portal/00246"
+    },
+    {
+     "title": "biznes.gov.pl: Zarejestruj się jako podatnik VAT",
+     "url": "https://www.biznes.gov.pl/pl/portal/ou1609"
+    }
+   ],
+   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "country": "Sri Lanka",
+   "region": "Asia and Middle East",
+   "tax": "VAT",
+   "main_threshold": "LKR 60 million a year or LKR 15 million a quarter",
+   "deadline_to_register": "See guide",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/sri-lanka/guides/vat-registration-threshold-sri-lanka/",
+   "official_sources": [
+    {
+     "title": "Inland Revenue Department: Notice SEC/PN/VAT/2026-03 of 3 July 2026",
+     "url": "https://www.ird.gov.lk/en/Lists/Latest%20News%20%20Notices/Attachments/799/PN_VAT_2026-03_New_E.pdf"
+    },
+    {
+     "title": "Inland Revenue Department: Notice PN/VAT/2024-01 of 26 March 2024",
+     "url": "https://www.ird.gov.lk/en/Lists/Latest%20News%20%20Notices/Attachments/577/PN_VAT_2024_-_01_26032024%20_E.pdf"
+    },
+    {
+     "title": "Inland Revenue Department: Taxpayer guidelines for registration",
+     "url": "https://www.ird.gov.lk/en/Downloads/SiteAssets/TPR_Guidelines_2026_E.pdf"
+    }
+   ],
+   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
+   "checked_on": "2026-12-02"
   }
  ]
 }
