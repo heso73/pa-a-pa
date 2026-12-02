@@ -121,6 +121,9 @@
 - https://heso73.github.io/pa-a-pa/world/australia/guides/sole-trader-tax-return-payg-instalments-australia/
 - https://heso73.github.io/pa-a-pa/world/canada/guides/gst-hst-small-supplier-threshold-canada/
 - https://heso73.github.io/pa-a-pa/world/pt/guias/brasil-mei-limite-faturamento/
+- https://heso73.github.io/pa-a-pa/world/nigeria/guides/small-company-income-tax-nigeria/
+- https://heso73.github.io/pa-a-pa/world/united-states/guides/form-1099-k-threshold-us/
+- https://heso73.github.io/pa-a-pa/world/india/guides/gst-composition-scheme-india/
 - https://heso73.github.io/pa-a-pa/world/netherlands/guides/small-business-scheme-kor-netherlands/
 - https://heso73.github.io/pa-a-pa/world/sri-lanka/guides/vat-registration-threshold-sri-lanka/
 - https://heso73.github.io/pa-a-pa/world/poland/guides/vat-exemption-limit-poland/
