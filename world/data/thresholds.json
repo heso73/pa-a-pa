@@ -581,6 +581,50 @@
    ],
    "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
    "checked_on": "2026-12-02"
+  },
+  {
+   "country": "Saudi Arabia",
+   "region": "Asia and Middle East",
+   "tax": "VAT",
+   "main_threshold": "SAR 375,000 taxable supplies over 12 months",
+   "deadline_to_register": "Within the specified registration period (see guide)",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/saudi-arabia/guides/vat-registration-threshold-saudi-arabia/",
+   "official_sources": [
+    {
+     "title": "ZATCA: Guideline on Tax Groups under VAT Provisions (sections 1.1.2, 3.2, 3.3)",
+     "url": "https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-on-Tax-Groups-under-VAT-Provisions.pdf"
+    },
+    {
+     "title": "ZATCA: Guideline for Tax Invoicing and Records under VAT Provisions",
+     "url": "https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-for-Tax-Invoicing-and-Records-under-VAT-Provisions.pdf"
+    },
+    {
+     "title": "ZATCA FAQ: mandatory registration threshold",
+     "url": "https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQ_026.aspx"
+    }
+   ],
+   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "country": "Egypt",
+   "region": "Africa",
+   "tax": "VAT",
+   "main_threshold": "EGP 500,000 total sales over 12 months",
+   "deadline_to_register": "Within 30 days after reaching the threshold",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/egypt/guides/vat-registration-threshold-egypt/",
+   "official_sources": [
+    {
+     "title": "Egyptian Tax Authority: VAT Law No. 67 of 2016 (English)",
+     "url": "https://www.eta.gov.eg/sites/default/files/2024-02/Law-english-no.67-2016.pdf.pdf"
+    },
+    {
+     "title": "Egyptian Tax Authority: Executive Regulations of the VAT Law (English)",
+     "url": "https://www.eta.gov.eg/sites/default/files/2024-02/VAT-Executive-Regulations-English.pdf"
+    }
+   ],
+   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
+   "checked_on": "2026-12-02"
   }
  ]
 }
