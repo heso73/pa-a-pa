@@ -561,6 +561,26 @@
    ],
    "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
    "checked_on": "2026-12-02"
+  },
+  {
+   "country": "Thailand",
+   "region": "Asia and Middle East",
+   "tax": "VAT",
+   "main_threshold": "1.8 million baht annual turnover",
+   "deadline_to_register": "Within 30 days after income reaches the threshold",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/thailand/guides/vat-registration-threshold-thailand/",
+   "official_sources": [
+    {
+     "title": "Revenue Department: Value Added Tax",
+     "url": "https://www.rd.go.th/english/6043.html"
+    },
+    {
+     "title": "Revenue Department: FAQs on VAT for electronic services",
+     "url": "https://eservice.rd.go.th/rd-ves-web/assets/pdf/eService-FAQs.pdf"
+    }
+   ],
+   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
+   "checked_on": "2026-12-02"
   }
  ]
 }
