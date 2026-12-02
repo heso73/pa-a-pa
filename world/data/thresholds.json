@@ -537,6 +537,30 @@
    ],
    "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
    "checked_on": "2026-12-02"
+  },
+  {
+   "country": "Indonesia",
+   "region": "Asia and Middle East",
+   "tax": "VAT (PPN)",
+   "main_threshold": "Rp4.8 billion gross turnover in a financial year (PKP registration)",
+   "deadline_to_register": "End of the following month",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/indonesia/guides/vat-pkp-threshold-indonesia/",
+   "official_sources": [
+    {
+     "title": "Directorate General of Taxes: Pengusaha",
+     "url": "https://www.pajak.go.id/en/node/38682"
+    },
+    {
+     "title": "Directorate General of Taxes: the limit raised to Rp4.8 billion",
+     "url": "https://www.pajak.go.id/en/node/8899"
+    },
+    {
+     "title": "Directorate General of Taxes: PMK 164 of 2023 on SME tax",
+     "url": "https://www.pajak.go.id/en/node/104146"
+    }
+   ],
+   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
+   "checked_on": "2026-12-02"
   }
  ]
 }
