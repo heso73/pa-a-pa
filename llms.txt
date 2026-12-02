@@ -121,6 +121,10 @@
 - https://heso73.github.io/pa-a-pa/world/australia/guides/sole-trader-tax-return-payg-instalments-australia/
 - https://heso73.github.io/pa-a-pa/world/canada/guides/gst-hst-small-supplier-threshold-canada/
 - https://heso73.github.io/pa-a-pa/world/pt/guias/brasil-mei-limite-faturamento/
+- https://heso73.github.io/pa-a-pa/world/indonesia/guides/final-income-tax-umkm-indonesia/
+- https://heso73.github.io/pa-a-pa/world/japan/guides/blue-return-special-deduction-japan/
+- https://heso73.github.io/pa-a-pa/world/kenya/guides/turnover-tax-kenya/
+- https://heso73.github.io/pa-a-pa/world/germany/guides/trade-tax-allowance-gewerbesteuer-germany/
 - https://heso73.github.io/pa-a-pa/world/nigeria/guides/small-company-income-tax-nigeria/
 - https://heso73.github.io/pa-a-pa/world/united-states/guides/form-1099-k-threshold-us/
 - https://heso73.github.io/pa-a-pa/world/india/guides/gst-composition-scheme-india/
