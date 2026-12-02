@@ -677,6 +677,34 @@
    ],
    "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
    "checked_on": "2026-12-02"
+  },
+  {
+   "country": "Netherlands",
+   "region": "Europe",
+   "tax": "VAT",
+   "main_threshold": "€20,000 turnover per calendar year (KOR)",
+   "deadline_to_register": "Deregister straight away when turnover goes over the limit",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/netherlands/guides/small-business-scheme-kor-netherlands/",
+   "official_sources": [
+    {
+     "title": "Netherlands Tax Administration: Kleineondernemersregeling (KOR)",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/hoe_werkt_de_btw/nieuwe-kleineondernemersregeling/"
+    },
+    {
+     "title": "Netherlands Tax Administration: conditions for the KOR",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/kor-voorwaarden"
+    },
+    {
+     "title": "Netherlands Tax Administration: what taking part in the KOR means",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/hoe_werkt_de_btw/kleineondernemersregeling/wat-betekent-meedoen-met-de-kleineondernemersregeling/wat-betekent-meedoen-met-de-kleineondernemersregeling"
+    },
+    {
+     "title": "Business.gov.nl: Small businesses scheme (KOR)",
+     "url": "https://business.gov.nl/subsidies-and-schemes/small-businesses-scheme/"
+    }
+   ],
+   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
+   "checked_on": "2026-12-02"
   }
  ]
 }
