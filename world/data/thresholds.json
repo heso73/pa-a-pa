@@ -489,6 +489,30 @@
    ],
    "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
    "checked_on": "2026-12-02"
+  },
+  {
+   "country": "Brazil",
+   "region": "Americas",
+   "tax": "MEI (Simples Nacional)",
+   "main_threshold": "R$ 81,000 a year in 2026; R$ 110,000 in 2027; R$ 140,000 in 2028 (Lei Complementar 238/2026)",
+   "deadline_to_register": "DASN-SIMEI by 31 May",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/pt/guias/brasil-mei-limite-faturamento/",
+   "official_sources": [
+    {
+     "title": "gov.br: Transição do MEI para Microempresa",
+     "url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/quero-crescer-desenquadramento"
+    },
+    {
+     "title": "gov.br (MEMP): Teto do MEI",
+     "url": "https://www.gov.br/memp/pt-br/prospera-mei/teto-do-mei"
+    },
+    {
+     "title": "Receita Federal: Perguntas e respostas MEI e Simei",
+     "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/pergunta-resposta/PerguntaoMEI.pdf"
+    }
+   ],
+   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
+   "checked_on": "2026-12-02"
   }
  ]
 }
