@@ -1,6 +1,6 @@
 {
  "name": "Pa a Pa World: small business tax registration thresholds",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "licence_note": "Planning information, not tax advice. Always confirm with the tax authority.",
  "countries": [
   {
@@ -469,6 +469,26 @@
    ],
    "verification_note": "Figures checked on 30 November 2026 against the official sources above.",
    "checked_on": "2026-11-30"
+  },
+  {
+   "country": "Germany",
+   "region": "Europe",
+   "tax": "VAT (Kleinunternehmerregelung)",
+   "main_threshold": "€25,000 total turnover last year and €100,000 this year",
+   "deadline_to_register": "See guide",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/germany/guides/small-business-vat-exemption-germany/",
+   "official_sources": [
+    {
+     "title": "§ 19 UStG (gesetze-im-internet.de)",
+     "url": "https://www.gesetze-im-internet.de/ustg_1980/__19.html"
+    },
+    {
+     "title": "Finanzamt Baden-Württemberg: Kleinunternehmerregelung",
+     "url": "https://finanzamt-bw.fv-bwl.de/%2CLde/Startseite/Service/Was%2Bist%2Bdie%2Bsogenannte%2BKleinunternehmerregelung_"
+    }
+   ],
+   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
+   "checked_on": "2026-12-02"
   }
  ]
 }
