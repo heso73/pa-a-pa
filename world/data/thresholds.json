@@ -513,6 +513,30 @@
    ],
    "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
    "checked_on": "2026-12-02"
+  },
+  {
+   "country": "Japan",
+   "region": "Asia and Middle East",
+   "tax": "Consumption tax",
+   "main_threshold": "¥10 million of taxable sales in the base period (two years before); registering as a qualified invoice issuer removes the exemption",
+   "deadline_to_register": "See guide",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/japan/guides/consumption-tax-exemption-10-million-yen-japan/",
+   "official_sources": [
+    {
+     "title": "National Tax Agency: Consumption tax, basic knowledge",
+     "url": "https://www.nta.go.jp/english/taxes/consumption_tax/01.htm"
+    },
+    {
+     "title": "National Tax Agency: Simplified tax form 2025 (sole proprietors)",
+     "url": "https://www.nta.go.jp/english/taxes/consumption_tax/pdf/2025/simplified_00.pdf"
+    },
+    {
+     "title": "National Tax Agency: Japan invoice system",
+     "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0024006-039_01.pdf"
+    }
+   ],
+   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
+   "checked_on": "2026-12-02"
   }
  ]
 }

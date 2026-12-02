@@ -121,6 +121,7 @@
 - https://heso73.github.io/pa-a-pa/world/australia/guides/sole-trader-tax-return-payg-instalments-australia/
 - https://heso73.github.io/pa-a-pa/world/canada/guides/gst-hst-small-supplier-threshold-canada/
 - https://heso73.github.io/pa-a-pa/world/pt/guias/brasil-mei-limite-faturamento/
+- https://heso73.github.io/pa-a-pa/world/japan/guides/consumption-tax-exemption-10-million-yen-japan/
 - https://heso73.github.io/pa-a-pa/world/germany/guides/small-business-vat-exemption-germany/
 - https://heso73.github.io/pa-a-pa/world/canada/guides/self-employed-tax-return-instalments-canada/
 - https://heso73.github.io/pa-a-pa/world/united-kingdom/guides/vat-registration-threshold-uk/
