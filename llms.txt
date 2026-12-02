@@ -121,6 +121,10 @@
 - https://heso73.github.io/pa-a-pa/world/australia/guides/sole-trader-tax-return-payg-instalments-australia/
 - https://heso73.github.io/pa-a-pa/world/canada/guides/gst-hst-small-supplier-threshold-canada/
 - https://heso73.github.io/pa-a-pa/world/pt/guias/brasil-mei-limite-faturamento/
+- https://heso73.github.io/pa-a-pa/world/fr/guides/maroc-auto-entrepreneur-impot-liberatoire/
+- https://heso73.github.io/pa-a-pa/world/es/guias/mexico-resico-tasas-isr-personas-fisicas/
+- https://heso73.github.io/pa-a-pa/world/pt/guias/simples-nacional-limite-4-8-milhoes-brasil/
+- https://heso73.github.io/pa-a-pa/world/thailand/guides/personal-income-tax-rates-thailand/
 - https://heso73.github.io/pa-a-pa/world/egypt/guides/simplified-tax-small-enterprises-law-152-egypt/
 - https://heso73.github.io/pa-a-pa/world/saudi-arabia/guides/e-invoicing-fatoora-saudi-arabia/
 - https://heso73.github.io/pa-a-pa/world/sri-lanka/guides/personal-income-tax-relief-sri-lanka/
