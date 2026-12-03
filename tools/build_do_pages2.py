@@ -1,3 +1,4 @@
+import official_links; official_links.guard()
 # -*- coding: utf-8 -*-
 """4 páginas ES más para la República Dominicana : doble sueldo (regalía pascual), RNC persona física,
 costo de crear una empresa y régimen RST.
@@ -203,3 +204,5 @@ def add_llms(s):
     return s.rstrip('\n') + '\n' + add if add else s
 edit('llms.txt', add_llms)
 print('\n'.join(urls))
+import official_links
+official_links.apply()

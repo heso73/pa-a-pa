@@ -356,9 +356,12 @@ en('fixed-costs-vs-variable-costs',
  related=[REN['mistakes'], REN['start']], cta=('Calculate your own break-even point', 'Free, no sign-up. Your answers stay on your device.', '../../', 'Open the free business test'))
 
 if __name__ == '__main__':
+    import official_links; official_links.guard()
     urls = []
     for key, g in G.items():
         k = dict(g); lang = k.pop('lang'); slug = k.pop('slug')
         urls.append(build(lang, slug, **k))
     json.dump(urls, open(os.path.join(ROOT, 'tools', 'guides_urls.json'), 'w'), indent=1)
     print(len(urls), 'pages')
+    import official_links
+    official_links.apply()

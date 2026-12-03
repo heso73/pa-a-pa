@@ -94,6 +94,9 @@ B.en('caribbean-income-tax-compared',
  related=[R_TAX, R_FIX], cta=('Run the numbers for your own country', 'Free, no sign-up. Pick your country, enter your sales and costs.', '../../', 'Open the free business test'))
 
 if __name__ == '__main__':
+    import official_links; official_links.guard()
     for key, g in list(B.G.items()):
         if g['lang'] == 'en' and key.split('/')[1] in ('jamaica-self-employed-taxes', 'register-a-business-in-jamaica-cost', 'gct-registration-jamaica', 'caribbean-income-tax-compared'):
             k = dict(g); lang = k.pop('lang'); slug = k.pop('slug'); print(B.build(lang, slug, **k))
+    import official_links
+    official_links.apply()

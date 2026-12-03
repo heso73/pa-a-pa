@@ -1,3 +1,4 @@
+import official_links; official_links.guard()
 # -*- coding: utf-8 -*-
 """9 pages Jamaïque (EN) : calculateurs et guides ciblés sur des recherches précises.
 Usage (depuis la racine du dépôt) : python3 tools/build_jamaica_pages.py
@@ -412,3 +413,5 @@ def add_llms(s):
     return s.rstrip('\n') + '\n' + add if add else s
 edit('llms.txt', add_llms)
 print('\n'.join(urls))
+import official_links
+official_links.apply()

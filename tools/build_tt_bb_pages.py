@@ -1,3 +1,4 @@
+import official_links; official_links.guard()
 # -*- coding: utf-8 -*-
 """6 pages EN : salaire minimum, calculateur PAYE et calculateur TVA pour Trinité-et-Tobago et la Barbade.
 Usage (depuis la racine du dépôt) : python3 tools/build_tt_bb_pages.py
@@ -357,3 +358,5 @@ def add_llms(s):
     return s.rstrip('\n') + '\n' + add if add else s
 edit('llms.txt', add_llms)
 print('\n'.join(urls))
+import official_links
+official_links.apply()

@@ -1,3 +1,4 @@
+import official_links; official_links.guard()
 # -*- coding: utf-8 -*-
 """Page « About » (EN) : qui construit Pa a Pa Caribbean, comment les chiffres sont vérifiés, contact."""
 import os, sys
@@ -30,3 +31,5 @@ edit('sitemap.xml', lambda s: s if url in s else s.replace('</urlset>', '  <url>
 edit('llms.txt', lambda s: s if url in s else s.rstrip('\n') + '\n- ' + url + '\n')
 edit('caribbean/jamaica/index.html', lambda s: s if 'about-pa-a-pa-caribbean' in s else s.replace('</ul>', '<li><a href="../guides/about-pa-a-pa-caribbean/">About Pa a Pa Caribbean</a></li></ul>', 1) if False else s.replace('<li><a href="../guides/form-s04-jamaica/">Form S04 and quarterly payments</a></li>', '<li><a href="../guides/form-s04-jamaica/">Form S04 and quarterly payments</a></li><li><a href="../guides/about-pa-a-pa-caribbean/">About Pa a Pa Caribbean</a></li>', 1))
 print(url)
+import official_links
+official_links.apply()

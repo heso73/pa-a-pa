@@ -1,3 +1,4 @@
+import official_links; official_links.guard()
 # -*- coding: utf-8 -*-
 """8 pages EN (20 nov. 2026), construites sur de vraies requêtes de la Search Console :
  - income-tax-threshold-trinidad-and-tobago  (« what is the minimum salary for paye in trinidad », « paye trinidad »)
@@ -326,3 +327,5 @@ def add_llms(s):
     return s.rstrip('\n') + '\n' + add if add else s
 edit('llms.txt', add_llms)
 print('\n'.join(urls))
+import official_links
+official_links.apply()
