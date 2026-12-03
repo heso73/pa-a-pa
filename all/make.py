@@ -50,13 +50,20 @@ w('co-iva','co','es','Colombia',"Colombia: ¿eres responsable del IVA?",["¿Pers
 w('mx-iva','mx','es','México',"México: ¿hay un mínimo para pagar IVA?",["¿Vendes o prestas\nservicios\nen México?","IVA:\nsin monto\nmínimo","Tasa general:\n16%","RESICO: ingresos\nmenores a\n3.5 millones.\nNo libera del IVA."],'Ley del IVA y SAT','#Mexico #IVA','world/es/guias/mexico-iva-sin-umbral-resico/')
 w('ma-tva','ma','fr','Maroc',"Maroc : le seuil de TVA de 500 000 DH",["Entreprendre\nau Maroc ?\nEt la TVA ?","500 000 DH\nde chiffre\nd'affaires","Exonération :\nfabricants et\nprestataires\npersonnes\nphysiques.","Auto-entrepreneur :\n500 000 DH\n(commerce, artisanat)\n200 000 DH\n(services)"],'DGI, Code général des impôts','#Maroc #TVA','world/fr/guides/maroc-tva-seuil-500000-auto-entrepreneur/')
 w('br-mei','br','pt','Brasil',"Brasil: qual é o limite do MEI?",["Você é MEI\nno Brasil?\nAtenção ao limite","R$ 81 mil\nem 2026","2027:\nR$ 110 mil\n\n2028:\nR$ 140 mil","Declaração\nDASN-SIMEI\naté 31 de maio,\nmesmo sem\nfaturamento."],'gov.br, LC 238/2026','#Brasil #MEI','world/pt/guias/brasil-mei-limite-faturamento/')
+# Question de fin (World seulement, approuvée par Heso le 3 déc. 2026)
+ASK={'en':("Did you know\nthis threshold?","Tell us in the comments.\nFree guide: link on our channel page"),'es':("¿Conocías\neste umbral?","Cuéntanos en los comentarios.\nGuía gratis: enlace en la página del canal"),'pt':("Você conhecia\neste limite?","Conte nos comentários.\nGuia grátis: link na página do canal"),'fr':("Vous connaissiez\nce seuil ?","Dites-le en commentaire.\nGuide gratuit : lien sur la page de la chaîne")}
 def render(v):
     c,l=v['cc'],v['lang']
     src=SRC[l]+v['src']
     end=END[l]
     slides=v['slides']+[None,'END']
     files=[]
-    slides=v['slides']+[src,end[0]+"\n\n"+v['brand']]
+    last=end[0]+"\n\n"+v['brand']
+    if v['brand']!=FR:
+        q,under=ASK[l]
+        if v['slug']=='mx-iva': q="¿Lo sabías?"
+        last,end=q+"\n\n"+v['brand'],(None,under)
+    slides=v['slides']+[src,last]
     for i,t in enumerate(slides):
         im=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(im)
         for k in range(70):
@@ -76,7 +83,7 @@ def render(v):
             fs-=4
         d.multiline_text((W/2,mid),t,font=f,fill=WH,anchor='mm',align='center',spacing=28)
         if i==len(slides)-1:
-            d.text((W/2,mid+(box[3]-box[1])/2+100),end[1],font=F(44,False),fill=CY,anchor='mm')
+            d.multiline_text((W/2,mid+(box[3]-box[1])/2+130),end[1],font=F(40,False),fill=CY,anchor='mm',align='center',spacing=18)
         p=f'all/{v["slug"]}-{i}.png'; im.save(p); files.append(p)
     args=['ffmpeg','-y','-loglevel','error']
     for p in files: args+=['-loop','1','-t','3.8','-i',p]
@@ -86,7 +93,7 @@ def render(v):
     sheet=Image.new('RGB',(216*7,384),WH)
     for i,p in enumerate(files): sheet.paste(Image.open(p).resize((216,384)),(216*i,0))
     return sheet
-sheets=[render(v) for v in V]
+sheets=[render(v) for v in V if v['brand']!=FR]
 for k in range(0,len(sheets),5):
     g=sheets[k:k+5]; m=Image.new('RGB',(216*7,394*len(g)),(255,0,0))
     for i,s in enumerate(g): m.paste(s,(0,394*i))
