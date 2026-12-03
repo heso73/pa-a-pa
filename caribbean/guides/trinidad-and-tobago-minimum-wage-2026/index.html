@@ -94,7 +94,7 @@ a{color:var(--lagon)}
 </div>
 <h2>The rates</h2>
 <div class="scrollx"><table><tr><th>Item</th><th>Since 1 January 2024</th></tr><tr><td>Per hour</td><td>TT$20.50</td></tr><tr><td>Overtime per hour (time and a half)</td><td>TT$30.75</td></tr><tr><td>Per day (8 hours)</td><td>TT$164.00</td></tr><tr><td>Per 40-hour week</td><td>TT$820.00</td></tr><tr><td>Per month (52 weeks / 12)</td><td>TT$3,553.33</td></tr><tr><td>Per year (52 weeks)</td><td>TT$42,640</td></tr></table></div>
-<p>The rate comes from the Minimum Wages (Amendment) Order 2023 (Legal Notice No. 390 of 2023), as listed by WageIndicator. It applies to every sector. The 2027 Budget presented on 12 October 2026 did not announce a new national rate in the commentaries we read; if the Minimum Wages Board changes it, this page will be updated.</p>
+<p>The rate comes from the Minimum Wages (Amendment) Order 2023 (Legal Notice No. 390 of 2023). It applies to every sector. The 2027 Budget presented on 12 October 2026 did not announce a new national rate in the commentaries we read; if the Minimum Wages Board changes it, this page will be updated.</p>
 <h2>Calculate a week of pay</h2>
 <style>.calc{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}.calc label{display:block;font-weight:600;margin:12px 0 4px}.calc input,.calc select{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}.calc table{width:100%;border-collapse:collapse;margin-top:14px}.calc td{padding:7px 4px;border-bottom:1px solid var(--line)}.calc td:last-child{text-align:right;font-variant-numeric:tabular-nums}.calc tr.sum td{font-weight:700;border-bottom:0}.calc .note{color:var(--muted);font-size:.92rem;margin-top:10px}</style><div class="calc" id="calc-mw"><strong>Calculator: pay at the minimum wage</strong>
 <label for="m-reg">Regular hours in the week (up to 40)</label><input id="m-reg" type="number" inputmode="numeric" min="0" max="40" step="1" value="40">
@@ -104,6 +104,7 @@ a{color:var(--lagon)}
 <script>(function(){function m(n,d){return 'TT$'+n.toLocaleString('en-US',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}function num(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)||v<0?0:v}function run(){var r=Math.min(num('m-reg'),40),o=num('m-ot');var a=r*20.5,b=o*30.75;
 document.getElementById('m-a').textContent=m(a,2);document.getElementById('m-b').textContent=m(b,2);document.getElementById('m-t').textContent=m(a+b,2);document.getElementById('m-m').textContent=m((a+b)*52/12,2)}
 ['m-reg','m-ot'].forEach(function(i){document.getElementById(i).addEventListener('input',run)});run()})();</script>
+<p class="source">Official source: <a href="https://labour.gov.tt/empowerment/labour-inspectorate/domestic-worker" rel="noopener">Ministry of Labour of Trinidad and Tobago, general employment information</a>. Checked on 3 December 2026.</p>
 <h2>How it changed</h2>
 <div class="scrollx"><table><tr><th>In force from</th><th>Per hour</th></tr><tr><td>Before 1 January 2024</td><td>TT$17.50</td></tr><tr><td>1 January 2024</td><td>TT$20.50</td></tr></table></div>
 <h2>What a minimum-wage worker takes home</h2>
