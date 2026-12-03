@@ -347,12 +347,14 @@ nav.steps .sm{display:none}
 
   <div class="block" id="etMaintenant">
     <h3>Et maintenant ?</h3>
-    <p style="margin:0 0 12px;max-width:68ch">Une fois votre statut choisi, il faut créer la structure puis tenir ses comptes et ses factures. Indy accompagne la création d'entreprise, la comptabilité en ligne et la facturation électronique. Pour les lecteurs de Pa a Pa : <strong>1er mois offert, sans engagement</strong>.</p>
+    <p style="margin:0 0 12px;max-width:68ch">Une fois votre statut choisi, il faut créer la structure puis tenir ses comptes et ses factures. Indy accompagne la création d'entreprise, la comptabilité en ligne et la facturation électronique. </p>
+    <p style="margin:0 0 12px;max-width:68ch"><strong>Micro-entreprise :</strong> création avec Indy à 59 € HT, avec <strong>15 % de remise</strong> pour les lecteurs de Pa a Pa (code CREAMICRO15), ou offerte avec l'abonnement Autonomie. Vous pouvez aussi faire la démarche vous-même sur le <a href="https://formalites.entreprises.gouv.fr/" target="_blank" rel="noopener">Guichet unique</a>.<br><strong>Société :</strong> création gratuite et <strong>1er mois offert</strong> sur l'offre Autonomie.</p>
     <div class="row">
-      <a class="btn" style="text-decoration:none;display:inline-block" id="indyLink" href="https://urls.fr/dt46CT" target="_blank" rel="sponsored noopener">Créer mon entreprise gratuitement avec Indy</a>
+      <a class="btn" style="text-decoration:none;display:inline-block" id="indyMicro" href="https://www.indy.fr/creation-micro-entreprise/?utm_medium=affiliate&amp;utm_campaign=affilae&amp;promocode=CREAMICRO15&amp;utm_content=crea&amp;utm_source=2085&amp;ae=2085" target="_blank" rel="sponsored noopener">Créer ma micro-entreprise avec Indy</a>
+      <a class="btn" style="text-decoration:none;display:inline-block" id="indyLink" href="https://urls.fr/dt46CT" target="_blank" rel="sponsored noopener">Créer ma société avec Indy</a>
       <a class="btn" style="text-decoration:none;display:inline-block" id="indyPro" href="https://urls.fr/KsJTsM" target="_blank" rel="sponsored noopener">Ouvrir un compte pro gratuit avec Indy</a>
     </div>
-    <p class="qprog" style="margin:12px 0 0">Lien partenaire : si vous vous inscrivez via ce lien, Pa a Pa perçoit une commission, sans coût supplémentaire pour vous. Comparez toujours plusieurs offres avant de choisir.</p>
+    <p class="qprog" style="margin:12px 0 0">Lien partenaire : si vous vous inscrivez via ces liens, Pa a Pa perçoit une commission, sans coût supplémentaire pour vous. Comparez toujours plusieurs offres avant de choisir.</p>
   </div>
 </section>
 
@@ -952,6 +954,7 @@ nav.steps .sm{display:none}
     box.classList.add('on');
     if(silent!==true){ if(window.track){ track('bilan-demarre'); track('bilan-termine'); } box.scrollIntoView({behavior:"smooth",block:"start"}); }
   }
+  (function(){ const im=document.getElementById('indyMicro'); if(im) im.addEventListener('click',()=>{ if(window.track) track('clic-indy-micro'); }); })();
   (function(){ const il=document.getElementById('indyLink'); if(il) il.addEventListener('click',()=>{ if(window.track) track('clic-indy'); }); })();
   (function(){ const ip=document.getElementById('indyPro'); if(ip) ip.addEventListener('click',()=>{ if(window.track) track('clic-indy-pro'); }); })();
   $("showResult").addEventListener("click",()=>showResult());
