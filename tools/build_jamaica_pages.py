@@ -270,7 +270,7 @@ R_MW = R('Minimum wage in Jamaica 2026', 'jamaica-minimum-wage-2026', 'J$17,000 
 R_GCTC = R('GCT calculator for Jamaica', 'gct-calculator-jamaica', 'add or remove 15% GCT from a price')
 R_NISC = R('NIS calculator for Jamaica', 'nis-calculator-jamaica', 'employee, employer and self-employed')
 R_PAYEC = R('PAYE calculator for Jamaica', 'paye-calculator-jamaica', 'weekly, fortnightly or monthly pay')
-CHK3 = 'Figures last checked on 11 November 2026 against the Jamaica Information Service (JIS) and the TAJ schedule. Confirm the current amount with the authority before you pay.'
+CHK3 = 'Confirm the current amount with the authority before you pay.'
 def j0(n): return format(int(n + 0.5), ',')
 
 # salaire minimum : 17 000 J$ par semaine de 40 h depuis le 1er juillet 2026
