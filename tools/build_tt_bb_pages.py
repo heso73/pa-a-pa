@@ -110,8 +110,8 @@ P = []
 def page(slug, **k): P.append((slug, k))
 
 page('trinidad-and-tobago-minimum-wage-2026',
-     title='Minimum wage in Trinidad and Tobago 2026: TT$20.50 an hour, weekly and monthly pay',
-     desc='The national minimum wage in Trinidad and Tobago is TT$20.50 an hour: TT$820 a week, about TT$3,553 a month. Overtime rate, calculator and what a minimum-wage worker takes home.',
+     title='Minimum wage in Trinidad and Tobago 2026: pay calculator, overtime and take-home',
+     desc='Enter your hours and get your weekly pay with overtime at TT$20.50 an hour. Plus the monthly amount and what is left after deductions. Free, no sign-up.',
      h1='Minimum wage in Trinidad and Tobago in 2026',
      lead='The national minimum wage in Trinidad and Tobago is TT$20.50 an hour. Here is what that is per week and per month, the overtime rate, and what a minimum-wage worker takes home after National Insurance and the Health Surcharge.',
      bullets=['TT$20.50 an hour since 1 January 2024, up from TT$17.50.', 'TT$820 for a 40-hour week and about %s a month before deductions.' % tt(TT_MW_M),
@@ -227,8 +227,8 @@ R_BB_VAT = R('VAT calculator for Barbados', 'vat-calculator-barbados', 'add or r
 R_BB_HOME = ('Starting a business in Barbados', '../../barbados/', 'taxes, registration and the steps')
 
 page('barbados-minimum-wage-2026',
-     title='Minimum wage in Barbados 2026: BDS$10.71 an hour, weekly and monthly pay',
-     desc='The national minimum wage in Barbados is BDS$10.71 an hour from 21 January 2026: BDS$428.40 a week, about BDS$1,856 a month. Overtime rate, security guards, calculator and take-home pay.',
+     title='Minimum wage in Barbados 2026: pay calculator, overtime and take-home',
+     desc='Enter your hours and get your weekly pay with overtime at BDS$10.71 an hour. Plus the monthly amount and what is left after deductions. Free, no sign-up.',
      h1='Minimum wage in Barbados in 2026',
      lead='Since 21 January 2026 the national minimum wage in Barbados is BDS$10.71 an hour. Here is what that is per week and per month, the overtime rate, and what a minimum-wage worker takes home.',
      bullets=['BDS$10.71 an hour from 21 January 2026, up from BDS$10.50 (and BDS$8.50 before June 2025).', 'BDS$428.40 for a 40-hour week and about %s a month before deductions. Overtime is paid at 150%%.' % bb(BB_MW_M),
