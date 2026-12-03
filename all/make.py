@@ -7,7 +7,7 @@ F=lambda s,b=True: ImageFont.truetype(B if b else R,s)
 def flag(c,w,h):
     png=cairosvg.svg2png(url=f'node_modules/flag-icons/flags/4x3/{c}.svg',output_width=w,output_height=h)
     return Image.open(io.BytesIO(png)).convert('RGB')
-END={'en':("Free guide\nand calculator","Link in the description"),'es':("Guía y\ncalculadora\ngratis","Enlace en la descripción"),'pt':("Guia e\ncalculadora\ngrátis","Link na descrição"),'fr':("Guide et\ncalculateur\ngratuits","Lien dans la description")}
+END={'en':("Free guide\nand calculator","Link on our channel page"),'es':("Guía y\ncalculadora\ngratis","Enlace en la página del canal"),'pt':("Guia e\ncalculadora\ngrátis","Link na página do canal"),'fr':("Guide et\ncalculateur\ngratuits","Lien sur la page de la chaîne")}
 TAIL={'en':"Confirm current rules with the official administration. Free guide, no sign-up:",'es':"Confirma las reglas vigentes con la administración oficial. Guía gratis, sin registro:",'pt':"Confirme as regras vigentes com a administração oficial. Guia grátis, sem cadastro:",'fr':"Vérifiez les règles en vigueur auprès de l'administration. Outil gratuit, sans inscription :"}
 SRC={'en':'Source: ','es':'Fuente: ','pt':'Fonte: ','fr':'Source : '}
 BASE='https://heso73.github.io/pa-a-pa/'
