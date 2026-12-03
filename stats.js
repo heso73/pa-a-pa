@@ -19,4 +19,9 @@
       if (++n < 20) setTimeout(try_, 500);
     })();
   };
+  // Compte les clics vers le test de projet depuis une page guide ou calculateur.
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href*="#/test"]');
+    if (a) window.track('clic-tester' + location.pathname.replace('/pa-a-pa', ''));
+  }, true);
 })();
