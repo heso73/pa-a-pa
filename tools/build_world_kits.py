@@ -30,6 +30,42 @@ LIM = {
  'Colombia': (183309000, 'COP', None, 'turnover'),
  'Mexico': (3500000, 'MXN', 5000000, 'turnover'),
  'Morocco': (500000, 'MAD', 200000, 'turnover'),
+ 'Germany': (25000, 'EUR', 100000, 'turnover'),
+ 'Brazil': (110000, 'BRL', 81000, 'turnover'),
+ 'Japan': (10000000, 'JPY', None, 'turnover'),
+ 'Indonesia': (4800000000, 'IDR', None, 'turnover'),
+ 'Thailand': (1800000, 'THB', None, 'turnover'),
+ 'Saudi Arabia': (375000, 'SAR', 187500, 'turnover'),
+ 'Egypt': (500000, 'EGP', None, 'turnover'),
+ 'Poland': (240000, 'PLN', None, 'turnover'),
+ 'Sri Lanka': (60000000, 'LKR', None, 'turnover'),
+ 'Netherlands': (20000, 'EUR', None, 'turnover'),
+}
+# countries whose limit is counted per calendar year instead of over 12 rolling months
+CAL = {'Germany','Brazil','Japan','Indonesia','Thailand','Poland','Netherlands'}
+# second limit per quarter (3 consecutive months)
+QUARTER = {'Sri Lanka': 15000000}
+# per-country wording that replaces the generic text
+EXTRA = {
+ 'Germany': dict(note='Two limits: over €25,000 in a calendar year ends the exemption for the following year; over €100,000 in the current year ends it immediately.',
+   over='Over €25,000: no exemption next year (over €100,000: it ends now)', warn='80% or more of €25,000: plan for VAT', step3='Check whether you can use the Kleinunternehmerregelung (see the Sales watch).'),
+ 'Brazil': dict(rule='R$ 81.000 por ano em 2026; R$ 110.000 em 2027; R$ 140.000 em 2028 (Lei Complementar 238/2026)', note='Limite de R$ 110.000 a partir de 2027 (R$ 81.000 em 2026). No ano de abertura o limite é proporcional: R$ 9.166,67 por mês de atividade em 2027. Passou em até 20%: DASN em janeiro; mais de 20%: procure um contador.',
+   warn='80% ou mais: planeje a saída do MEI', over='Limite atingido: confira o excesso e fale com um contador'),
+ 'Japan': dict(note='Your status depends on sales two years earlier (the base period), and on the first six months of the previous year. Registered qualified invoice issuers must file even below ¥10 million.',
+   over='Over ¥10 million: expect to be taxable two years later; check the six-month test', warn='80% or more: plan ahead', step3='Decide whether to register as a qualified invoice issuer, and track the ¥10 million limit.'),
+ 'Indonesia': dict(note='The financial year is taken as January to December; change the start month if yours differs. Report for PKP confirmation by the end of the month after you pass the limit.'),
+ 'Thailand': dict(note='The watch counts January to December. Register within 30 days after income reaches the threshold.'),
+ 'Saudi Arabia': dict(note='Also register if supplies are expected to pass SAR 375,000 in the next 12 months. Voluntary registration from SAR 187,500.'),
+ 'Egypt': dict(note='Count taxable and exempt sales together. The threshold can be changed by ministerial decree: confirm it with the tax authority.'),
+ 'Poland': dict(note='Enter sales excluding VAT. When you start during the year the limit is proportional. The exemption ends from the transaction that passes the limit.',
+   over='Limit reached: the exemption ends with the sale that passes it'),
+ 'Sri Lanka': dict(note='Two tests: LKR 15 million in a quarter or LKR 60 million in twelve months. The status uses whichever is closer; the quarter test here looks at any three months in a row.'),
+ 'Netherlands': dict(note='The KOR is optional. Enter turnover excluding VAT. Over €20,000 in a calendar year you must deregister from the KOR straight away.',
+   warn='80% or more: prepare to leave the KOR', over='Over the limit: deregister from the KOR straight away', step3='Check whether you want to apply for the KOR (see the Sales watch).'),
+}
+CALT = {
+ 'en': dict(h3='3. Sales watch: shows each calendar year’s sales against the threshold and warns at 80%.', roll='Year to date', yours='Your highest calendar year', sub='Income and expense logs, a {tax} threshold watch, a set-aside estimate, an invoice template and a start-up checklist.'),
+ 'pt': dict(h3='3. Controle de vendas: mostra o faturamento de cada ano frente ao limite e avisa em 80%.', roll='Acumulado no ano', yours='Seu maior ano'),
 }
 T = {
  'en': dict(
@@ -83,6 +119,23 @@ T = {
   step='Étape', what='À faire', where='Où', done='Fait ?',
   steps=['Déclarez votre entreprise ou votre activité.', 'Obtenez votre numéro fiscal auprès de l’administration.', 'Vérifiez si vous devez vous inscrire à la {tax} maintenant ou plus tard (Suivi des ventes).', 'Inscrivez-vous à la sécurité sociale ou à la retraite si nécessaire.', 'Ouvrez un compte séparé pour l’argent de l’entreprise.', 'Conservez chaque facture et chaque reçu.', 'Notez vos dates de déclaration et de paiement dans un calendrier.', 'Relisez la feuille Taux une fois par an.'],
   where_='Voir la source officielle dans la feuille Taux.'),
+ 'pt': dict(
+  start='Comece aqui', rates='Limites', income='Receitas', expenses='Despesas', watch='Controle de vendas', setaside='Reserva', invoice='Fatura', checklist='Checklist',
+  title='Kit inicial para pequenos negócios: {c}', sub='Registro de receitas e despesas, controle do limite do MEI, reserva para impostos, modelo de fatura e checklist inicial.',
+  how='Como usar', h1='1. Limites: compare os valores com a fonte oficial e altere se mudarem.', h2='2. Receitas e Despesas: uma linha por venda ou gasto.',
+  h3='3. Controle de vendas: mostra seus 12 meses frente ao limite e avisa em 80%.', h4='4. Reserva: quanto separar para impostos.',
+  h5='5. Fatura: preencha, imprima ou salve em PDF (não substitui a nota fiscal).', h6='6. Checklist: os primeiros registros, em ordem.',
+  notadv='Ferramenta de planejamento, não é consultoria fiscal ou jurídica. Confirme cada valor na fonte oficial antes de se registrar, declarar ou pagar.',
+  checked='Valores verificados em', src='Fonte oficial', item='Item', value='Valor', tax='Regime', thr='Limite usado no controle', alt='Limite alternativo (copie em B4 para trocar)', cur='Moeda', basis='Base',
+  turnover='Faturamento (vendas)', net='Lucro líquido', rule='Regra publicada', guide='Guia gratuito',
+  date='Data', who='Cliente', ref='Nº da fatura', desc='Descrição', amt='Valor', cat='Categoria', note='Observação', supplier='Fornecedor',
+  startm='Primeiro mês do registro (dia 1)', month='Mês', sales='Vendas no mês', roll='12 meses', pct='% do limite', status='Situação',
+  ok='Abaixo de 80%: tudo certo', warn='80% ou mais: prepare-se', over='Limite atingido: verifique o prazo', yours='Seus 12 meses', limit='Limite',
+  rate='Parte a reservar (%)', rate_note='Digite o percentual indicado pelo seu contador (o MEI paga um DAS mensal fixo)', gross='Receitas do período', exp='Despesas do período', profit='Lucro', keep='Reservar para impostos', keepnet='Sobra para você',
+  inv='FATURA', from_='De', to='Para', taxid='CNPJ', invno='Nº', idate='Data', due='Vencimento', qty='Qtd.', unit='Preço unitário', line='Total da linha', sub_='Subtotal', taxr='Alíquota (%)', taxamt='Imposto', total='Total a pagar', pay='Dados para pagamento',
+  step='Passo', what='O que fazer', where='Onde', done='Feito?',
+  steps=['Formalize-se como MEI no Portal do Empreendedor.', 'Guarde o número do CNPJ e o certificado do MEI.', 'Acompanhe o limite anual de faturamento (Controle de vendas).', 'Pague o DAS todo mês.', 'Abra uma conta separada para o dinheiro do negócio.', 'Guarde todas as notas e recibos.', 'Entregue a DASN-SIMEI até 31 de maio.', 'Revise a aba Limites uma vez por ano.'],
+  where_='Veja a fonte oficial na aba Limites.'),
 }
 NAVY='0B1B3A'; BLUE='0B4FA0'; SOFT='E6EFFB'; AMBER='FFF3D6'
 hfont=Font(bold=True,color='FFFFFF'); hfill=PatternFill('solid',fgColor=BLUE); inp=PatternFill('solid',fgColor=AMBER)
@@ -96,7 +149,12 @@ def widths(ws,ws_):
 def slug(n): return re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-')
 
 def build(c):
-    name=c['country']; lang=c.get('language','en'); t=T[lang]
+    name=c['country']; lang='pt' if name=='Brazil' else c.get('language','en'); t=dict(T[lang])
+    cal=name in CAL; quarter=QUARTER.get(name); x_=EXTRA.get(name,{})
+    if cal: t.update(CALT[lang])
+    for key in ('over','warn'):
+        if key in x_: t[key]=x_[key]
+    if 'step3' in x_: t['steps']=t['steps'][:2]+[x_['step3']]+t['steps'][3:]
     amt,cur,alt,basis=LIM[name]; fmt='#,##0.00'; fmt0='#,##0'
     wb=Workbook()
     # Start
@@ -111,7 +169,7 @@ def build(c):
     ws['A16']='Pa a Pa World · heso73.github.io/pa-a-pa/world/'
     # Rates
     r=wb.create_sheet(t['rates']); widths(r,[44,60,16]); hdr(r,1,[t['item'],t['value']])
-    rows=[(t['tax'],c['tax']),(t['rule'],c['main_threshold']),(t['thr'],amt),(t['cur'],cur),(t['alt'],alt if alt else '—'),(t['basis'],t[basis]),(t['src'],c['official_sources'][0]['url']),(t['checked'],c['checked_on']),(t['guide'],c['guide_url'])]
+    rows=[(t['tax'],c['tax']),(t['rule'],x_.get('rule',c['main_threshold'])),(t['thr'],amt),(t['cur'],cur),(t['alt'],alt if alt else '—'),(t['basis'],t[basis]),(t['src'],c['official_sources'][0]['url']),(t['checked'],c['checked_on']),(t['guide'],c['guide_url'])]
     for i,(a,b) in enumerate(rows,2):
         r.cell(row=i,column=1,value=a); x=r.cell(row=i,column=2,value=b); x.alignment=Alignment(wrap_text=True,vertical='top')
         r.cell(row=i,column=1).alignment=Alignment(wrap_text=True,vertical='top')
@@ -128,7 +186,7 @@ def build(c):
     I=f"'{t['income']}'"; E=f"'{t['expenses']}'"; R=f"'{t['rates']}'"
     # Watch
     w=wb.create_sheet(t['watch']); widths(w,[44,20,20,16,40])
-    w['A1']=t['startm']; w['B1']=date(2026,12,1); w['B1'].number_format='yyyy-mm-dd'; w['B1'].fill=inp
+    w['A1']=t['startm']; w['B1']=date(2027,1,1) if cal else date(2026,12,1); w['B1'].number_format='yyyy-mm-dd'; w['B1'].fill=inp
     w['A2']=t['limit']+f' ({cur})'; w['B2']=f"={R}!B4"; w['B2'].number_format=fmt0
     w['A3']=t['yours']
     w['A4']=t['pct']; w['A5']=t['status']
@@ -138,7 +196,7 @@ def build(c):
         w.cell(row=row,column=1,value='=EDATE($B$1,%d)'%i).number_format='mmm yyyy'
         w.cell(row=row,column=2,value=f"=SUMIFS({I}!$E$2:$E$501,{I}!$A$2:$A$501,\">=\"&A{row},{I}!$A$2:$A$501,\"<\"&EDATE(A{row},1))" if basis=='turnover' else
             f"=SUMIFS({I}!$E$2:$E$501,{I}!$A$2:$A$501,\">=\"&A{row},{I}!$A$2:$A$501,\"<\"&EDATE(A{row},1))-SUMIFS({E}!$E$2:$E$501,{E}!$A$2:$A$501,\">=\"&A{row},{E}!$A$2:$A$501,\"<\"&EDATE(A{row},1))").number_format=fmt
-        w.cell(row=row,column=3,value=f"=SUM(B{max(8,row-11)}:B{row})" ).number_format=fmt
+        w.cell(row=row,column=3,value=f'=SUMIFS($B$8:B{row},$A$8:A{row},">="&DATE(YEAR(A{row}),1,1))' if cal else f"=SUM(B{max(8,row-11)}:B{row})").number_format=fmt
     # current rolling 12 = last month that has any sales up to now: use max of col C
     w['B3']='=MAX(C8:C31)'; w['B3'].number_format=fmt
     w['B4']='=IF(B2>0,B3/B2,0)'; w['B4'].number_format='0%'
@@ -147,6 +205,16 @@ def build(c):
     w.conditional_formatting.add('B5',FormulaRule(formula=['AND($B$4>=0.8,$B$4<1)'],fill=PatternFill('solid',bgColor='FFE08A')))
     w.conditional_formatting.add('B5',FormulaRule(formula=['$B$4<0.8'],fill=PatternFill('solid',bgColor='CDEBD7')))
     w.column_dimensions['B'].width=34
+    if quarter:
+        w['C3']='Highest 3 months in a row'; w['D3']='=MAX(E8:E31)'; w['D3'].number_format=fmt
+        w['C4']='Quarter limit'; w['D4']=quarter; w['D4'].number_format=fmt0; w['D4'].fill=inp
+        for i in range(24):
+            row=8+i; w.cell(row=row,column=5,value=f'=SUM(B{max(8,row-2)}:B{row})').number_format=fmt
+        hdr(w,7,['3 months'],col=5)
+        w['B4']='=MAX(IF(B2>0,B3/B2,0),IF(D4>0,D3/D4,0))'
+    if x_.get('note'):
+        w.merge_cells('A33:C36'); w['A33']=x_['note']; w['A33'].alignment=Alignment(wrap_text=True,vertical='top'); w['A33'].font=Font(italic=True)
+        w['A6']=t['note']+': ↓ A33'
     # Set-aside
     s=wb.create_sheet(t['setaside']); widths(s,[44,22,60])
     s['A1']=t['rate']; s['B1']=0.25; s['B1'].number_format='0.0%'; s['B1'].fill=inp; s['C1']=t['rate_note']; s['C1'].alignment=Alignment(wrap_text=True)
@@ -185,4 +253,6 @@ def build(c):
     wb.save(os.path.join(out,fn)); return slug(name),fn
 
 if __name__=='__main__':
-    for c in D['countries']: print(build(c))
+    only=sys.argv[1:]
+    for c in D['countries']:
+        if not only or c['country'] in only: print(build(c))
