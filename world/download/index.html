@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Your Small Business Starter Kits</title>
+<style>body{font:18px/1.6 system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 20px;color:#0B1B3A;background:#fff}ul{list-style:none;padding:0}li{margin:8px 0}button{background:#0B4FA0;color:#fff;border:0;padding:12px 22px;border-radius:999px;font:600 1rem system-ui,sans-serif;cursor:pointer}button:disabled{opacity:.4;cursor:default}a{color:#0B4FA0}</style></head>
+<body><h1>Your Small Business Starter Kits</h1>
+<p id="s">Checking your access link...</p>
+<ul><li><button data-f="Pa-a-Pa-australia-Small-Business-Kit.xlsx" disabled>Australia</button></li><li><button data-f="Pa-a-Pa-brazil-Small-Business-Kit.xlsx" disabled>Brazil</button></li><li><button data-f="Pa-a-Pa-canada-Small-Business-Kit.xlsx" disabled>Canada</button></li><li><button data-f="Pa-a-Pa-colombia-Small-Business-Kit.xlsx" disabled>Colombia</button></li><li><button data-f="Pa-a-Pa-egypt-Small-Business-Kit.xlsx" disabled>Egypt</button></li><li><button data-f="Pa-a-Pa-germany-Small-Business-Kit.xlsx" disabled>Germany</button></li><li><button data-f="Pa-a-Pa-ghana-Small-Business-Kit.xlsx" disabled>Ghana</button></li><li><button data-f="Pa-a-Pa-india-Small-Business-Kit.xlsx" disabled>India</button></li><li><button data-f="Pa-a-Pa-indonesia-Small-Business-Kit.xlsx" disabled>Indonesia</button></li><li><button data-f="Pa-a-Pa-ireland-Small-Business-Kit.xlsx" disabled>Ireland</button></li><li><button data-f="Pa-a-Pa-japan-Small-Business-Kit.xlsx" disabled>Japan</button></li><li><button data-f="Pa-a-Pa-kenya-Small-Business-Kit.xlsx" disabled>Kenya</button></li><li><button data-f="Pa-a-Pa-malaysia-Small-Business-Kit.xlsx" disabled>Malaysia</button></li><li><button data-f="Pa-a-Pa-mexico-Small-Business-Kit.xlsx" disabled>Mexico</button></li><li><button data-f="Pa-a-Pa-morocco-Small-Business-Kit.xlsx" disabled>Morocco</button></li><li><button data-f="Pa-a-Pa-netherlands-Small-Business-Kit.xlsx" disabled>Netherlands</button></li><li><button data-f="Pa-a-Pa-new-zealand-Small-Business-Kit.xlsx" disabled>New Zealand</button></li><li><button data-f="Pa-a-Pa-nigeria-Small-Business-Kit.xlsx" disabled>Nigeria</button></li><li><button data-f="Pa-a-Pa-philippines-Small-Business-Kit.xlsx" disabled>Philippines</button></li><li><button data-f="Pa-a-Pa-poland-Small-Business-Kit.xlsx" disabled>Poland</button></li><li><button data-f="Pa-a-Pa-saudi-arabia-Small-Business-Kit.xlsx" disabled>Saudi Arabia</button></li><li><button data-f="Pa-a-Pa-singapore-Small-Business-Kit.xlsx" disabled>Singapore</button></li><li><button data-f="Pa-a-Pa-south-africa-Small-Business-Kit.xlsx" disabled>South Africa</button></li><li><button data-f="Pa-a-Pa-sri-lanka-Small-Business-Kit.xlsx" disabled>Sri Lanka</button></li><li><button data-f="Pa-a-Pa-thailand-Small-Business-Kit.xlsx" disabled>Thailand</button></li><li><button data-f="Pa-a-Pa-united-arab-emirates-Small-Business-Kit.xlsx" disabled>United Arab Emirates</button></li><li><button data-f="Pa-a-Pa-united-kingdom-Small-Business-Kit.xlsx" disabled>United Kingdom</button></li><li><button data-f="Pa-a-Pa-united-states-Small-Business-Kit.xlsx" disabled>United States</button></li></ul>
+<p>Keep this page's full address: it is your personal way back to the download.</p>
+<p>Open the file in Excel, or upload it to Google Drive and open it with Google Sheets. Start with the first sheet.</p>
+<p>It is a planning tool, not tax advice: confirm figures with your tax authority or an accountant. Problem with a file? Reply to your Stripe receipt email within 14 days.</p>
+<p><a href="../">Pa a Pa World</a></p>
+<script>
+(async()=>{
+const s=document.getElementById('s'),btns=[...document.querySelectorAll('button[data-f]')];
+const bad=()=>{s.textContent='This download opens from the page shown right after payment. If you paid and see this, reply to your Stripe receipt email.';btns.forEach(b=>b.disabled=true)};
+const get=async(key,f)=>{const r=await fetch(f+'.bin');if(!r.ok)throw 0;const d=new Uint8Array(await r.arrayBuffer());return crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},key,d.slice(12))};
+try{
+const h=location.hash.slice(1).replace(/-/g,'+').replace(/_/g,'/');
+const raw=Uint8Array.from(atob(h),c=>c.charCodeAt(0));
+if(raw.length!==32)return bad();
+const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+await get(key,btns[0].dataset.f);
+s.textContent='Thank you! Your payment went through. Tap to download:';
+btns.forEach(b=>{b.disabled=false;b.onclick=async()=>{try{
+const u=URL.createObjectURL(new Blob([await get(key,b.dataset.f)],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}));
+const a=document.createElement('a');a.href=u;a.download=b.dataset.f;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);
+}catch(e){s.textContent='Download failed. Check your connection and try again.'}}});
+}catch(e){bad()}
+})();
+</script></body></html>
