@@ -102,6 +102,10 @@ a{color:var(--lagon)}
 <input type="number" id="pr" min="0" step="any" placeholder="ex. 25">
 <label for="vc">Coût variable par unité (matières, emballage, livraison, frais de paiement)</label>
 <input type="number" id="vc" min="0" step="any" placeholder="ex. 10">
+<label for="fp">Frais de paiement, % du prix (facultatif)</label>
+<input type="number" id="fp" min="0" step="any" placeholder="ex. 3">
+<label for="ff">Frais de paiement fixes par vente (facultatif)</label>
+<input type="number" id="ff" min="0" step="any" placeholder="ex. 0.30">
 <label for="mk">Coût marketing pour obtenir chaque vente (facultatif)</label>
 <input type="number" id="mk" min="0" step="any" placeholder="ex. 2">
 <label for="tp">Ce que vous devez vous verser chaque mois, votre propre rémunération (facultatif)</label>
@@ -113,12 +117,13 @@ a{color:var(--lagon)}
  function v(i){return parseFloat(document.getElementById(i).value);}
  function fmt(n){var c=document.getElementById('cur').value;return c+Math.round(n).toLocaleString('fr-FR');}
  function d(n){return (Math.ceil(n/3)/10).toLocaleString('fr-FR');}
- function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0,k=v('mk')||0;
- if(!(f>=0)||!(p>0)||!(c>=0)||k<0){return ['','Saisissez vos charges fixes, votre prix et votre coût variable pour voir le résultat.'];}
- var m=p-c-k;
+ function dec(n){var c=document.getElementById('cur').value;return c+n.toLocaleString('fr-FR',n%1?{minimumFractionDigits:2,maximumFractionDigits:2}:{});}
+ function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0,k=v('mk')||0,fp=v('fp')||0,ff=v('ff')||0;
+ if(!(f>=0)||!(p>0)||!(c>=0)||k<0||fp<0||ff<0){return ['','Saisissez vos charges fixes, votre prix et votre coût variable pour voir le résultat.'];}
+ var fee=Math.round((p*fp/100+ff)*100)/100,m=Math.round((p-c-k-fee)*100)/100;
  if(m<=0)return ['warn','Chaque unité (coût marketing compris) coûte autant que son prix de vente, ou plus : vous ne couvrez donc jamais vos charges fixes. Augmentez le prix ou baissez le coût variable.'];
- var u=Math.ceil(f/m),r=u*p,ut=Math.ceil((f+t)/m);
- var s='Chaque unité dégage '+fmt(m)+' ('+Math.round(m/p*100)+' % du prix). Vous atteignez le seuil de rentabilité à '+u.toLocaleString('fr-FR')+' unités par mois, soit '+fmt(r)+' de ventes par mois et '+fmt(r*12)+' par an.';
+ var u=Math.ceil(f/m-1e-9),r=u*p,ut=Math.ceil((f+t)/m-1e-9);
+ var s=(fee>0?'Frais de paiement : '+dec(fee)+' par vente. ':'')+'Chaque unité dégage '+dec(m)+' ('+Math.round(m/p*100)+' % du prix). Vous atteignez le seuil de rentabilité à '+u.toLocaleString('fr-FR')+' unités par mois, soit '+fmt(r)+' de ventes par mois et '+fmt(r*12)+' par an.';
  s+=' Soit environ '+d(u)+' ventes par jour (mois de 30 jours).';
  if(t>0)s+=' Pour vous verser '+fmt(t)+' par mois, vendez '+ut.toLocaleString('fr-FR')+' unités par mois : '+fmt(ut*p)+' de ventes par mois et '+fmt(ut*p*12)+' par an.';
  if(t>0)s+=' Avec votre rémunération : environ '+d(ut)+' par jour.';

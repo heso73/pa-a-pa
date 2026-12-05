@@ -101,6 +101,10 @@ a{color:var(--lagon)}
 <input type="number" id="pr" min="0" step="any" placeholder="e.g. 25">
 <label for="vc">Variable cost per unit (materials, packaging, delivery, payment fees)</label>
 <input type="number" id="vc" min="0" step="any" placeholder="e.g. 10">
+<label for="fp">Payment fee, % of the price (optional)</label>
+<input type="number" id="fp" min="0" step="any" placeholder="e.g. 3">
+<label for="ff">Fixed payment fee per sale (optional)</label>
+<input type="number" id="ff" min="0" step="any" placeholder="e.g. 0.30">
 <label for="mk">Marketing cost to win each sale (optional)</label>
 <input type="number" id="mk" min="0" step="any" placeholder="e.g. 2">
 <label for="tp">What you need to take home each month, your own pay (optional)</label>
@@ -112,12 +116,13 @@ a{color:var(--lagon)}
  function v(i){return parseFloat(document.getElementById(i).value);}
  function fmt(n){var c=document.getElementById('cur').value;return c+Math.round(n).toLocaleString('en-US');}
  function d(n){return (Math.ceil(n/3)/10).toLocaleString('en-US');}
- function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0,k=v('mk')||0;
- if(!(f>=0)||!(p>0)||!(c>=0)||k<0){return ['','Enter your fixed costs, price and variable cost to see the result.'];}
- var m=p-c-k;
+ function dec(n){var c=document.getElementById('cur').value;return c+n.toLocaleString('en-US',n%1?{minimumFractionDigits:2,maximumFractionDigits:2}:{});}
+ function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0,k=v('mk')||0,fp=v('fp')||0,ff=v('ff')||0;
+ if(!(f>=0)||!(p>0)||!(c>=0)||k<0||fp<0||ff<0){return ['','Enter your fixed costs, price and variable cost to see the result.'];}
+ var fee=Math.round((p*fp/100+ff)*100)/100,m=Math.round((p-c-k-fee)*100)/100;
  if(m<=0)return ['warn','Each unit (including any marketing cost) costs as much as, or more than, its selling price, so you never cover your fixed costs. Raise the price or lower the variable cost.'];
- var u=Math.ceil(f/m),r=u*p,ut=Math.ceil((f+t)/m);
- var s='Each unit leaves '+fmt(m)+' ('+Math.round(m/p*100)+'% of the price). You break even at '+u.toLocaleString('en-US')+' units a month, which is '+fmt(r)+' of sales a month and '+fmt(r*12)+' a year.';
+ var u=Math.ceil(f/m-1e-9),r=u*p,ut=Math.ceil((f+t)/m-1e-9);
+ var s=(fee>0?'Payment fee: '+dec(fee)+' per sale. ':'')+'Each unit leaves '+dec(m)+' ('+Math.round(m/p*100)+'% of the price). You break even at '+u.toLocaleString('en-US')+' units a month, which is '+fmt(r)+' of sales a month and '+fmt(r*12)+' a year.';
  s+=' That is about '+d(u)+' sales a day (30-day month).';
  if(t>0)s+=' To take home '+fmt(t)+' a month, sell '+ut.toLocaleString('en-US')+' units a month: '+fmt(ut*p)+' of sales a month and '+fmt(ut*p*12)+' a year.';
  if(t>0)s+=' With your pay: about '+d(ut)+' a day.';

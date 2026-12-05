@@ -102,6 +102,10 @@ a{color:var(--lagon)}
 <input type="number" id="pr" min="0" step="any" placeholder="p. ej. 25">
 <label for="vc">Costo variable por unidad (materiales, empaque, entrega, comisiones de pago)</label>
 <input type="number" id="vc" min="0" step="any" placeholder="p. ej. 10">
+<label for="fp">Comisión de pago, % del precio (opcional)</label>
+<input type="number" id="fp" min="0" step="any" placeholder="p. ej. 3">
+<label for="ff">Comisión de pago fija por venta (opcional)</label>
+<input type="number" id="ff" min="0" step="any" placeholder="p. ej. 0.30">
 <label for="mk">Costo de marketing para conseguir cada venta (opcional)</label>
 <input type="number" id="mk" min="0" step="any" placeholder="p. ej. 2">
 <label for="tp">Lo que necesitas llevarte a casa cada mes, tu propio sueldo (opcional)</label>
@@ -113,12 +117,13 @@ a{color:var(--lagon)}
  function v(i){return parseFloat(document.getElementById(i).value);}
  function fmt(n){var c=document.getElementById('cur').value;return c+Math.round(n).toLocaleString('es-MX');}
  function d(n){return (Math.ceil(n/3)/10).toLocaleString('es-MX');}
- function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0,k=v('mk')||0;
- if(!(f>=0)||!(p>0)||!(c>=0)||k<0){return ['','Introduce tus costos fijos, precio y costo variable para ver el resultado.'];}
- var m=p-c-k;
+ function dec(n){var c=document.getElementById('cur').value;return c+n.toLocaleString('es-MX',n%1?{minimumFractionDigits:2,maximumFractionDigits:2}:{});}
+ function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0,k=v('mk')||0,fp=v('fp')||0,ff=v('ff')||0;
+ if(!(f>=0)||!(p>0)||!(c>=0)||k<0||fp<0||ff<0){return ['','Introduce tus costos fijos, precio y costo variable para ver el resultado.'];}
+ var fee=Math.round((p*fp/100+ff)*100)/100,m=Math.round((p-c-k-fee)*100)/100;
  if(m<=0)return ['warn','Cada unidad (incluido el costo de marketing) cuesta tanto como su precio de venta, o más, así que nunca cubres tus costos fijos. Sube el precio o baja el costo variable.'];
- var u=Math.ceil(f/m),r=u*p,ut=Math.ceil((f+t)/m);
- var s='Cada unidad deja '+fmt(m)+' ('+Math.round(m/p*100)+'% del precio). Alcanzas el punto de equilibrio con '+u.toLocaleString('es-MX')+' unidades al mes, es decir '+fmt(r)+' de ventas al mes y '+fmt(r*12)+' al año.';
+ var u=Math.ceil(f/m-1e-9),r=u*p,ut=Math.ceil((f+t)/m-1e-9);
+ var s=(fee>0?'Comisión de pago: '+dec(fee)+' por venta. ':'')+'Cada unidad deja '+dec(m)+' ('+Math.round(m/p*100)+'% del precio). Alcanzas el punto de equilibrio con '+u.toLocaleString('es-MX')+' unidades al mes, es decir '+fmt(r)+' de ventas al mes y '+fmt(r*12)+' al año.';
  s+=' Son unas '+d(u)+' ventas al día (mes de 30 días).';
  if(t>0)s+=' Para llevarte a casa '+fmt(t)+' al mes, vende '+ut.toLocaleString('es-MX')+' unidades al mes: '+fmt(ut*p)+' de ventas al mes y '+fmt(ut*p*12)+' al año.';
  if(t>0)s+=' Con tu sueldo: unas '+d(ut)+' al día.';
