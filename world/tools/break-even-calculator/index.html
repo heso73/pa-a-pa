@@ -101,6 +101,8 @@ a{color:var(--lagon)}
 <input type="number" id="pr" min="0" step="any" placeholder="e.g. 25">
 <label for="vc">Variable cost per unit (materials, packaging, delivery, payment fees)</label>
 <input type="number" id="vc" min="0" step="any" placeholder="e.g. 10">
+<label for="mk">Marketing cost to win each sale (optional)</label>
+<input type="number" id="mk" min="0" step="any" placeholder="e.g. 2">
 <label for="tp">What you need to take home each month, your own pay (optional)</label>
 <input type="number" id="tp" min="0" step="any" placeholder="e.g. 1000">
 <div id="res" aria-live="polite">Enter your figures to see the result.</div>
@@ -109,13 +111,16 @@ a{color:var(--lagon)}
 (function(){
  function v(i){return parseFloat(document.getElementById(i).value);}
  function fmt(n){var c=document.getElementById('cur').value;return c+Math.round(n).toLocaleString('en-US');}
- function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0;
- if(!(f>=0)||!(p>0)||!(c>=0)){return ['','Enter your fixed costs, price and variable cost to see the result.'];}
- var m=p-c;
- if(m<=0)return ['warn','Each unit costs as much as, or more than, its selling price, so you never cover your fixed costs. Raise the price or lower the variable cost.'];
+ function d(n){return (Math.ceil(n/3)/10).toLocaleString('en-US');}
+ function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0,k=v('mk')||0;
+ if(!(f>=0)||!(p>0)||!(c>=0)||k<0){return ['','Enter your fixed costs, price and variable cost to see the result.'];}
+ var m=p-c-k;
+ if(m<=0)return ['warn','Each unit (including any marketing cost) costs as much as, or more than, its selling price, so you never cover your fixed costs. Raise the price or lower the variable cost.'];
  var u=Math.ceil(f/m),r=u*p,ut=Math.ceil((f+t)/m);
  var s='Each unit leaves '+fmt(m)+' ('+Math.round(m/p*100)+'% of the price). You break even at '+u.toLocaleString('en-US')+' units a month, which is '+fmt(r)+' of sales a month and '+fmt(r*12)+' a year.';
+ s+=' That is about '+d(u)+' sales a day (30-day month).';
  if(t>0)s+=' To take home '+fmt(t)+' a month, sell '+ut.toLocaleString('en-US')+' units a month: '+fmt(ut*p)+' of sales a month and '+fmt(ut*p*12)+' a year.';
+ if(t>0)s+=' With your pay: about '+d(ut)+' a day.';
  return ['',s];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
@@ -126,6 +131,8 @@ a{color:var(--lagon)}
 <strong>Then check the tax side</strong>
 <p style="margin:8px 0 0">Your yearly break-even sales is the number to compare with your country's registration threshold for VAT, GST or sales tax. <a href="../../compare/">Compare thresholds in 28 countries</a>, <a href="../price-and-margin-calculator/">set your price</a> or <a href="../../">open a country guide</a>.</p>
 </div>
+<h2>Worked example</h2>
+<p>Fixed costs €2,000 a month, price €25, variable cost €10. Each unit leaves 25 − 10 = €15. Break-even: 2,000 ÷ 15 = 133.3, so <strong>134 units a month</strong>, about 4.5 a day. To take home €1,500: (2,000 + 1,500) ÷ 15 = 233.3, so <strong>234 units</strong>. If winning each sale also costs €5 in marketing, each unit leaves €10 and break-even rises to <strong>200 units</strong>.</p>
 <h2>How it works</h2>
 <p>Fixed costs are what you pay whether you sell or not. Variable costs rise with each sale. What a unit leaves after its variable cost pays the fixed costs. Break-even units are the fixed costs divided by that amount, rounded up.</p>
 <h2>Frequently asked questions</h2>

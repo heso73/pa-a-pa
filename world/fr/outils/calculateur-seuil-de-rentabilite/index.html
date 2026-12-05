@@ -102,6 +102,8 @@ a{color:var(--lagon)}
 <input type="number" id="pr" min="0" step="any" placeholder="ex. 25">
 <label for="vc">Coût variable par unité (matières, emballage, livraison, frais de paiement)</label>
 <input type="number" id="vc" min="0" step="any" placeholder="ex. 10">
+<label for="mk">Coût marketing pour obtenir chaque vente (facultatif)</label>
+<input type="number" id="mk" min="0" step="any" placeholder="ex. 2">
 <label for="tp">Ce que vous devez vous verser chaque mois, votre propre rémunération (facultatif)</label>
 <input type="number" id="tp" min="0" step="any" placeholder="ex. 1000">
 <div id="res" aria-live="polite">Saisissez vos chiffres pour voir le résultat.</div>
@@ -110,13 +112,16 @@ a{color:var(--lagon)}
 (function(){
  function v(i){return parseFloat(document.getElementById(i).value);}
  function fmt(n){var c=document.getElementById('cur').value;return c+Math.round(n).toLocaleString('fr-FR');}
- function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0;
- if(!(f>=0)||!(p>0)||!(c>=0)){return ['','Saisissez vos charges fixes, votre prix et votre coût variable pour voir le résultat.'];}
- var m=p-c;
- if(m<=0)return ['warn','Chaque unité coûte autant que son prix de vente, ou plus : vous ne couvrez donc jamais vos charges fixes. Augmentez le prix ou baissez le coût variable.'];
+ function d(n){return (Math.ceil(n/3)/10).toLocaleString('fr-FR');}
+ function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0,k=v('mk')||0;
+ if(!(f>=0)||!(p>0)||!(c>=0)||k<0){return ['','Saisissez vos charges fixes, votre prix et votre coût variable pour voir le résultat.'];}
+ var m=p-c-k;
+ if(m<=0)return ['warn','Chaque unité (coût marketing compris) coûte autant que son prix de vente, ou plus : vous ne couvrez donc jamais vos charges fixes. Augmentez le prix ou baissez le coût variable.'];
  var u=Math.ceil(f/m),r=u*p,ut=Math.ceil((f+t)/m);
  var s='Chaque unité dégage '+fmt(m)+' ('+Math.round(m/p*100)+' % du prix). Vous atteignez le seuil de rentabilité à '+u.toLocaleString('fr-FR')+' unités par mois, soit '+fmt(r)+' de ventes par mois et '+fmt(r*12)+' par an.';
+ s+=' Soit environ '+d(u)+' ventes par jour (mois de 30 jours).';
  if(t>0)s+=' Pour vous verser '+fmt(t)+' par mois, vendez '+ut.toLocaleString('fr-FR')+' unités par mois : '+fmt(ut*p)+' de ventes par mois et '+fmt(ut*p*12)+' par an.';
+ if(t>0)s+=' Avec votre rémunération : environ '+d(ut)+' par jour.';
  return ['',s];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
@@ -125,8 +130,10 @@ a{color:var(--lagon)}
 <p class="small">Estimation de planification avec un seul produit ou un prix moyen. Les impôts et la saisonnalité ne sont pas inclus. Votre propre rémunération va dans la dernière case, pas dans les charges fixes.</p>
 <div class="box">
 <strong>Vérifiez ensuite le côté fiscal</strong>
-<p style="margin:8px 0 0">Votre chiffre d’affaires annuel au seuil de rentabilité est le chiffre à comparer au seuil d’immatriculation de votre pays pour la TVA, la GST ou la taxe de vente. <a href="../comparer-seuils-par-pays/">Comparez les seuils de 28 pays</a>, <a href="../calculateur-prix-et-marge/">fixez votre prix</a> or <a href="../../../">ouvrez un guide pays (en anglais)</a>.</p>
+<p style="margin:8px 0 0">Votre chiffre d’affaires annuel au seuil de rentabilité est le chiffre à comparer au seuil d’immatriculation de votre pays pour la TVA, la GST ou la taxe de vente. <a href="../comparer-seuils-par-pays/">Comparez les seuils de 28 pays</a>, <a href="../calculateur-prix-et-marge/">fixez votre prix</a> ou <a href="../../../">ouvrez un guide pays (en anglais)</a>.</p>
 </div>
+<h2>Exemple chiffré</h2>
+<p>Charges fixes 2 000 € par mois, prix 25 €, coût variable 10 €. Chaque unité dégage 25 − 10 = 15 €. Seuil de rentabilité : 2 000 ÷ 15 = 133,3, soit <strong>134 unités par mois</strong>, environ 4,5 par jour. Pour vous verser 1 500 € : (2 000 + 1 500) ÷ 15 = 233,3, soit <strong>234 unités</strong>. Si chaque vente coûte en plus 5 € de marketing, chaque unité dégage 10 € et le seuil monte à <strong>200 unités</strong>.</p>
 <h2>Comment ça marche</h2>
 <p>Les charges fixes sont ce que vous payez que vous vendiez ou non. Les coûts variables augmentent avec chaque vente. Ce que dégage une unité après son coût variable paie les charges fixes. Le nombre d’unités au seuil de rentabilité est égal aux charges fixes divisées par ce montant, arrondi à l’unité supérieure.</p>
 <h2>Questions fréquentes</h2>
