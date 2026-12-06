@@ -133,6 +133,7 @@ a{color:var(--lagon)}
  s+=' Son unas '+d(u)+' ventas al día (mes de 30 días).';
  if(t>0)s+=' Para ganar '+fmt(t)+' al mes antes del impuesto sobre la renta, haz '+ut.toLocaleString('es-MX')+' ventas al mes: '+fmt(ut*pn*keep)+' de ventas al mes y '+fmt(ut*pn*keep*12)+' al año.';
  if(t>0)s+=' Con ese beneficio: unas '+d(ut)+' al día.';
+ if(!(vt>0))s+=' Sin IVA indicado: el precio se trata como si no incluyera IVA. Si tu precio incluye IVA, rellena la casilla de IVA.';
  return ['',s];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});

@@ -133,6 +133,7 @@ a{color:var(--lagon)}
  s+=' Soit environ '+d(u)+' ventes par jour (mois de 30 jours).';
  if(t>0)s+=' Pour dégager '+fmt(t)+' par mois avant impôt sur le revenu, réalisez '+ut.toLocaleString('fr-FR')+' ventes par mois : '+fmt(ut*pn*keep)+' de ventes par mois et '+fmt(ut*pn*keep*12)+' par an.';
  if(t>0)s+=' Avec ce bénéfice : environ '+d(ut)+' par jour.';
+ if(!(vt>0))s+=' Aucune TVA renseignée : le prix est traité comme hors TVA. Si votre prix inclut la TVA, remplissez la case TVA.';
  return ['',s];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});

@@ -132,6 +132,7 @@ a{color:var(--lagon)}
  s+=' That is about '+d(u)+' sales a day (30-day month).';
  if(t>0)s+=' To earn '+fmt(t)+' a month before income tax, make '+ut.toLocaleString('en-US')+' sales a month: '+fmt(ut*pn*keep)+' of sales a month and '+fmt(ut*pn*keep*12)+' a year.';
  if(t>0)s+=' With that profit: about '+d(ut)+' a day.';
+ if(!(vt>0))s+=' No VAT entered: the price is treated as excluding VAT. If your price includes VAT, fill the VAT box.';
  return ['',s];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
