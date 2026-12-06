@@ -107,7 +107,11 @@ a{color:var(--lagon)}
 <input type="number" id="ff" min="0" step="any" placeholder="e.g. 0.30">
 <label for="mk">Marketing cost to win each sale (optional)</label>
 <input type="number" id="mk" min="0" step="any" placeholder="e.g. 2">
-<label for="tp">What you need to take home each month, your own pay (optional)</label>
+<label for="vt">VAT or sales tax included in your price, % (optional)</label>
+<input type="number" id="vt" min="0" step="any" placeholder="e.g. 19">
+<label for="rf">Refunds, % of sales (optional)</label>
+<input type="number" id="rf" min="0" max="99" step="any" placeholder="e.g. 5">
+<label for="tp">Profit you want each month, before income tax and social contributions (optional)</label>
 <input type="number" id="tp" min="0" step="any" placeholder="e.g. 1000">
 <div id="res" aria-live="polite">Enter your figures to see the result.</div>
 </div>
@@ -117,27 +121,27 @@ a{color:var(--lagon)}
  function fmt(n){var c=document.getElementById('cur').value;return c+Math.round(n).toLocaleString('en-US');}
  function d(n){return (Math.ceil(n/3)/10).toLocaleString('en-US');}
  function dec(n){var c=document.getElementById('cur').value;return c+n.toLocaleString('en-US',n%1?{minimumFractionDigits:2,maximumFractionDigits:2}:{});}
- function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0,k=v('mk')||0,fp=v('fp')||0,ff=v('ff')||0;
- if(!(f>=0)||!(p>0)||!(c>=0)||k<0||fp<0||ff<0){return ['','Enter your fixed costs, price and variable cost to see the result.'];}
- var fee=Math.round((p*fp/100+ff)*100)/100,m=Math.round((p-c-k-fee)*100)/100;
- if(m<=0)return ['warn','Each unit (including any marketing cost) costs as much as, or more than, its selling price, so you never cover your fixed costs. Raise the price or lower the variable cost.'];
- var u=Math.ceil(f/m-1e-9),r=u*p,ut=Math.ceil((f+t)/m-1e-9);
- var s=(fee>0?'Payment fee: '+dec(fee)+' per sale. ':'')+'Each unit leaves '+dec(m)+' ('+Math.round(m/p*100)+'% of the price). You break even at '+u.toLocaleString('en-US')+' units a month, which is '+fmt(r)+' of sales a month and '+fmt(r*12)+' a year.';
+ function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0,k=v('mk')||0,fp=v('fp')||0,ff=v('ff')||0,vt=v('vt')||0,rf=v('rf')||0;
+ if(!(f>=0)||!(p>0)||!(c>=0)||k<0||fp<0||ff<0||vt<0||rf<0||rf>=100){return ['','Enter your fixed costs, price and variable cost to see the result.'];}
+ var fee=Math.round((p*fp/100+ff)*100)/100,pn=p/(1+vt/100),keep=1-rf/100,m=Math.round((pn*keep-c-k-fee)*100)/100;
+ if(m<=0)return ['warn','Each sale (including fees, marketing and refunds) costs as much as, or more than, the price you keep, so you never cover your fixed costs. Raise the price or lower the costs.'];
+ var u=Math.ceil(f/m-1e-9),r=u*pn*keep,ut=Math.ceil((f+t)/m-1e-9);
+ var s=(vt>0?'Price without VAT: '+dec(pn)+'. ':'')+(fee>0?'Payment fee: '+dec(fee)+' per sale. ':'')+(rf>0?'On average '+rf+'% of sales are refunded and the fee is not returned. ':'')+'Each sale leaves '+dec(m)+' on average ('+Math.round(m/pn*100)+'% of the price'+(vt>0?' without VAT':'')+'). You break even at '+u.toLocaleString('en-US')+' sales a month, which is '+fmt(r)+' of sales a month and '+fmt(r*12)+' a year.';
  s+=' That is about '+d(u)+' sales a day (30-day month).';
- if(t>0)s+=' To take home '+fmt(t)+' a month, sell '+ut.toLocaleString('en-US')+' units a month: '+fmt(ut*p)+' of sales a month and '+fmt(ut*p*12)+' a year.';
- if(t>0)s+=' With your pay: about '+d(ut)+' a day.';
+ if(t>0)s+=' To earn '+fmt(t)+' a month before income tax, make '+ut.toLocaleString('en-US')+' sales a month: '+fmt(ut*pn*keep)+' of sales a month and '+fmt(ut*pn*keep*12)+' a year.';
+ if(t>0)s+=' With that profit: about '+d(ut)+' a day.';
  return ['',s];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
 })();
 </script>
-<p class="small">Planning estimate with one product or one average price. Taxes and seasonality are not included. Your own pay goes in the last box, not in the fixed costs.</p>
+<p class="small">Planning estimate with one product or one average price. VAT is removed only if you fill the VAT box. Income tax, social contributions and seasonality are not included, so the profit you want is before those. Your own pay goes in the last box, not in the fixed costs.</p>
 <div class="box">
 <strong>Then check the tax side</strong>
 <p style="margin:8px 0 0">Your yearly break-even sales is the number to compare with your country's registration threshold for VAT, GST or sales tax. <a href="../../compare/">Compare thresholds in 28 countries</a>, <a href="../price-and-margin-calculator/">set your price</a> or <a href="../../">open a country guide</a>.</p>
 </div>
 <h2>Worked example</h2>
-<p>Fixed costs €2,000 a month, price €25, variable cost €10. Each unit leaves 25 − 10 = €15. Break-even: 2,000 ÷ 15 = 133.3, so <strong>134 units a month</strong>, about 4.5 a day. To take home €1,500: (2,000 + 1,500) ÷ 15 = 233.3, so <strong>234 units</strong>. If winning each sale also costs €5 in marketing, each unit leaves €10 and break-even rises to <strong>200 units</strong>.</p>
+<p>Fixed costs €2,000 a month, price €25, variable cost €10. Each unit leaves 25 − 10 = €15. Break-even: 2,000 ÷ 15 = 133.3, so <strong>134 units a month</strong>, about 4.5 a day. To take home €1,500: (2,000 + 1,500) ÷ 15 = 233.3, so <strong>234 units</strong>. If winning each sale also costs €5 in marketing, each unit leaves €10 and break-even rises to <strong>200 units</strong>. If the €25 includes 19% VAT, the price without VAT is €21.01, each unit leaves €11.01 and break-even rises to <strong>182 units</strong>. If 10% of sales are refunded, each sale leaves €12.50 on average and break-even rises to <strong>160 sales</strong>. The €1,500 is profit before income tax and social contributions, not take-home pay.</p>
 <h2>How it works</h2>
 <p>Fixed costs are what you pay whether you sell or not. Variable costs rise with each sale. What a unit leaves after its variable cost pays the fixed costs. Break-even units are the fixed costs divided by that amount, rounded up.</p>
 <h2>Frequently asked questions</h2>
