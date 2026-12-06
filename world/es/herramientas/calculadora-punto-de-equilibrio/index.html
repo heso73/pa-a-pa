@@ -108,7 +108,11 @@ a{color:var(--lagon)}
 <input type="number" id="ff" min="0" step="any" placeholder="p. ej. 0.30">
 <label for="mk">Costo de marketing para conseguir cada venta (opcional)</label>
 <input type="number" id="mk" min="0" step="any" placeholder="p. ej. 2">
-<label for="tp">Lo que necesitas llevarte a casa cada mes, tu propio sueldo (opcional)</label>
+<label for="vt">IVA o impuesto sobre las ventas incluido en tu precio, % (opcional)</label>
+<input type="number" id="vt" min="0" step="any" placeholder="p. ej. 21">
+<label for="rf">Devoluciones, % de las ventas (opcional)</label>
+<input type="number" id="rf" min="0" max="99" step="any" placeholder="p. ej. 5">
+<label for="tp">Beneficio que quieres cada mes, antes del impuesto sobre la renta y de las cotizaciones (opcional)</label>
 <input type="number" id="tp" min="0" step="any" placeholder="p. ej. 1000">
 <div id="res" aria-live="polite">Introduce tus cifras para ver el resultado.</div>
 </div>
@@ -118,27 +122,27 @@ a{color:var(--lagon)}
  function fmt(n){var c=document.getElementById('cur').value;return c+Math.round(n).toLocaleString('es-MX');}
  function d(n){return (Math.ceil(n/3)/10).toLocaleString('es-MX');}
  function dec(n){var c=document.getElementById('cur').value;return c+n.toLocaleString('es-MX',n%1?{minimumFractionDigits:2,maximumFractionDigits:2}:{});}
- function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0,k=v('mk')||0,fp=v('fp')||0,ff=v('ff')||0;
- if(!(f>=0)||!(p>0)||!(c>=0)||k<0||fp<0||ff<0){return ['','Introduce tus costos fijos, precio y costo variable para ver el resultado.'];}
- var fee=Math.round((p*fp/100+ff)*100)/100,m=Math.round((p-c-k-fee)*100)/100;
- if(m<=0)return ['warn','Cada unidad (incluido el costo de marketing) cuesta tanto como su precio de venta, o más, así que nunca cubres tus costos fijos. Sube el precio o baja el costo variable.'];
- var u=Math.ceil(f/m-1e-9),r=u*p,ut=Math.ceil((f+t)/m-1e-9);
- var s=(fee>0?'Comisión de pago: '+dec(fee)+' por venta. ':'')+'Cada unidad deja '+dec(m)+' ('+Math.round(m/p*100)+'% del precio). Alcanzas el punto de equilibrio con '+u.toLocaleString('es-MX')+' unidades al mes, es decir '+fmt(r)+' de ventas al mes y '+fmt(r*12)+' al año.';
+ function calc(){var f=v('fx'),p=v('pr'),c=v('vc'),t=v('tp')||0,k=v('mk')||0,fp=v('fp')||0,ff=v('ff')||0,vt=v('vt')||0,rf=v('rf')||0;
+ if(!(f>=0)||!(p>0)||!(c>=0)||k<0||fp<0||ff<0||vt<0||rf<0||rf>=100){return ['','Introduce tus costos fijos, precio y costo variable para ver el resultado.'];}
+ var fee=Math.round((p*fp/100+ff)*100)/100,pn=p/(1+vt/100),keep=1-rf/100,m=Math.round((pn*keep-c-k-fee)*100)/100;
+ if(m<=0)return ['warn','Cada venta (con comisiones, marketing y devoluciones) cuesta tanto como el precio que conservas, o más, así que nunca cubres tus costos fijos. Sube el precio o baja los costos.'];
+ var u=Math.ceil(f/m-1e-9),r=u*pn*keep,ut=Math.ceil((f+t)/m-1e-9);
+ var s=(vt>0?'Precio sin IVA: '+dec(pn)+'. ':'')+(fee>0?'Comisión de pago: '+dec(fee)+' por venta. ':'')+(rf>0?'En promedio el '+rf+'% de las ventas se devuelve y la comisión no se reembolsa. ':'')+'Cada venta deja '+dec(m)+' en promedio ('+Math.round(m/pn*100)+'% del precio'+(vt>0?' sin IVA':'')+'). Alcanzas el punto de equilibrio con '+u.toLocaleString('es-MX')+' ventas al mes, es decir '+fmt(r)+' de ventas al mes y '+fmt(r*12)+' al año.';
  s+=' Son unas '+d(u)+' ventas al día (mes de 30 días).';
- if(t>0)s+=' Para llevarte a casa '+fmt(t)+' al mes, vende '+ut.toLocaleString('es-MX')+' unidades al mes: '+fmt(ut*p)+' de ventas al mes y '+fmt(ut*p*12)+' al año.';
- if(t>0)s+=' Con tu sueldo: unas '+d(ut)+' al día.';
+ if(t>0)s+=' Para ganar '+fmt(t)+' al mes antes del impuesto sobre la renta, haz '+ut.toLocaleString('es-MX')+' ventas al mes: '+fmt(ut*pn*keep)+' de ventas al mes y '+fmt(ut*pn*keep*12)+' al año.';
+ if(t>0)s+=' Con ese beneficio: unas '+d(ut)+' al día.';
  return ['',s];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
 })();
 </script>
-<p class="small">Estimación de planificación con un solo producto o un precio medio. No incluye impuestos ni estacionalidad. Tu propio sueldo va en la última casilla, no en los costos fijos.</p>
+<p class="small">Estimación de planificación con un solo producto o un precio medio. El IVA solo se descuenta si rellenas la casilla de IVA. No incluye el impuesto sobre la renta, las cotizaciones ni la estacionalidad, así que el beneficio que quieres es antes de ellos. Tu propio sueldo va en la última casilla, no en los costos fijos.</p>
 <div class="box">
 <strong>Después, revisa el lado fiscal</strong>
 <p style="margin:8px 0 0">Tus ventas anuales de equilibrio son la cifra que debes comparar con el umbral de registro de tu país para el IVA, el GST o el impuesto sobre las ventas. <a href="../comparar-umbrales-por-pais/">Compara los umbrales de 28 países</a>, <a href="../calculadora-precio-y-margen/">fija tu precio</a> o <a href="../../../">abre una guía por país (en inglés)</a>.</p>
 </div>
 <h2>Ejemplo resuelto</h2>
-<p>Costos fijos de €2,000 al mes, precio €25, costo variable €10. Cada unidad deja 25 − 10 = €15. Punto de equilibrio: 2,000 ÷ 15 = 133.3, es decir <strong>134 unidades al mes</strong>, unas 4.5 al día. Para llevarte €1,500: (2,000 + 1,500) ÷ 15 = 233.3, es decir <strong>234 unidades</strong>. Si además cada venta cuesta €5 en marketing, cada unidad deja €10 y el punto de equilibrio sube a <strong>200 unidades</strong>.</p>
+<p>Costos fijos de €2,000 al mes, precio €25, costo variable €10. Cada unidad deja 25 − 10 = €15. Punto de equilibrio: 2,000 ÷ 15 = 133.3, es decir <strong>134 unidades al mes</strong>, unas 4.5 al día. Para llevarte €1,500: (2,000 + 1,500) ÷ 15 = 233.3, es decir <strong>234 unidades</strong>. Si además cada venta cuesta €5 en marketing, cada unidad deja €10 y el punto de equilibrio sube a <strong>200 unidades</strong>. Si los €25 incluyen un 21% de IVA, el precio sin IVA es €20.66, cada unidad deja €10.66 y el punto de equilibrio sube a <strong>188 unidades</strong>. Si se devuelve el 10% de las ventas, cada venta deja en promedio €12.50 y el punto de equilibrio sube a <strong>160 ventas</strong>. Los €1,500 son beneficio antes del impuesto sobre la renta y de las cotizaciones, no un sueldo neto.</p>
 <h2>Cómo funciona</h2>
 <p>Los costos fijos son lo que pagas vendas o no. Los costos variables suben con cada venta. Lo que deja cada unidad después de su costo variable paga los costos fijos. Las unidades del punto de equilibrio son los costos fijos divididos entre esa cantidad, redondeadas hacia arriba.</p>
 <h2>Preguntas frecuentes</h2>
