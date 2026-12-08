@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061440">
+<title>Suivi des ventes et seuil de TVA 2026-2027 : outil gratuit</title>
+<meta name="description" content="Notez vos ventes mois par mois et voyez où vous en êtes par rapport à la franchise en base de TVA. Gratuit, sans inscription, vos chiffres restent sur votre appareil.">
+<link rel="canonical" href="https://heso73.github.io/pa-a-pa/guides/suivi-seuil-tva/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Pa a Pa">
+<meta property="og:title" content="Suivi des ventes et seuil de TVA 2026-2027 : outil gratuit">
+<meta property="og:description" content="Notez vos ventes mois par mois et voyez où vous en êtes par rapport à la franchise en base de TVA. Gratuit, sans inscription, vos chiffres restent sur votre appareil.">
+<meta property="og:url" content="https://heso73.github.io/pa-a-pa/guides/suivi-seuil-tva/">
+<meta property="og:image" content="https://heso73.github.io/pa-a-pa/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" sizes="192x192" href="../../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7FC; --surface:#FFFFFF; --ink:#0B1B3A; --muted:#51628A; --line:#D6E0EE;
+  --lagon:#0B4FA0; --lagon-soft:#E6EFFB; --madras:#22B8CF; --coral:#C8453A; --leaf:#2F8F5B; --amber-soft:#FFF3D6; --amber-soft:#FFF3D6;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#060F26; --surface:#0D1B3D; --ink:#E8EEF9; --muted:#9FB0CF; --line:#1E2F57; --lagon:#6BAEF5; --lagon-soft:#122552; --madras:#5CD3E6; --coral:#F0786C; --leaf:#6CCB92; --amber-soft:#3A2F14; }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{background:linear-gradient(135deg,#061440 0%,#0A3585 60%,#0B5EA8 100%);color:#F4F7FC}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--serif);font-size:1.35rem;color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--lagon);color:#fff;font:600 1rem var(--sans);text-decoration:none;padding:12px 22px;border-radius:999px}
+.btn.small{padding:8px 16px;font-size:.95rem}
+.btn.ghost{background:none;color:var(--lagon);border:1.5px solid var(--lagon)}
+@media (prefers-color-scheme:dark){.btn{color:#06122B}}
+.top .btn{background:#F5B83D;color:#0B1B3A}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:32px 0 16px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.25;margin:40px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:1.15rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.box ul{margin:0;padding-left:1.2em}
+.box li{margin:6px 0}
+.formula{background:var(--lagon-soft);border-radius:16px;padding:16px 20px;font-weight:600;font-size:1.1rem;margin:16px 0}
+p.small{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:1rem;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--lagon-soft);border-bottom:0}
+.scrollx{overflow-x:auto}
+.cta{background:var(--lagon-soft);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin:36px 0;text-align:center}
+.cta p{margin:0 0 14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 2px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--muted);font-size:.92rem}
+a{color:var(--lagon)}
+
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.calc label{display:block;font-weight:600;margin:12px 0 4px}
+.calc input,.calc select{width:100%;font:inherit;font-size:1.05rem;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.calc button{margin-top:16px;cursor:pointer;border:0}
+#res{margin-top:16px}
+#res .out{background:var(--lagon-soft);border-radius:12px;padding:14px 16px;margin:8px 0}
+#res .warn{background:var(--amber-soft)}
+.bar{height:14px;border-radius:999px;background:var(--line);overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--lagon)}
+
+pre{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow-x:auto;font-size:.85rem;line-height:1.5;white-space:pre-wrap;word-break:break-all}
+iframe.w{width:100%;height:980px;border:1px solid var(--line);border-radius:16px;background:#0b1f3a}
+
+.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.mg label{font-size:.9rem;font-weight:400;color:var(--muted);margin:0 0 4px}
+.bar{height:14px;border-radius:8px;background:var(--lagon-soft);border:1px solid var(--line);overflow:hidden;margin:14px 0 6px}
+.bar i{display:block;height:100%;width:0;background:var(--leaf)}
+.bar i.mid{background:#E0A100}.bar i.hi{background:var(--coral)}
+#out.warn{background:var(--amber-soft)}
+#out p{margin:0 0 8px}
+</style>
+<script src="../../stats.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../">Pa a Pa</a>
+    <a class="btn small" href="../../app/">Ouvrir l'application</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Suivi de vos ventes et du seuil de TVA</h1>
+  <p class="lead">Notez ce que vous vendez chaque mois : l'outil additionne et vous prévient avant le seuil. Vos chiffres restent sur votre appareil.</p>
+  <div class="box calc">
+    <label for="y">Année</label>
+    <select id="y"><option value="2026">2026</option><option value="2027">2027</option></select>
+    <label for="t">Votre activité</label>
+    <select id="t"><option value="s">Prestation de services / profession libérale</option><option value="v">Vente de marchandises / hébergement</option><option value="m">Activité mixte (ventes et services)</option></select>
+    <label for="d">Date de début d'activité (facultatif)</label>
+    <input type="date" id="d">
+  </div>
+  <div id="gv"><h2 id="hv">Vos ventes, mois par mois (€ hors taxes)</h2><div class="mg box calc" id="mv"></div></div>
+  <div id="gs"><h2 id="hs">dont prestations de services (€ hors taxes)</h2><div class="mg box calc" id="ms"></div></div>
+  <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+  <div id="out" class="box" aria-live="polite"></div>
+  <p class="small">Un mois vide compte pour zéro. Estimation indicative, pas un conseil fiscal. Seuils : 37 500 € (majoré 41 250 €) pour les services, 85 000 € (majoré 93 500 €) pour le total, ventes et hébergement compris (<a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052488142">article 293 B du CGI</a>). L'année de création, ils sont réduits au prorata des jours restants (<a href="https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701">BOFiP, § 285 à 295</a>), sauf activité saisonnière ou intermittente. Pour 2027, ce sont les seuils connus au 8 décembre 2026. Les avocats, auteurs et artistes-interprètes ont d'autres seuils.</p>
+  <p><a href="../franchise-tva-2026/">Comprendre la franchise en base de TVA</a></p>
+  <div class="cta">
+    <p><strong>Intégrez la TVA dans vos prévisions</strong><br>Gratuit, sans inscription.</p>
+    <a class="btn" href="../../app/">Ouvrir Pa a Pa</a>
+  </div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},K='paapa-suivi-tva-v1';
+var M=['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'];
+var S={t:'s',d:'',a:{}},now=new Date().getFullYear();
+try{S=JSON.parse(localStorage.getItem(K))||S}catch(e){}
+var y=now>=2027?2027:2026;
+function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
+function data(an){if(!S.a[an])S.a[an]={v:[],s:[]};return S.a[an]}
+function grid(id,k){var h='';for(var i=0;i<12;i++)h+='<div><label for="'+k+i+'">'+M[i]+'</label><input type="number" min="0" step="any" inputmode="decimal" id="'+k+i+'"></div>';$(id).innerHTML=h;
+ for(var j=0;j<12;j++)(function(i){$(k+i).addEventListener('input',function(){data(y)[k][i]=this.value;save();paint()})})(j)}
+grid('mv','v');grid('ms','s');
+function f(n){return Math.round(n).toLocaleString('fr-FR')+' €'}
+function nums(a){var o=[];for(var i=0;i<12;i++){var n=parseFloat(a[i]);o.push(n>0?n:0)}return o}
+function sum(a){return a.reduce(function(x,z){return x+z},0)}
+function limites(an){
+ var l={v:[85000,93500],s:[37500,41250],j:0};
+ if(S.d&&+S.d.slice(0,4)===an){l.j=Math.round((Date.UTC(an,11,31)-Date.parse(S.d))/864e5)+1;
+  ['v','s'].forEach(function(k){l[k]=l[k].map(function(n){return Math.round(n*l.j/365)})})}
+ return l}
+function series(an){
+ var a=data(an),v=nums(a.v),s=nums(a.s),L=limites(an);
+ if(S.t==='s')return [{n:'Services',m:v,l:L.s}];
+ if(S.t==='v')return [{n:'Ventes',m:v,l:L.v}];
+ return [{n:'Total',m:v,l:L.v},{n:'Services',m:s,l:L.s}]}
+function paint(){
+ var out=$('out'),bar=$('bar'),mix=S.t==='m';
+ $('gs').hidden=!mix;
+ $('hv').textContent=mix?'Chiffre d’affaires total, mois par mois (€ hors taxes)':'Vos ventes, mois par mois (€ hors taxes)';
+ function fin(html,warn,pct){out.innerHTML=html;out.className='box'+(warn?' warn':'');bar.style.width=Math.min(100,Math.round(pct*100))+'%';bar.className=pct>=.9?'hi':pct>=.7?'mid':''}
+ if(S.d&&+S.d.slice(0,4)>y)return fin('<p>La date de début est postérieure à l’année choisie.</p>',true,0);
+ var E=series(y),L=limites(y);
+ if(mix&&E[1].m.some(function(n,i){return n>E[0].m[i]}))return fin('<p>Un mois indique plus de services que de chiffre d’affaires total : corrigez-le.</p>',true,0);
+ var h='',warn=false,pct=0;
+ if(y===2027){
+  var P=series(2026),connu=P.some(function(e){return sum(e.m)>0});
+  if(connu&&P.some(function(e){return sum(e.m)>e.l[0]})){h+='<p><b>D’après vos chiffres 2026, un seuil de base a été dépassé : la franchise ne s’applique pas en 2027, vous facturez la TVA.</b></p>';return fin(h,true,1)}
+  if(!connu)h+='<p>Ce suivi suppose qu’aucun seuil de base n’a été dépassé en 2026. Saisissez 2026 pour le vérifier.</p>';
+ }
+ if(E.every(function(e){return sum(e.m)===0}))return fin(h+'<p>Saisissez vos ventes pour voir où vous en êtes.</p>',false,0);
+ var passe=-1,base=false;
+ E.forEach(function(e){var c=0;for(var i=0;i<12;i++){c+=e.m[i];if(c>e.l[1]){if(passe<0||i<passe)passe=i;break}}
+  if(c>e.l[0]||sum(e.m)>e.l[0])base=true;pct=Math.max(pct,sum(e.m)/e.l[0])});
+ E.forEach(function(e){var t=sum(e.m);h+='<p>'+e.n+' '+y+' : <b>'+f(t)+'</b>, soit '+Math.round(t/e.l[0]*100)+' % du seuil de '+f(e.l[0])+' (majoré '+f(e.l[1])+').'+(t<=e.l[0]?' Marge restante : '+f(e.l[0]-t)+'.':'')+'</p>'});
+ if(passe>=0){warn=true;h+='<p><b>Seuil majoré dépassé en '+M[passe].toLowerCase()+' : la TVA est due dès le jour du dépassement.</b></p>'}
+ else if(base){warn=true;h+='<p><b>Seuil de base dépassé : franchise jusqu’au 31 décembre '+y+', puis TVA au 1er janvier '+(y+1)+'.</b></p>'}
+ else{
+  warn=pct>=.9;h+='<p><b>'+(pct>=.9?'Vous approchez du seuil : préparez le passage à la TVA.':'Vous êtes sous le seuil : franchise en base.')+'</b></p>';
+  E.forEach(function(e){var last=-1;for(var i=0;i<12;i++)if(e.m[i]>0)last=i;
+   if(last<0||last===11)return;
+   var first=(L.j?+S.d.slice(5,7)-1:0),deb=Math.max(Math.min(first,last),last-2),n=last-deb+1,r=0;for(var k=deb;k<=last;k++)r+=e.m[k];
+   var proj=sum(e.m)+r/n*(11-last);
+   h+='<p>'+e.n+' : à ce rythme, environ '+f(proj)+' au 31 décembre'+(proj>e.l[0]?', au-dessus du seuil de base':'')+'.</p>'})
+ }
+ if(L.j)h+='<p><small>Année de création : seuils au prorata de '+L.j+' jours sur 365.</small></p>';
+ fin(h,warn,pct)}
+function load(){var a=data(y);for(var i=0;i<12;i++){$('v'+i).value=a.v[i]||'';$('s'+i).value=a.s[i]||''}paint()}
+$('y').value=y;$('t').value=S.t;$('d').value=S.d;
+$('y').onchange=function(){y=+this.value;load()};
+$('t').onchange=function(){S.t=this.value;save();paint()};
+$('d').onchange=function(){S.d=this.value;save();paint()};
+load();
+})();
+</script>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Pa a Pa est un outil d'orientation. Les montants sont des estimations et ne remplacent pas l'avis d'un expert-comptable ou du service des impôts des entreprises.</p>
+    <p>À lire aussi : <a href="../../seuil-tva-franchise-en-base.html">Seuil de TVA 2026 en Guadeloupe</a> · <a href="../../seuil-de-rentabilite.html">Seuil de rentabilité</a></p>
+    <p><a href="../../">Pa a Pa, entreprendre sereinement</a> · Seuils vérifiés le 8 décembre 2026</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -118,7 +118,7 @@ $('b').onclick=function(){
    else h='<b>Seuil majoré dépassé ('+f(m)+').</b>'+maj;
    seuils=f(a)+' (majoré '+f(m)+')';
   }
-  h+='<br><small>Seuils 2026 : '+seuils+'. Source : <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F21746" target="_blank" rel="noopener">Service-Public</a>, article 293 B du CGI, vérifié le 8 décembre 2026.'+note+' Calcul indicatif.</small>';
+  h+='<br><small>Seuils 2026 : '+seuils+'. Source : <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F21746" target="_blank" rel="noopener">Service-Public</a>, article 293 B du CGI, vérifié le 8 décembre 2026.'+note+' Calcul indicatif.</small><br><a href="'+BASE+'guides/suivi-seuil-tva/" target="_blank" rel="noopener">Suivre mes ventes mois par mois</a>';
  }else{
   var g=function(n){return 'J$'+nf(n,'en-US')};
   if(ca<=GCT)h='<b>Registration not required.</b> You are '+g(GCT-ca)+' below the '+g(GCT)+' threshold (you may still register voluntarily).';
