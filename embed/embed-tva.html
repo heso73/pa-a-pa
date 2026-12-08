@@ -53,7 +53,7 @@ var Q=new URLSearchParams(location.search);
 var $=function(i){return document.getElementById(i)};
 var BASE='https://heso73.github.io/pa-a-pa/';
 var T={
-fr:{h:'Franchise en base de TVA 2026',sub:'Suis-je concerné par la TVA ? Calcul indicatif.',lp:'Pays',lt:'Votre activité',lc:'Chiffre d’affaires 2026 hors taxes (€)',lm:'Chiffre d’affaires total 2026 hors taxes (€)',ls:'dont prestations de services (€)',ld:'Activité démarrée en 2026 ? Date de début (sinon, laissez vide)',errd:'Indiquez une date de début en 2026, ou laissez vide.',errm:'Entrez un total, puis la part de services (elle ne peut pas dépasser le total).',ph:'ex. 32000',b:'Calculer',
+fr:{h:'Franchise en base de TVA 2026',sub:'Suis-je concerné par la TVA ? Seuils comptés sur l’année civile (1er janvier au 31 décembre), pas sur 12 mois glissants. Calcul indicatif.',lp:'Pays',lt:'Votre activité',lc:'Chiffre d’affaires 2026 hors taxes (€)',lm:'Chiffre d’affaires total 2026 hors taxes (€)',ls:'dont prestations de services (€)',ld:'Activité démarrée en 2026 ? Date de début (sinon, laissez vide)',errd:'Indiquez une date de début en 2026, ou laissez vide.',errm:'Entrez un total, puis la part de services (elle ne peut pas dépasser le total).',ph:'ex. 32000',b:'Calculer',
  opts:[['s','Prestation de services / profession libérale'],['v','Vente de marchandises / hébergement'],['m','Activité mixte (ventes et services)']],
  cta:'Tester gratuitement mon projet d’entreprise',url:BASE+'app/?ref=embed-tva',
  f:'Propulsé par <a href="'+BASE+'guides/franchise-tva-2026/?ref=embed-tva" target="_blank" rel="noopener">Pa a Pa</a> – outils gratuits pour créer son entreprise',err:'Entrez un chiffre d’affaires valide.'},
