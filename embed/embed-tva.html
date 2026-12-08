@@ -73,7 +73,7 @@ $('b').onclick=function(){
  if(c==='fr'){
   var k=$('t').value,a=S[k][0],m=S[k][1],f=function(n){return nf(n,'fr-FR')+' €'};
   if(ca<=a)h='<b>Franchise en base : vous ne facturez pas de TVA.</b> Il vous reste '+f(a-ca)+' avant le seuil de '+f(a)+'.';
-  else if(ca<=m)h='<b>Zone intermédiaire.</b> Vous dépassez '+f(a)+' sans atteindre '+f(m)+' : la franchise est maintenue cette année, mais perdue si le seuil est dépassé deux années de suite.';
+  else if(ca<=m)h='<b>Zone intermédiaire.</b> Vous dépassez '+f(a)+' sans dépasser '+f(m)+' : la franchise est maintenue jusqu’au 31 décembre, puis la TVA s’applique au 1er janvier suivant.';
   else h='<b>Seuil majoré dépassé ('+f(m)+').</b> Vous devenez redevable de la TVA dès le jour du dépassement.';
   h+='<br><small>Seuils 2026 : '+f(a)+' (majoré '+f(m)+'). Indicatif, vérifiez sur impots.gouv.fr.</small>';
  }else{
