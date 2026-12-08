@@ -1,6 +1,6 @@
 {
  "name": "Pa a Pa World: small business tax registration thresholds",
- "updated": "2026-12-02",
+ "updated": "2026-12-08",
  "licence_note": "Planning information, not tax advice. Always confirm with the tax authority.",
  "countries": [
   {
@@ -653,6 +653,30 @@
    ],
    "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
    "checked_on": "2026-12-02"
+  },
+  {
+   "country": "Italy",
+   "region": "Europe",
+   "tax": "Income tax and VAT (regime forfettario)",
+   "main_threshold": "€85,000 of revenue or fees (previous year)",
+   "deadline_to_register": "Above €100,000 the exit is immediate, in the same year",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/italy/guides/forfettario-regime-limit-italy/",
+   "official_sources": [
+    {
+     "title": "Agenzia delle Entrate: Circolare n. 32/E, 5 December 2023 (regime forfetario)",
+     "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/5718712/Circolare_n_32_Regime+forfetario_05_12_2023.pdf/23d1370d-6bba-0eb7-70b8-d1d24d5a1c0f"
+    },
+    {
+     "title": "Agenzia delle Entrate: press release of 5 December 2023 on the new rules",
+     "url": "https://agenziaentrate.gov.it/portale/documents/20143/5718736/055_Com.+st.+Circolare+_nuovo_regime_forfettario_05.12.2023_v2/a8fc24ba-4a8e-9871-5f7b-6739c5cf4614"
+    },
+    {
+     "title": "Camera dei deputati: Legge di bilancio 2027, A.C. 3174-bis, briefing document of 9 November 2026 (bill, not law)",
+     "url": "https://documenti.camera.it/leg19/dossier/Testi/ID0016vol1.htm"
+    }
+   ],
+   "verification_note": "Figures checked on 8 December 2026 against the official sources above. The 2027 budget bill would change the limits but was not law at that date.",
+   "checked_on": "2026-12-08"
   },
   {
    "country": "Sri Lanka",
