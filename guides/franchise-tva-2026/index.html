@@ -76,7 +76,7 @@ a{color:var(--lagon)}
 .bar i{display:block;height:100%;background:var(--lagon)}
 
 pre{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow-x:auto;font-size:.85rem;line-height:1.5;white-space:pre-wrap;word-break:break-all}
-iframe.w{width:100%;height:750px;border:1px solid var(--line);border-radius:16px;background:#0b1f3a}
+iframe.w{width:100%;height:980px;border:1px solid var(--line);border-radius:16px;background:#0b1f3a}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://heso73.github.io/pa-a-pa/guides/franchise-tva-2026/#article", "headline": "Franchise en base de TVA 2026 : seuils et calculateur gratuit", "description": "Seuils 2026 de la franchise en base de TVA (services 37 500 €, ventes 85 000 €), ce qui change au dépassement, et un calculateur gratuit à intégrer sur votre site.", "inLanguage": "fr", "url": "https://heso73.github.io/pa-a-pa/guides/franchise-tva-2026/", "image": "https://heso73.github.io/pa-a-pa/icons/icon-512.png", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "author": {"@type": "Organization", "name": "Pa a Pa"}, "publisher": {"@type": "Organization", "name": "Pa a Pa"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quel est le seuil de la franchise en base de TVA en 2026 ?", "acceptedAnswer": {"@type": "Answer", "text": "37 500 € pour les prestations de services (41 250 € au seuil majoré) et 85 000 € pour les ventes de marchandises et l'hébergement (93 500 € au seuil majoré)."}}, {"@type": "Question", "name": "Que se passe-t-il si je dépasse le seuil ?", "acceptedAnswer": {"@type": "Answer", "text": "Au-dessus du seuil de base mais sous le seuil majoré, la franchise continue jusqu'au 31 décembre et la TVA s'applique à partir du 1er janvier suivant. Au-dessus du seuil majoré, la TVA est due dès la date du dépassement."}}, {"@type": "Question", "name": "Le plafond micro-entreprise est-il le seuil de TVA ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Le plafond micro-entreprise (83 600 € pour les services, 203 100 € pour les ventes en 2026-2028) est un autre régime. La franchise de TVA tombe presque toujours avant."}}, {"@type": "Question", "name": "Les seuils sont-ils les mêmes en outre-mer ?", "acceptedAnswer": {"@type": "Answer", "text": "Depuis le 1er janvier 2023, la Guadeloupe, la Martinique et La Réunion suivent les seuils de droit commun, comme en métropole."}}]}]}</script>
 <script src="../../stats.js" defer></script>
@@ -123,9 +123,18 @@ iframe.w{width:100%;height:750px;border:1px solid var(--line);border-radius:16px
   </ul>
   <p>Sous franchise, chaque facture porte la mention « TVA non applicable, article 293 B du CGI ».</p>
 
+  <h2>Activité démarrée en cours d'année</h2>
+  <p>L'année de création, les seuils sont réduits au prorata des jours restants jusqu'au 31 décembre (sauf activité saisonnière ou intermittente). Exemple pour des services démarrés le 12 juin (203 jours) :</p>
+  <ul>
+    <li>jusqu'à 20 856 € : franchise l'année de création, et elle continue l'année suivante ;</li>
+    <li>de 20 856 € à 22 942 € : franchise jusqu'au 31 décembre, puis TVA au 1<sup>er</sup> janvier ;</li>
+    <li>au-delà de 22 942 € : TVA dès le jour du dépassement.</li>
+  </ul>
+  <p class="small">Source : <a href="https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701">BOFiP, BOI-TVA-DECLA-40-10-10, § 285 à 295</a> (1er juillet 2026). Saisissez votre date de début dans le calculateur.</p>
+
   <h2>Intégrer ce calculateur sur votre site</h2>
   <p>Blog, cabinet comptable, réseau d'accompagnement : copiez ce code dans votre page. Le calculateur est gratuit et sans inscription. Gardez le lien sous le calculateur, il fait partie de la mise à disposition.</p>
-  <pre>&lt;iframe src=&quot;https://heso73.github.io/pa-a-pa/embed/embed-tva.html?pays=fr&amp;lock=1&quot; width=&quot;100%&quot; height=&quot;750&quot; style=&quot;border:0&quot; title=&quot;Calculateur seuil TVA 2026&quot;&gt;&lt;/iframe&gt;
+  <pre>&lt;iframe src=&quot;https://heso73.github.io/pa-a-pa/embed/embed-tva.html?pays=fr&amp;lock=1&quot; width=&quot;100%&quot; height=&quot;980&quot; style=&quot;border:0&quot; title=&quot;Calculateur seuil TVA 2026&quot;&gt;&lt;/iframe&gt;
 &lt;p&gt;Calculateur de seuil de TVA par &lt;a href=&quot;https://heso73.github.io/pa-a-pa/guides/franchise-tva-2026/&quot;&gt;Pa a Pa&lt;/a&gt;, outils gratuits pour créer son entreprise.&lt;/p&gt;</pre>
   <p class="small">Pour la Jamaïque (anglais) : <a href="../../caribbean/guides/gct-registration-jamaica/">GCT registration threshold in Jamaica</a>.</p>
 
@@ -155,7 +164,7 @@ iframe.w{width:100%;height:750px;border:1px solid var(--line);border-radius:16px
   <div class="wrap">
     <p>Pa a Pa est un outil d'orientation. Les montants sont des estimations et ne remplacent pas l'avis d'un expert-comptable ou du service des impôts des entreprises.</p>
     <p>À lire aussi : <a href="../../seuil-tva-franchise-en-base.html">Seuil de TVA 2026 en Guadeloupe</a> · <a href="../../seuil-de-rentabilite.html">Seuil de rentabilité</a></p>
-    <p><a href="../../">Pa a Pa, entreprendre sereinement</a> · Seuils vérifiés le 23 novembre 2026</p>
+    <p><a href="../../">Pa a Pa, entreprendre sereinement</a> · Seuils vérifiés le 8 décembre 2026</p>
   </div>
 </footer>
 </body>

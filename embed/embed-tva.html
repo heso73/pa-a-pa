@@ -32,6 +32,10 @@ footer a{color:#22d3ee;text-decoration:none}
 <label for="t" id="lt"></label>
 <select id="t"></select>
 </div>
+<div id="dw">
+<label for="d" id="ld"></label>
+<input id="d" type="date" min="2026-01-01" max="2026-12-31">
+</div>
 <label for="ca" id="lc"></label>
 <input id="ca" type="number" min="0" inputmode="numeric">
 <div id="svw" style="display:none">
@@ -49,7 +53,7 @@ var Q=new URLSearchParams(location.search);
 var $=function(i){return document.getElementById(i)};
 var BASE='https://heso73.github.io/pa-a-pa/';
 var T={
-fr:{h:'Franchise en base de TVA 2026',sub:'Suis-je concerné par la TVA ? Calcul indicatif.',lp:'Pays',lt:'Votre activité',lc:'Chiffre d’affaires 2026 hors taxes (€)',lm:'Chiffre d’affaires total 2026 hors taxes (€)',ls:'dont prestations de services (€)',errm:'Entrez un total, puis la part de services (elle ne peut pas dépasser le total).',ph:'ex. 32000',b:'Calculer',
+fr:{h:'Franchise en base de TVA 2026',sub:'Suis-je concerné par la TVA ? Calcul indicatif.',lp:'Pays',lt:'Votre activité',lc:'Chiffre d’affaires 2026 hors taxes (€)',lm:'Chiffre d’affaires total 2026 hors taxes (€)',ls:'dont prestations de services (€)',ld:'Activité démarrée en 2026 ? Date de début (sinon, laissez vide)',errd:'Indiquez une date de début en 2026, ou laissez vide.',errm:'Entrez un total, puis la part de services (elle ne peut pas dépasser le total).',ph:'ex. 32000',b:'Calculer',
  opts:[['s','Prestation de services / profession libérale'],['v','Vente de marchandises / hébergement'],['m','Activité mixte (ventes et services)']],
  cta:'Tester gratuitement mon projet d’entreprise',url:BASE+'app/?ref=embed-tva',
  f:'Propulsé par <a href="'+BASE+'guides/franchise-tva-2026/?ref=embed-tva" target="_blank" rel="noopener">Pa a Pa</a> – outils gratuits pour créer son entreprise',err:'Entrez un chiffre d’affaires valide.'},
@@ -73,6 +77,8 @@ function render(){
  $('fract').style.display=c==='fr'?'block':'none';
  if(c==='fr'){$('lt').textContent=x.lt;$('t').innerHTML=x.opts.map(function(o){return '<option value="'+o[0]+'">'+o[1]+'</option>'}).join('')}
  mixte();
+ $('dw').style.display=c==='fr'?'block':'none';
+ if(c==='fr')$('ld').textContent=x.ld;
  $('r').style.display='none';$('cta').style.display='none';
 }
 $('p').onchange=render;
@@ -87,22 +93,32 @@ $('b').onclick=function(){
   var ok='<b>Franchise en base : vous ne facturez pas de TVA.</b> ';
   var zone='<b>Zone intermédiaire.</b> ',suite=' : la franchise est maintenue jusqu’au 31 décembre 2026, puis la TVA s’applique au 1er janvier 2027.';
   var maj=' Vous devenez redevable de la TVA dès le jour du dépassement.';
+  var d=$('d').value,j=0,V=S.v,P=S.s,note='';
+  if($('d').validity.badInput||(d&&(d<'2026-01-01'||d>'2026-12-31'))){r.style.display='block';r.textContent=x.errd;$('cta').style.display='none';return}
+  if(d){
+   j=Math.round((Date.UTC(2026,11,31)-Date.parse(d))/864e5)+1;
+   var pr=function(n){return Math.round(n*j/365)};
+   V=[pr(S.v[0]),pr(S.v[1])];P=[pr(S.s[0]),pr(S.s[1])];
+   ok='<b>Franchise en base en 2026.</b> ';
+   suite=' : la franchise reste acquise jusqu’au 31 décembre 2026, puis la TVA s’applique au 1er janvier 2027.';
+   note=' Année de création : seuils réduits au prorata de '+j+' jours sur 365 (BOFiP BOI-TVA-DECLA-40-10-10, § 285 à 295). Pas de prorata pour une activité saisonnière ou intermittente.';
+  }
+  var apres=function(){return d?' En 2027, elle continue tant que vous ne dépassez pas '+(k==='m'?f(S.v[1])+' au total et '+f(S.s[1])+' de services':f(S[k][1]))+'.':''};
   if(k==='m'){
    var sv=parseFloat($('sv').value);
    if(isNaN(sv)||sv<0||sv>ca){r.style.display='block';r.textContent=x.errm;$('cta').style.display='none';return}
-   var V=S.v,P=S.s;
    if(ca>V[1]||sv>P[1])h='<b>Seuil majoré dépassé.</b>'+maj;
    else if(ca>V[0]||sv>P[0])h=zone+'Un seuil de base est dépassé sans dépasser les seuils majorés'+suite;
-   else h=ok+'Il vous reste '+f(V[0]-ca)+' sur le total et '+f(P[0]-sv)+' sur les services.';
+   else h=ok+'Il vous reste '+f(V[0]-ca)+' sur le total et '+f(P[0]-sv)+' sur les services.'+apres();
    seuils='total '+f(V[0])+' (majoré '+f(V[1])+'), dont services '+f(P[0])+' (majoré '+f(P[1])+')';
   }else{
-   var a=S[k][0],m=S[k][1];
-   if(ca<=a)h=ok+'Il vous reste '+f(a-ca)+' avant le seuil de '+f(a)+'.';
+   var L=k==='v'?V:P,a=L[0],m=L[1];
+   if(ca<=a)h=ok+'Il vous reste '+f(a-ca)+' avant le seuil de '+f(a)+'.'+apres();
    else if(ca<=m)h=zone+'Vous dépassez '+f(a)+' sans dépasser '+f(m)+suite;
    else h='<b>Seuil majoré dépassé ('+f(m)+').</b>'+maj;
    seuils=f(a)+' (majoré '+f(m)+')';
   }
-  h+='<br><small>Seuils 2026 : '+seuils+'. Source : <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F21746" target="_blank" rel="noopener">Service-Public</a>, article 293 B du CGI, vérifié le 8 décembre 2026. Calcul indicatif.</small>';
+  h+='<br><small>Seuils 2026 : '+seuils+'. Source : <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F21746" target="_blank" rel="noopener">Service-Public</a>, article 293 B du CGI, vérifié le 8 décembre 2026.'+note+' Calcul indicatif.</small>';
  }else{
   var g=function(n){return 'J$'+nf(n,'en-US')};
   if(ca<=GCT)h='<b>Registration not required.</b> You are '+g(GCT-ca)+' below the '+g(GCT)+' threshold (you may still register voluntarily).';
