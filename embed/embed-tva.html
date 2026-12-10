@@ -95,25 +95,27 @@ $('b').onclick=function(){
   var maj=' Vous devenez redevable de la TVA dès le jour du dépassement.';
   var d=$('d').value,j=0,V=S.v,P=S.s,note='';
   if($('d').validity.badInput||(d&&(d<'2026-01-01'||d>'2026-12-31'))){r.style.display='block';r.textContent=x.errd;$('cta').style.display='none';return}
+  var cr=false,ann=function(n){return n};
   if(d){
    j=Math.round((Date.UTC(2026,11,31)-Date.parse(d))/864e5)+1;
-   var pr=function(n){return Math.round(n*j/365)};
-   V=[pr(S.v[0]),pr(S.v[1])];P=[pr(S.s[0]),pr(S.s[1])];
+   cr=true;ann=function(n){return Math.round(n*365/j)};
    ok='<b>Franchise en base en 2026.</b> ';
-   suite=' : la franchise reste acquise jusqu’au 31 décembre 2026, puis la TVA s’applique au 1er janvier 2027.';
-   note=' Année de création : seuils réduits au prorata de '+j+' jours sur 365 (BOFiP BOI-TVA-DECLA-40-10-10, § 285 à 295). Pas de prorata pour une activité saisonnière ou intermittente.';
+   note=' Année de création : en 2026, votre chiffre d’affaires réel est comparé au seuil majoré, sans prorata ; c’est pour 2027 qu’il est ramené à une année pleine ('+j+' jours d’activité sur 365), puis comparé au seuil de base (BOFiP BOI-TVA-DECLA-40-10-10, § 290 et 295). Pas de ramené à l’année pour une activité saisonnière ou intermittente.';
   }
-  var apres=function(){return d?' En 2027, elle continue tant que vous ne dépassez pas '+(k==='m'?f(S.v[1])+' au total et '+f(S.s[1])+' de services':f(S[k][1]))+'.':''};
+  var an1=function(over,txt,lim){return ' Ramené à une année pleine, votre chiffre d’affaires 2026 est de '+txt+(over?' : il dépasse '+lim+', la TVA s’appliquera donc au 1er janvier 2027.':' : il reste sous '+lim+', la franchise peut continuer en 2027 tant que votre chiffre d’affaires 2027 reste sous le seuil majoré.')};
   if(k==='m'){
    var sv=parseFloat($('sv').value);
    if(isNaN(sv)||sv<0||sv>ca){r.style.display='block';r.textContent=x.errm;$('cta').style.display='none';return}
    if(ca>V[1]||sv>P[1])h='<b>Seuil majoré dépassé.</b>'+maj;
+   else if(cr)h=ok+'Il vous reste '+f(V[1]-ca)+' sur le total et '+f(P[1]-sv)+' sur les services avant les seuils majorés.'+an1(ann(ca)>V[0]||ann(sv)>P[0],f(ann(ca))+' au total et '+f(ann(sv))+' de services','les seuils de base ('+f(V[0])+' au total, '+f(P[0])+' de services)');
    else if(ca>V[0]||sv>P[0])h=zone+'Un seuil de base est dépassé sans dépasser les seuils majorés'+suite;
-   else h=ok+'Il vous reste '+f(V[0]-ca)+' sur le total et '+f(P[0]-sv)+' sur les services.'+apres();
+   else h=ok+'Il vous reste '+f(V[0]-ca)+' sur le total et '+f(P[0]-sv)+' sur les services.';
    seuils='total '+f(V[0])+' (majoré '+f(V[1])+'), dont services '+f(P[0])+' (majoré '+f(P[1])+')';
   }else{
    var L=k==='v'?V:P,a=L[0],m=L[1];
-   if(ca<=a)h=ok+'Il vous reste '+f(a-ca)+' avant le seuil de '+f(a)+'.'+apres();
+   if(ca>m)h='<b>Seuil majoré dépassé ('+f(m)+').</b>'+maj;
+   else if(cr)h=ok+'Il vous reste '+f(m-ca)+' avant le seuil majoré de '+f(m)+'.'+an1(ann(ca)>a,f(ann(ca)),'le seuil de base de '+f(a));
+   else if(ca<=a)h=ok+'Il vous reste '+f(a-ca)+' avant le seuil de '+f(a)+'.';
    else if(ca<=m)h=zone+'Vous dépassez '+f(a)+' sans dépasser '+f(m)+suite;
    else h='<b>Seuil majoré dépassé ('+f(m)+').</b>'+maj;
    seuils=f(a)+' (majoré '+f(m)+')';
