@@ -51,10 +51,14 @@
    "country": "Ghana",
    "region": "Africa",
    "tax": "VAT",
-   "main_threshold": "GH₵750,000 for goods from 1 Jan 2026; services added by the 2026 amendment (Act 1177)",
+   "main_threshold": "GH₵750,000 for goods from 1 Jan 2026; services: register within 30 days, no threshold (Act 1151, s.6)",
    "deadline_to_register": "See guide",
    "guide_url": "https://heso73.github.io/pa-a-pa/world/ghana/guides/vat-registration-threshold-ghana/",
    "official_sources": [
+    {
+     "title": "Parliament of Ghana: Value Added Tax Act, 2025 (Act 1151), sections 6 and 7",
+     "url": "https://repository.parliament.gh/items/c2c7d45e-a150-4721-bca7-4f8b5980a737"
+    },
     {
      "title": "GRA: Value Added Tax",
      "url": "https://gra.gov.gh/domestic-tax/tax-types/vat/"
@@ -72,8 +76,8 @@
      "url": "https://www.parliament.gh/docs?type=Bills&OT="
     }
    ],
-   "verification_note": "Figures checked on 1 December 2026 against the official sources above.",
-   "checked_on": "2026-12-01"
+   "verification_note": "Figures read in the Value Added Tax Act, 2025 (Act 1151), section 6, on 11 December 2026. The 2026 amendment bill (laid 31 July 2026) was not found as law.",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "India",
