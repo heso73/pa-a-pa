@@ -12,6 +12,8 @@
 - [Seuil de TVA 2026](https://heso73.github.io/pa-a-pa/seuil-tva-franchise-en-base.html): franchise en base de TVA, seuils 2026 (Guadeloupe, Martinique, Réunion comme en métropole) et calculateur
 - [Franchise en base de TVA 2026](https://heso73.github.io/pa-a-pa/guides/franchise-tva-2026/): seuils 2026 en France, dépassement, calculateur gratuit intégrable
 - [Facture électronique 2027](https://heso73.github.io/pa-a-pa/facture-electronique-2027-micro-entrepreneur.html): obligation d'émettre des factures électroniques au 1er septembre 2027 pour les micro-entreprises, d'après les sources officielles
+- [Seuil de TVA dépassé : que faire ?](https://heso73.github.io/pa-a-pa/seuil-tva-depasse-que-faire.html): date d'application de la TVA, factures à régulariser, droit à l'erreur, délai de paiement (sources officielles)
+- [TVA récupérable en micro-entreprise](https://heso73.github.io/pa-a-pa/tva-recuperable-micro-entreprise.html): conditions de déduction, véhicules, carburant, dépenses exclues (sources officielles)
 
 ## Application
 - [Ouvrir l'application](https://heso73.github.io/pa-a-pa/app/): bilan de faisabilité, parcours de création, pilotage de l'activité et outils de calcul (interface interactive, non indexée)

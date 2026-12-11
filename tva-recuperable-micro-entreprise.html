@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061440">
+<title>TVA récupérable en micro-entreprise : ce qu'on peut déduire</title>
+<meta name="description" content="Micro-entreprise : pas de déduction de TVA en franchise, conditions de déduction après le seuil, facture, véhicules, carburant 80 % et dépenses exclues. Sources officielles.">
+<link rel="canonical" href="https://heso73.github.io/pa-a-pa/tva-recuperable-micro-entreprise.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Pa a Pa">
+<meta property="og:title" content="TVA récupérable en micro-entreprise : ce qu'on peut déduire">
+<meta property="og:description" content="Peut-on récupérer la TVA de ses achats en micro-entreprise ? Ce qu'on peut déduire et ce qu'on ne peut pas.">
+<meta property="og:url" content="https://heso73.github.io/pa-a-pa/tva-recuperable-micro-entreprise.html">
+<meta property="og:image" content="https://heso73.github.io/pa-a-pa/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7FC; --surface:#FFFFFF; --ink:#0B1B3A; --muted:#51628A; --line:#D6E0EE;
+  --lagon:#0B4FA0; --lagon-soft:#E6EFFB; --madras:#22B8CF; --coral:#C8453A; --leaf:#2F8F5B; --amber-soft:#FFF3D6; --amber-soft:#FFF3D6;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#060F26; --surface:#0D1B3D; --ink:#E8EEF9; --muted:#9FB0CF; --line:#1E2F57; --lagon:#6BAEF5; --lagon-soft:#122552; --madras:#5CD3E6; --coral:#F0786C; --leaf:#6CCB92; --amber-soft:#3A2F14; }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{background:linear-gradient(135deg,#061440 0%,#0A3585 60%,#0B5EA8 100%);color:#F4F7FC}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--serif);font-size:1.35rem;color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--lagon);color:#fff;font:600 1rem var(--sans);text-decoration:none;padding:12px 22px;border-radius:999px}
+.btn.small{padding:8px 16px;font-size:.95rem}
+.btn.ghost{background:none;color:var(--lagon);border:1.5px solid var(--lagon)}
+@media (prefers-color-scheme:dark){.btn{color:#06122B}}
+.top .btn{background:#F5B83D;color:#0B1B3A}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:32px 0 16px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.25;margin:40px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:1.15rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.box ul{margin:0;padding-left:1.2em}
+.box li{margin:6px 0}
+.formula{background:var(--lagon-soft);border-radius:16px;padding:16px 20px;font-weight:600;font-size:1.1rem;margin:16px 0}
+p.small{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:1rem;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--lagon-soft);border-bottom:0}
+.scrollx{overflow-x:auto}
+.cta{background:var(--lagon-soft);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin:36px 0;text-align:center}
+.cta p{margin:0 0 14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 2px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--muted);font-size:.92rem}
+a{color:var(--lagon)}
+
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.calc label{display:block;font-weight:600;margin:12px 0 4px}
+.calc input,.calc select{width:100%;font:inherit;font-size:1.05rem;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.calc button{margin-top:16px;cursor:pointer;border:0}
+#res{margin-top:16px}
+#res .out{background:var(--lagon-soft);border-radius:12px;padding:14px 16px;margin:8px 0}
+#res .warn{background:var(--amber-soft)}
+.bar{height:14px;border-radius:999px;background:var(--line);overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--lagon)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://heso73.github.io/pa-a-pa/tva-recuperable-micro-entreprise.html#article", "headline": "TVA récupérable en micro-entreprise : ce qu'on peut déduire", "description": "Micro-entreprise : pas de déduction de TVA en franchise, conditions de déduction après le seuil, facture, véhicules, carburant 80 % et dépenses exclues. Sources officielles.", "inLanguage": "fr", "url": "https://heso73.github.io/pa-a-pa/tva-recuperable-micro-entreprise.html", "image": "https://heso73.github.io/pa-a-pa/icons/icon-512.png", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "Pa a Pa"}, "publisher": {"@type": "Organization", "name": "Pa a Pa"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Puis-je récupérer la TVA de mes achats en micro-entreprise ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas tant que vous êtes en franchise en base de TVA : vous ne facturez pas de TVA et vous ne pouvez pas déduire celle de vos achats. La déduction devient possible dès que vous êtes assujetti à la TVA."}}, {"@type": "Question", "name": "Quel justificatif faut-il pour déduire la TVA ?", "acceptedAnswer": {"@type": "Answer", "text": "Une facture du fournisseur comportant les mentions obligatoires, dont le taux et le montant de la TVA. L'administration fiscale n'accepte en principe que la facture."}}, {"@type": "Question", "name": "La TVA sur le carburant est-elle récupérable ?", "acceptedAnswer": {"@type": "Answer", "text": "Pour un véhicule utilitaire, à 100 %. Pour un véhicule de tourisme ou à usage mixte (dont les pick-up à double cabine), à 80 %, sous réserve d'être assujetti à la TVA."}}, {"@type": "Question", "name": "Puis-je déduire la TVA d'une voiture ?", "acceptedAnswer": {"@type": "Answer", "text": "Non pour un véhicule de tourisme ou à usage mixte : il est exclu du droit à déduction. Oui pour un véhicule utilitaire, selon ses caractéristiques."}}]}]}</script>
+<script src="stats.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./">Pa a Pa</a>
+    <a class="btn small" href="app/">Ouvrir l'application</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>TVA récupérable en micro-entreprise : ce qu'on peut déduire et ce qu'on ne peut pas</h1>
+  <p class="lead">Récupérer la TVA de ses achats n'est possible qu'une fois assujetti à la TVA. Voici les conditions, les exclusions courantes (voiture, transport) et le cas du carburant, d'après les textes officiels.</p>
+
+  <div class="box">
+    <strong>En bref</strong>
+    <ul>
+      <li>En franchise en base de TVA : aucune TVA à récupérer sur vos achats.</li>
+      <li>Après le seuil : il faut une facture avec la TVA détaillée et une dépense pour l'activité.</li>
+      <li>Exclus : véhicules de tourisme, transport de personnes. Carburant : 80 % (tourisme) ou 100 % (utilitaire).</li>
+    </ul>
+  </div>
+
+  <h2>Tant que vous êtes en franchise : aucune déduction</h2>
+  <p>En franchise en base, vous ne facturez pas de TVA et vous ne pouvez pas déduire celle de vos achats : elle fait partie de votre coût. Vos factures portent la mention « TVA non applicable, article 293 B du CGI ». Le seuil et ses conséquences sont sur la <a href="seuil-tva-franchise-en-base.html">page des seuils</a>.</p>
+
+  <h2>Dès que vous êtes assujetti : les conditions pour déduire</h2>
+  <ul>
+    <li><strong>La dépense sert votre activité</strong> soumise à la TVA : un achat personnel n'ouvre pas droit à déduction.</li>
+    <li><strong>Vous avez une facture</strong> du fournisseur, sur laquelle la TVA figure distinctement (taux et montant). Sans facture, pas de déduction (impots.gouv.fr, BOFiP).</li>
+    <li><strong>La dépense n'est pas exclue</strong> par la loi (voir ci-dessous).</li>
+    <li><strong>Vous déduisez au bon moment :</strong> sur la déclaration de TVA de la période où le droit est né, avec la facture en main.</li>
+  </ul>
+
+  <h2>Ce qui est déductible, ce qui ne l'est pas</h2>
+  <div class="scrollx">
+    <table>
+      <tr><th>Dépense</th><th>TVA déductible</th></tr>
+      <tr><td>Matériel, fournitures, logiciels, abonnements professionnels (avec facture)</td><td>Oui</td></tr>
+      <tr><td>Véhicule utilitaire (achat)</td><td>Oui</td></tr>
+      <tr><td>Carburant d'un véhicule utilitaire</td><td>100 %</td></tr>
+      <tr><td>Carburant d'un véhicule de tourisme (gazole, essence)</td><td>80 %</td></tr>
+      <tr><td>Véhicule de tourisme ou à usage mixte (achat ou location)</td><td>Non</td></tr>
+      <tr><td>Transport de personnes (train, avion, taxi) et frais accessoires</td><td>Non</td></tr>
+      <tr><td>Frais de logement</td><td>Non, en principe</td></tr>
+    </table>
+  </div>
+  <p class="small">Un véhicule est « de tourisme » ou « à usage mixte » selon ses caractéristiques (carte grise, catégorie européenne), pas selon l'usage que vous en faites. Les pick-up à double cabine sont assimilés à des véhicules de tourisme. Vérifiez votre cas dans le BOFiP.</p>
+
+  <h2>En pratique</h2>
+  <ul>
+    <li>Gardez chaque facture d'achat, avec la TVA détaillée : un ticket de caisse sans TVA détaillée ne suffit pas à déduire.</li>
+    <li>Pour un achat fait avant le passage à la TVA, demandez conseil à votre SIE : la déduction dépend de la date du droit et de la facture.</li>
+    <li>Dans vos prix, comptez le coût hors taxe : une fois la TVA déduite, elle n'est plus une charge pour vous.</li>
+  </ul>
+
+  <div class="cta">
+    <p><strong>Intégrez la TVA dans vos prévisions</strong><br>Gratuit, sans inscription. Vos chiffres restent sur votre appareil.</p>
+    <a class="btn" href="app/">Ouvrir Pa a Pa</a>
+  </div>
+
+  <h2>Questions fréquentes</h2>
+  <details><summary>Puis-je récupérer la TVA de mes achats en micro-entreprise ?</summary>
+    <p>Pas tant que vous êtes en franchise en base de TVA : vous ne facturez pas de TVA et vous ne pouvez pas déduire celle de vos achats. La déduction devient possible dès que vous êtes assujetti à la TVA.</p></details>
+  <details><summary>Quel justificatif faut-il pour déduire la TVA ?</summary>
+    <p>Une facture du fournisseur comportant les mentions obligatoires, dont le taux et le montant de la TVA. L'administration fiscale n'accepte en principe que la facture.</p></details>
+  <details><summary>La TVA sur le carburant est-elle récupérable ?</summary>
+    <p>Pour un véhicule utilitaire, à 100 %. Pour un véhicule de tourisme ou à usage mixte (dont les pick-up à double cabine), à 80 %, sous réserve d'être assujetti à la TVA.</p></details>
+  <details><summary>Puis-je déduire la TVA d'une voiture ?</summary>
+    <p>Non pour un véhicule de tourisme ou à usage mixte : il est exclu du droit à déduction. Oui pour un véhicule utilitaire, selon ses caractéristiques.</p></details>
+
+  <h2>Sources officielles</h2>
+  <ul class="small">
+    <li><a href="https://www.impots.gouv.fr/professionnel/questions/comment-deduire-la-tva-sur-mes-achats" rel="noopener">impots.gouv.fr, comment déduire la TVA sur mes achats</a></li>
+    <li><a href="https://entreprendre.service-public.gouv.fr/vosdroits/F23569?profil=societe" rel="noopener">Service-Public Entreprendre, déduction de la TVA sur les achats professionnels (F23569)</a></li>
+    <li><a href="https://entreprendre.service-public.gouv.fr/vosdroits/F21746" rel="noopener">Service-Public Entreprendre, franchise en base de TVA (F21746)</a></li>
+    <li><a href="https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DED-40-10-10" rel="noopener">BOFiP, mentions sur les factures d'achat (BOI-TVA-DED-40-10-10)</a></li>
+    <li><a href="https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DED-30-30-30" rel="noopener">BOFiP, transports de personnes (BOI-TVA-DED-30-30-30)</a></li>
+    <li><a href="https://bofip.impots.gouv.fr/bofip/1192-PGP.html/identifiant%3DBOI-TVA-DED-30-30-20-20250702" rel="noopener">BOFiP, véhicules de transport de personnes (BOI-TVA-DED-30-30-20)</a></li>
+    <li><a href="https://bofip.impots.gouv.fr/export/pdf/314023" rel="noopener">BOFiP, produits pétroliers (BOI-TVA-DED-30-30-40)</a></li>
+  </ul>
+<p class="support" style="margin:28px 0 0;padding-top:14px;border-top:1px solid rgba(128,128,128,.3);font-size:.92rem">Pa a Pa reste gratuit. Si ce guide vous a aidé, vous pouvez le <a href="https://buy.stripe.com/7sYbJ08u2gp3cDU71n3oA00" target="_blank" rel="noopener">soutenir librement</a> (paiement sécurisé par Stripe).</p>
+<section id="astuces-bloc" style="max-width:68ch;margin:32px 0 8px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--surface)"><h3 style="margin:0 0 8px">Recevoir des astuces de créateur</h3><p style="margin:0 0 12px">Facultatif : laissez votre adresse e-mail pour recevoir des conseils pour créer et faire durer votre entreprise. Rien n’est envoyé tant que vous ne remplissez pas le formulaire, et vous pouvez vous désinscrire à tout moment. <a href="https://heso73.github.io/pa-a-pa/confidentialite.html#astuces">En savoir plus</a></p><button class="btn small ghost" type="button" id="astucesOpen">Je veux recevoir des astuces</button><div id="astucesBox"></div><script>(function(){var b=document.getElementById("astucesOpen"),z=document.getElementById("astucesBox");if(!b||!z)return;b.addEventListener("click",function(){var f=document.createElement("iframe");f.src="https://f7ed8c94.sibforms.com/v2/serve/MUIFANsYM668a0FfnLYwkaRnPG4GQ1t4b2obqUJ5Mo_OQBC_0Rf_2mPk3X_KYxcX4HHt-csWWqjoyoD6exCMMWXNoWsAn7hnoy-HXk7ON5tL3elU1w8MAF6Cb1jXjXNSlsTupiVTHgWiTMYuH__JeN_AJrn_KnnVFaQP9LIkZO3nhuEwySFal9Mpb3Lb8-DXBx68svi3nCYXTndL8w==";f.title="Recevoir des astuces de créateur";f.style.cssText="display:block;width:100%;max-width:540px;height:440px;border:0;margin:12px 0 0";z.appendChild(f);b.hidden=true;try{if(window.track)window.track("astuces-guide")}catch(e){}});})();</script></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Pa a Pa est un outil d'orientation. Les montants sont des estimations et ne remplacent pas l'avis d'un expert-comptable ou du service des impôts des entreprises.</p>
+    <p>À lire aussi : <a href="seuil-tva-franchise-en-base.html">Seuil de TVA 2026</a> · <a href="seuil-tva-depasse-que-faire.html">Seuil de TVA dépassé : que faire ?</a> · <a href="seuil-de-rentabilite.html">Seuil de rentabilité</a></p>
+    <p><a href="./">Pa a Pa, entreprendre sereinement</a> · Sources vérifiées le 11 décembre 2026</p>
+  </div>
+</footer>
+</body>
+</html>
