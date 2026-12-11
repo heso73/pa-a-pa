@@ -1,6 +1,6 @@
 {
  "name": "Pa a Pa World: small business tax registration thresholds",
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "licence_note": "Planning information, not tax advice. Always confirm with the tax authority.",
  "countries": [
   {
@@ -20,8 +20,8 @@
      "url": "https://business.gov.au/registrations/register-for-taxes/register-for-goods-and-services-tax-gst"
     }
    ],
-   "verification_note": "Figures checked on 1 December 2026 against the official sources above.",
-   "checked_on": "2026-12-01"
+   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "Canada",
@@ -44,8 +44,8 @@
      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/2-2/small-suppliers.html"
     }
    ],
-   "verification_note": "Figures checked on 1 December 2026 against the official sources above.",
-   "checked_on": "2026-12-01"
+   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "Ghana",
@@ -108,8 +108,8 @@
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2164586®=48&lang=2"
     }
    ],
-   "verification_note": "Based on the CBIC registration guide (updated November 2023) and the CGST Act. We found no change to these limits as of 1 December 2026.",
-   "checked_on": "2026-12-01"
+   "verification_note": "Based on the CBIC registration guide (updated November 2023) and the CGST Act. We found no change to these limits as of 11 December 2026.",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "Ireland",
@@ -128,8 +128,8 @@
      "url": "https://www.revenue.ie/en/tax-professionals/documents/notes-for-guidance/vat/vat-guidance-notes-fa2024.pdf"
     }
    ],
-   "verification_note": "Figures checked on 1 December 2026 against the official sources above.",
-   "checked_on": "2026-12-01"
+   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "Kenya",
@@ -152,8 +152,8 @@
      "url": "https://www.kra.go.ke/images/publications/VAT-E-brochure-Final.pdf"
     }
    ],
-   "verification_note": "Figures checked on 1 December 2026 against the official sources above.",
-   "checked_on": "2026-12-01"
+   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "Malaysia",
@@ -176,8 +176,8 @@
      "url": "https://mysst.customs.gov.my/faq-expansion-of-service-tax-scope-2025/"
     }
    ],
-   "verification_note": "Figures checked on 1 December 2026 against the official sources above.",
-   "checked_on": "2026-12-01"
+   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "New Zealand",
@@ -200,8 +200,8 @@
      "url": "https://www.business.govt.nz/tax-and-money/guide-to-business-tax/gst"
     }
    ],
-   "verification_note": "Figures checked on 1 December 2026 on the business.govt.nz page above (the Inland Revenue page could not be read that day).",
-   "checked_on": "2026-12-01"
+   "verification_note": "Figures checked on 11 December 2026 on the business.govt.nz page above (the Inland Revenue page could not be read that day).",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "Nigeria",
@@ -296,8 +296,8 @@
      "url": "https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/"
     }
    ],
-   "verification_note": "Figures checked on 1 December 2026 against the official sources above.",
-   "checked_on": "2026-12-01"
+   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "United Arab Emirates",
@@ -320,8 +320,8 @@
      "url": "https://mof.gov.ae/en/public-finance/tax/value-added-tax-vat/"
     }
    ],
-   "verification_note": "Figures checked on 1 December 2026 against the official sources above.",
-   "checked_on": "2026-12-01"
+   "verification_note": "Figures checked on 11 December 2026 on the FTA registration page and the Ministry of Finance page above (the FTA service page could not be read that day).",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "United Kingdom",
@@ -344,8 +344,8 @@
      "url": "https://www.gov.uk/government/publications/vat-notice-7001-should-i-be-registered-for-vat/vat-notice-7001-supplement--2"
     }
    ],
-   "verification_note": "Figures checked on 1 December 2026 against the official sources above.",
-   "checked_on": "2026-12-01"
+   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "United States",
@@ -368,8 +368,8 @@
      "url": "https://www.irs.gov/pub/irs-pdf/i1040sse.pdf"
     }
    ],
-   "verification_note": "Figures checked on 1 December 2026 against the official sources above.",
-   "checked_on": "2026-12-01"
+   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "Colombia",
