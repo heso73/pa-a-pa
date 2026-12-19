@@ -95,6 +95,7 @@
 - https://heso73.github.io/pa-a-pa/world/about/
 - https://heso73.github.io/pa-a-pa/world/data/thresholds.json
 - https://heso73.github.io/pa-a-pa/world/tools/sales-tracker/
+- https://heso73.github.io/pa-a-pa/world/tools/viability-report/
 - https://heso73.github.io/pa-a-pa/world/tools/launch-checklist/
 - https://heso73.github.io/pa-a-pa/world/tools/break-even-calculator/
 - https://heso73.github.io/pa-a-pa/world/compare/
