@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061440">
+<title>Informe de viabilidad: ¿será rentable tu idea de negocio? (gratis)</title>
+<meta name="description" content="Introduce tus ventas, costes, lo que necesitas para vivir y tus ahorros. Obtén un informe de viabilidad gratis: veredicto, punto de equilibrio, fortalezas, debilidades, oportunidades, riesgos y próximos pasos.">
+<link rel="canonical" href="https://heso73.github.io/pa-a-pa/world/es/herramientas/informe-de-viabilidad/">
+<link rel="alternate" hreflang="en" href="https://heso73.github.io/pa-a-pa/world/tools/viability-report/">
+<link rel="alternate" hreflang="es" href="https://heso73.github.io/pa-a-pa/world/es/herramientas/informe-de-viabilidad/">
+<link rel="alternate" hreflang="fr" href="https://heso73.github.io/pa-a-pa/world/fr/outils/rapport-de-viabilite/">
+<link rel="alternate" hreflang="x-default" href="https://heso73.github.io/pa-a-pa/world/tools/viability-report/">
+<meta name="robots" content="index,follow,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Pa a Pa World">
+<meta property="og:title" content="Informe de viabilidad: ¿será rentable tu idea de negocio? (gratis)">
+<meta property="og:description" content="Introduce tus ventas, costes, lo que necesitas para vivir y tus ahorros. Obtén un informe de viabilidad gratis: veredicto, punto de equilibrio, fortalezas, debilidades, oportunidades, riesgos y próximos pasos.">
+<meta property="og:url" content="https://heso73.github.io/pa-a-pa/world/es/herramientas/informe-de-viabilidad/">
+<meta property="og:image" content="https://heso73.github.io/pa-a-pa/caribbean/icons/og-es.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../../caribbean/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../../../../caribbean/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7FC; --surface:#FFFFFF; --ink:#0B1B3A; --muted:#51628A; --line:#D6E0EE;
+  --lagon:#0B4FA0; --lagon-soft:#E6EFFB; --madras:#22B8CF; --coral:#C8453A; --leaf:#2F8F5B; --amber-soft:#FFF3D6; --amber-soft:#FFF3D6;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#060F26; --surface:#0D1B3D; --ink:#E8EEF9; --muted:#9FB0CF; --line:#1E2F57; --lagon:#6BAEF5; --lagon-soft:#122552; --madras:#5CD3E6; --coral:#F0786C; --leaf:#6CCB92; --amber-soft:#3A2F14; }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{background:linear-gradient(135deg,#061440 0%,#0A3585 60%,#0B5EA8 100%);color:#F4F7FC}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--serif);font-size:1.35rem;color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--lagon);color:#fff;font:600 1rem var(--sans);text-decoration:none;padding:12px 22px;border-radius:999px}
+.btn.small{padding:8px 16px;font-size:.95rem}
+.btn.ghost{background:none;color:var(--lagon);border:1.5px solid var(--lagon)}
+@media (prefers-color-scheme:dark){.btn{color:#06122B}}
+.top .btn{background:#F5B83D;color:#0B1B3A}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:32px 0 16px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.25;margin:40px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:1.15rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.box ul{margin:0;padding-left:1.2em}
+.box li{margin:6px 0}
+.formula{background:var(--lagon-soft);border-radius:16px;padding:16px 20px;font-weight:600;font-size:1.1rem;margin:16px 0}
+p.small{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:1rem;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--lagon-soft);border-bottom:0}
+.scrollx{overflow-x:auto}
+.cta{background:var(--lagon-soft);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin:36px 0;text-align:center}
+.cta p{margin:0 0 14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 2px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--muted);font-size:.92rem}
+a{color:var(--lagon)}
+
+.related{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:30px 0}.related ul{margin:8px 0 0;padding-left:1.2em}.related li{margin:6px 0}.crumbs{font-size:.92rem;color:var(--muted);margin:22px 0 0}.crumbs a{color:var(--muted)}
+.calc label{display:block;font-weight:600;margin:12px 0 6px}
+.calc input[type=number],.calc select{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.calc .chk{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-weight:400}
+.calc .chk input{margin-top:6px}
+#res{margin-top:16px;border-radius:12px;padding:14px 16px;background:var(--lagon-soft);font-weight:600}
+#res.warn{background:var(--amber-soft)}
+.next{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:30px 0}.next h2{margin-top:0}.next ol{margin:10px 0 0;padding-left:1.3em}.next li{margin:12px 0}.next li strong{display:block}.skip{position:absolute;left:-999px;top:8px;background:#F5B83D;color:#0B1B3A;padding:10px 16px;border-radius:8px;font-weight:600;z-index:10}.skip:focus{left:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #F5B83D;outline-offset:2px}.ck input{width:26px;height:26px}.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.mg label{font-size:.9rem;margin:0 0 4px;display:block;color:var(--muted)}
+.bar{height:14px;border-radius:8px;background:var(--lagon-soft);border:1px solid var(--line);overflow:hidden;margin:14px 0 6px}
+.bar i{display:block;height:100%;width:0;background:var(--leaf)}
+#out.warn{background:var(--amber-soft)}.bar i.mid{background:#E0A100}.bar i.hi{background:var(--coral)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Informe de viabilidad", "url": "https://heso73.github.io/pa-a-pa/world/es/herramientas/informe-de-viabilidad/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "isPartOf": {"@type": "WebSite", "name": "Pa a Pa", "url": "https://heso73.github.io/pa-a-pa/"}}]}</script>
+<script src="../../../../stats.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../../../">Pa a Pa World</a>
+<a class="btn small" href="../../../">Todos los países</a>
+</div>
+</header>
+<main class="wrap" id="main">
+<p class="crumbs"><a href="../../../">Pa a Pa World</a> › Informe de viabilidad</p>
+<p class="small langs">Idiomas: <a href="../../../tools/viability-report/" hreflang="en" lang="en">English</a> · <strong>Español</strong> · <a href="../../../fr/outils/rapport-de-viabilite/" hreflang="fr" lang="fr">Français</a></p>
+<h1>Informe de viabilidad</h1>
+<p class="lead">¿Tu idea de negocio pagará tus facturas? Introduce tus cifras mensuales y obtén un veredicto, tu punto de equilibrio y lo que debes corregir antes de empezar. Tus cifras se quedan en este dispositivo.</p>
+<style>.vr{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.vr label{display:block;font-weight:600;margin:0 0 4px}.vr input,.vr select{width:100%}.vd{padding:16px 18px;border-radius:12px;border:2px solid var(--line);margin:16px 0}.vd.ok{border-color:var(--leaf);background:#EAF6EF}.vd.cond{border-color:#C98A00;background:var(--amber-soft)}.vd.no{border-color:var(--coral);background:#FBECEA}.vd .v{font-size:1.5rem;font-family:'DM Serif Display',serif}.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.sw .box ul{margin:6px 0 0;padding-left:18px}</style>
+<div class="box calc">
+<label for="c">Tu país (opcional, para la alerta del umbral fiscal)</label>
+<select id="c"><option value="">Elige un país</option></select>
+<p class="small" id="note" style="margin:8px 0 0"></p>
+<label for="cur" style="margin-top:12px">Símbolo de la moneda</label>
+<input id="cur" type="text" maxlength="6" style="max-width:120px" placeholder="€">
+</div>
+<h2>Tus cifras mensuales</h2>
+<div class="vr box">
+<div><label for="sales">Ventas previstas al mes</label><input type="number" id="sales" min="0" step="any" inputmode="decimal"></div>
+<div><label for="direct">Costes directos al mes (lo que te cuesta cada venta: mercancía, materiales, comisiones)</label><input type="number" id="direct" min="0" step="any" inputmode="decimal"></div>
+<div><label for="fixed">Costes fijos al mes (alquiler, seguro, suscripciones, salarios)</label><input type="number" id="fixed" min="0" step="any" inputmode="decimal"></div>
+<div><label for="needs">Lo que necesitas para vivir al mes</label><input type="number" id="needs" min="0" step="any" inputmode="decimal"></div>
+<div><label for="tax">Impuestos y cotizaciones sobre tu beneficio (%)</label><input type="number" id="tax" min="0" max="90" step="any" inputmode="decimal"></div>
+<div><label for="start">Gastos únicos de puesta en marcha</label><input type="number" id="start" min="0" step="any" inputmode="decimal"></div>
+<div><label for="sav">Tus ahorros disponibles</label><input type="number" id="sav" min="0" step="any" inputmode="decimal"></div>
+</div>
+<p class="small">¿No sabes el porcentaje de impuestos? Consulta la guía de tu país o pregunta a la administración tributaria. Si lo dejas vacío, el informe muestra los resultados antes de impuestos.</p>
+<div id="out" aria-live="polite"><div class="box">Introduce tus ventas, costes y necesidades para ver tu informe.</div></div>
+<p class="small">Estimación de planificación, no asesoramiento contable, fiscal ni jurídico. <span id="gl"></span></p>
+<script>
+(function(){
+ var D=[{"n": "Australia", "c": "A$", "l": [["Facturación sujeta a GST: A$75,000", 75000], ["Organización sin fines de lucro: A$150,000", 150000]], "note": "", "q": null, "g": "../../../australia/guides/gst-registration-threshold-australia/"}, {"n": "Canadá", "c": "C$", "l": [["Pequeño proveedor: C$30,000 en cuatro trimestres", 30000]], "note": "", "q": 30000, "g": "../../../canada/guides/gst-hst-small-supplier-threshold-canada/"}, {"n": "Colombia", "c": "COP ", "l": [["Ingresos brutos: 3,500 UVT (COP 183,309,000)", 183309000]], "note": "Además del ingreso, hay otras seis condiciones para no ser responsable del IVA. Consulta la guía.", "q": null, "g": "../../guias/colombia-iva-no-responsable-3500-uvt/"}, {"n": "Emiratos Árabes Unidos", "c": "AED ", "l": [["Registro obligatorio: AED 375,000", 375000]], "note": "", "q": null, "g": "../../../united-arab-emirates/guides/vat-registration-threshold-uae/"}, {"n": "Filipinas", "c": "₱", "l": [["Umbral del IVA: ₱3,000,000", 3000000]], "note": "", "q": null, "g": "../../../philippines/guides/vat-threshold-8-percent-tax-philippines/"}, {"n": "Ghana", "c": "GH₵", "l": [["Bienes: GH₵750,000", 750000]], "note": "El límite de 2026 de la guía es para negocios de bienes. Revisa los servicios en la guía.", "q": null, "g": "../../../ghana/guides/vat-registration-threshold-ghana/"}, {"n": "India", "c": "₹", "l": [["Bienes: ₹40 lakh", 4000000], ["Servicios: ₹20 lakh", 2000000]], "note": "En los estados de categoría especial se aplican límites menores. Consulta la guía.", "q": null, "g": "../../../india/guides/gst-registration-threshold-india/"}, {"n": "Irlanda", "c": "€", "l": [["Servicios: €42,500", 42500], ["Bienes: €85,000", 85000]], "note": "", "q": null, "g": "../../../ireland/guides/vat-registration-threshold-ireland/"}, {"n": "Kenia", "c": "KES ", "l": [["Suministros gravables: KES 5 millones", 5000000]], "note": "", "q": null, "g": "../../../kenya/guides/vat-registration-threshold-kenya/"}, {"n": "Malasia", "c": "RM", "l": [["Impuesto sobre ventas (fabricantes) o la mayoría de los servicios: RM500,000", 500000], ["Ciertos servicios (p. ej. salud privada): RM1,500,000", 1500000]], "note": "", "q": null, "g": "../../../malaysia/guides/sst-registration-threshold-malaysia/"}, {"n": "Marruecos", "c": "MAD ", "l": [["Fabricantes y prestadores personas físicas (exención de IVA): MAD 500,000", 500000], ["Autoempresario, comercio, industria y artesanía: MAD 500,000", 500000], ["Autoempresario, prestadores de servicios: MAD 200,000", 200000]], "note": "La guía explica cada límite. Para los comerciantes, confirma tu caso con la DGI.", "q": null, "g": "../../../fr/guides/maroc-tva-seuil-500000-auto-entrepreneur/"}, {"n": "México", "c": "MX$", "l": [["RESICO (personas físicas): MXN 3,500,000", 3500000]], "note": "El IVA no tiene un monto mínimo de ingresos: este límite es el del RESICO. Consulta la guía.", "q": null, "g": "../../guias/mexico-iva-sin-umbral-resico/"}, {"n": "Nigeria", "c": "₦", "l": [["Límite de pequeña empresa: ₦100 millones", 100000000]], "note": "Una pequeña empresa también debe tener activos fijos inferiores a ₦250 millones, y los servicios profesionales no califican. Consulta la guía.", "q": null, "g": "../../../nigeria/guides/vat-small-business-exemption-nigeria/"}, {"n": "Nueva Zelanda", "c": "NZ$", "l": [["Facturación: NZ$60,000", 60000]], "note": "", "q": null, "g": "../../../new-zealand/guides/gst-registration-threshold-new-zealand/"}, {"n": "Reino Unido", "c": "£", "l": [["Facturación gravable: £90,000", 90000]], "note": "", "q": null, "g": "../../../united-kingdom/guides/vat-registration-threshold-uk/"}, {"n": "Singapur", "c": "S$", "l": [["Facturación gravable: S$1 millón", 1000000]], "note": "La prueba oficial de Singapur usa el año calendario (1 de enero a 31 de diciembre). Este seguimiento suma los últimos 12 meses: úsalo como alerta temprana y consulta la guía para la prueba oficial.", "q": null, "g": "../../../singapore/guides/gst-registration-threshold-singapore/"}, {"n": "Sudáfrica", "c": "R", "l": [["Registro obligatorio: R2.3 millones", 2300000]], "note": "", "q": null, "g": "../../../south-africa/guides/vat-registration-threshold-south-africa/"}];
+ var S={"loc": "es-ES", "none": "Nada que señalar.", "guide": "Guía:", "empty": "Introduce tus ventas, costes y necesidades para ver tu informe.", "andtax": " e impuestos", "verdict": "Veredicto", "nums": "Tus cifras, al mes", "v": {"ok": ["Viable", "Tu plan cubre lo que necesitas para vivir y tus ahorros pueden sostener el inicio. Sigue revisando tus cifras reales cuando empieces."], "cond": ["Viable, bajo condiciones", "Tu proyecto puede funcionar si corriges los puntos de abajo antes de empezar."], "no": ["Todavía no es viable", "Tal como está, este plan no puede pagar tus facturas. La buena noticia: lo has descubierto antes de gastar dinero. Trabaja los puntos de abajo y vuelve a probar."]}, "f1": "Tras los costes{tx}, te quedan {a} al mes, {b} más de lo que necesitas.", "f2": "Buen margen: el {p} % de cada venta queda tras los costes directos.", "f3": "Tus ahorros cubren los gastos de puesta en marcha y más de 3 meses de lo que necesitas para vivir.", "w1": "Te faltan {a} al mes, tras los costes{tx}.", "w2": "Margen escaso: solo el {p} % de cada venta queda tras los costes directos.", "w3": "Los costes fijos son el {p} % de tus ventas: pesan cada mes.", "w4": "Tus ahorros no cubren los gastos de puesta en marcha (faltan {a}).", "w5": "Tus ahorros tras la puesta en marcha ({a}) cubren menos de 3 meses de lo que necesitas para vivir.", "a1": "Punto de equilibrio: necesitas unos {a} de ventas al mes para cubrir costes y lo que necesitas para vivir, {b} más de lo previsto.", "a2": "Punto de equilibrio: unos {a} de ventas al mes. Prevés {b}, un margen de {d}.", "a3": "Con estos costes, cada venta no cubre sus propios costes directos: sube primero tu precio o reduce los costes directos.", "o1": "Sube tus ventas o tus precios cerca de un {p} % para llegar al punto de equilibrio.", "o2": "Reducir un 10 % los costes fijos te daría {a} más al mes.", "o3": "Reducir un 10 % los costes directos te daría {a} más al mes.", "r1": "A este ritmo, tus ahorros durarían unos {a} meses.", "r2": "No tendrías ahorros para cubrir el déficit desde el primer mes.", "r3": "No se incluyen impuestos ni cotizaciones: tu resultado real será menor.", "r4": "Una caída del 20 % de las ventas te dejaría {a} al mes tras lo que necesitas para vivir.", "r5": "Tus ventas anuales previstas ({a}) son el {p} % del umbral de registro fiscal ({b}). {z}", "r5a": "Tendrías que registrarte: lee la guía.", "r5b": "Prepárate: lee la guía.", "n1": "Ventas:", "n2": "Costes directos:", "n3": "Costes fijos:", "n4": "Beneficio antes de impuestos:", "n5": "Beneficio después de impuestos", "n5b": "Impuestos: no incluidos", "n6": "Lo que necesitas para vivir:", "n7": "Resto tras lo que necesitas para vivir:", "F": "Fortalezas", "W": "Debilidades", "O": "Oportunidades", "R": "Riesgos", "BE": "Punto de equilibrio"};
+ var K='paapa-world-viability-es-v1',st={};
+ try{var r=localStorage.getItem(K);if(r)st=JSON.parse(r)||{};}catch(e){}
+ var $=function(i){return document.getElementById(i);};
+ var ids=['sales','direct','fixed','needs','tax','start','sav','cur','c'];
+ function save(){try{localStorage.setItem(K,JSON.stringify(st));}catch(e){}}
+ function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+ var sel=$('c');D.forEach(function(x,i){var o=document.createElement('option');o.value=i;o.textContent=x.n;sel.appendChild(o);});
+ ids.forEach(function(i){if(st[i]!==undefined&&st[i]!=='')$(i).value=st[i];});
+ function n(i){var v=parseFloat($(i).value);return v>0?v:0;}
+ function f(c,v){return (v<0?'-':'')+Math.round(Math.abs(v)).toLocaleString(S.loc)+(c?'\u00a0'+c.trim():'');}
+ function li(a){return a.length?'<ul>'+a.map(function(t){return '<li>'+t+'</li>';}).join('')+'</ul>':'<p class="small" style="margin:6px 0 0">'+S.none+'</p>';}
+ function T(k,o){var s=S[k];for(var p in (o||{}))s=s.split('{'+p+'}').join(o[p]);return s;}
+ function paint(){
+  var x=D[parseInt($('c').value,10)];
+  var c=$('cur').value||(x?x.c:'');
+  $('note').textContent=x?x.note:'';
+  $('gl').innerHTML=x?'<a href="'+x.g+'">'+S.guide+' '+esc(x.n)+'</a>':'';
+  var Sa=n('sales'),Dc=n('direct'),Fx=n('fixed'),Nd=n('needs'),tp=Math.min(90,n('tax'))/100,St=n('start'),Sv=n('sav');
+  var out=$('out');
+  if(!Sa||!Nd){out.innerHTML='<div class="box">'+S.empty+'</div>';return;}
+  var profit=Sa-Dc-Fx,after=profit>0?profit*(1-tp):profit,gap=after-Nd,cush=Sv-St;
+  var m=(Sa-Dc)/Sa,be=m>0?(Fx+Nd/(1-tp))/m:null;
+  var v,runway=gap<0?cush/(-gap):Infinity;
+  if(gap>=0&&cush>=3*Nd)v='ok';else if(gap>=0||(cush>0&&runway>=6))v='cond';else v='no';
+  var VT=S.v[v];
+  var F=[],W=[],O=[],R=[],A=[],tx=tp?S.andtax:'';
+  if(gap>=0)F.push(T('f1',{tx:tx,a:f(c,after),b:f(c,gap)}));
+  if(m>=0.5)F.push(T('f2',{p:Math.round(m*100)}));
+  if(cush>=3*Nd)F.push(S.f3);
+  if(gap<0)W.push(T('w1',{tx:tx,a:f(c,-gap)}));
+  if(m<0.3)W.push(T('w2',{p:Math.round(m*100)}));
+  if(Fx>0&&Fx>Sa*0.5)W.push(T('w3',{p:Math.round(Fx/Sa*100)}));
+  if(cush<0)W.push(T('w4',{a:f(c,-cush)}));
+  else if(cush<3*Nd)W.push(T('w5',{a:f(c,cush)}));
+  if(be){var gp=be-Sa;if(gp>0){A.push(T('a1',{a:f(c,be),b:f(c,gp)}));O.push(T('o1',{p:Math.round(gp/Sa*100)}));}else A.push(T('a2',{a:f(c,be),b:f(c,Sa),d:f(c,-gp)}));}
+  else A.push(S.a3);
+  if(Fx>0)O.push(T('o2',{a:f(c,Fx*0.1*(1-tp))}));
+  if(Dc>0)O.push(T('o3',{a:f(c,Dc*0.1*(1-tp))}));
+  if(gap<0&&isFinite(runway)&&cush>0)R.push(T('r1',{a:Math.floor(runway)}));
+  if(gap<0&&cush<=0)R.push(S.r2);
+  if(!tp)R.push(S.r3);
+  if(profit>0&&gap>=0){var q=S0();R.push(T('r4',{a:f(c,q)}));}
+  function S0(){var pf=Sa*0.8-Dc-Fx;return (pf>0?pf*(1-tp):pf)-Nd;}
+  if(x){var lim=x.l[0][1],ann=Sa*12,p=ann/lim;if(p>=0.7)R.push(T('r5',{a:f(c,ann),p:Math.round(p*100),b:f(c,lim),z:p>=1?S.r5a:S.r5b}));}
+  var H='<div class="vd '+v+'"><div class="k small">'+S.verdict+'</div><div class="v">'+VT[0]+'</div><p style="margin:6px 0 0">'+VT[1]+'</p></div>';
+  H+='<div class="box"><strong>'+S.nums+'</strong><ul><li>'+S.n1+' '+f(c,Sa)+'</li><li>'+S.n2+' '+f(c,Dc)+'</li><li>'+S.n3+' '+f(c,Fx)+'</li><li>'+S.n4+' '+f(c,profit)+'</li><li>'+(tp?S.n5+' ('+Math.round(tp*100)+'%) '+f(c,after):S.n5b)+'</li><li>'+S.n6+' '+f(c,Nd)+'</li><li>'+S.n7+' '+f(c,gap)+'</li></ul></div>';
+  H+='<div class="sw"><div class="box"><strong>'+S.F+'</strong>'+li(F)+'</div><div class="box"><strong>'+S.W+'</strong>'+li(W)+'</div><div class="box"><strong>'+S.O+'</strong>'+li(O)+'</div><div class="box"><strong>'+S.R+'</strong>'+li(R)+'</div></div>';
+  H+='<div class="box"><strong>'+S.BE+'</strong>'+li(A)+'</div>';
+  out.innerHTML=H;
+ }
+ ids.forEach(function(i){$(i).addEventListener('input',function(){st[i]=$(i).value;save();paint();});$(i).addEventListener('change',function(){st[i]=$(i).value;save();paint();});});
+ paint();
+})();
+</script>
+<div class="box">
+<strong>Siguiente</strong>
+<p style="margin:8px 0 0">¿Listo para empezar? Usa la <a href="../lista-para-lanzar-tu-negocio/">lista de lanzamiento</a> y vigila tu umbral fiscal con el <a href="../seguimiento-de-ventas-con-alerta/">seguimiento de ventas</a>. ¿Quieres ver otros países? <a href="../comparar-umbrales-por-pais/">Compara los umbrales</a>.</p>
+</div>
+<div class="cta">
+<p><strong>Guías fiscales, país por país</strong><br>Gratis, sin registro, con enlaces a las administraciones tributarias oficiales.</p>
+<a class="btn" href="../../../">Ver todos los países</a>
+</div>
+<p class="support" style="margin:28px 0 0;padding-top:14px;border-top:1px solid rgba(128,128,128,.3);font-size:.92rem">Pa a Pa sigue siendo gratis. Si esta herramienta te ayudó, puedes <a href="https://buy.stripe.com/7sYbJ08u2gp3cDU71n3oA00" target="_blank" rel="noopener">apoyarlo libremente</a> (pago seguro con Stripe).</p>
+<div class="box"><strong>Controla tu negocio todo el año</strong><p style="margin:8px 0 0">El <a href="../../../kit/">Kit de inicio para pequeños negocios</a> de tu país es un Excel con registros de ingresos y gastos, control de 12 meses frente al umbral, reserva para impuestos y factura (US$15, 28 países).</p></div>
+<section id="astuces-bloc" style="max-width:68ch;margin:32px 0 8px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--surface)"><h3 style="margin:0 0 8px">Recibe consejos para emprendedores</h3><p style="margin:0 0 12px">Opcional: deja tu correo electrónico para recibir consejos para crear y sostener tu negocio. No se envía nada si no rellenas el formulario, y puedes darte de baja en cualquier momento. <a href="https://heso73.github.io/pa-a-pa/caribbean/privacy/#newsletter-es">Más información</a></p><button class="btn small ghost" type="button" id="astucesOpen">Quiero recibir consejos</button><div id="astucesBox"></div><script>(function(){var b=document.getElementById("astucesOpen"),z=document.getElementById("astucesBox");if(!b||!z)return;b.addEventListener("click",function(){var f=document.createElement("iframe");f.src="https://f7ed8c94.sibforms.com/v2/serve/MUIFAEwMxXV0A_IyiqPuksRgaBduTVvNE2gcIKLcD56t7I7QrPJ1hUy10RYjU0ehHrr7N8SoYjoYI1A0dD7krh7-UgiUd4fvdJia6XqBHCe0woZA5Fg5yFWkJNgsUmy7F0A_7IbflLfSRGHlJCYRn_Q7HiStrxKjBEOPAfvfcNLotlqr3l4RzQR_fG9dMGy0qCBaVJOadl_R9KjG9Q==";f.title="Recibe consejos para emprendedores";f.style.cssText="display:block;width:100%;max-width:540px;height:440px;border:0;margin:12px 0 0";z.appendChild(f);b.hidden=true;try{if(window.track)window.track("astuces-guide")}catch(e){}});})();</script></section>
+</main>
+<footer>
+<div class="wrap">
+<p>Pa a Pa World: guías fiscales y herramientas gratuitas para negocios, sin registro. Las cifras son estimaciones de planificación, no asesoría contable, fiscal ni jurídica.</p>
+<p><a href="../../../">Pa a Pa World</a> · <a href="../../../../">Pa a Pa (français)</a> · <a href="../../../../caribbean/">Pa a Pa Caribbean</a> · <a href="../../../about/">Acerca del método (en inglés)</a> · <a href="../../../about/#privacy">Privacidad (en inglés)</a></p>
+</div>
+</footer>
+</body>
+</html>
