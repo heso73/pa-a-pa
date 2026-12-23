@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Votre livre : Avant de vous lancer</title>
+<style>body{font:18px/1.6 system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 20px;color:#0B1B3A;background:#fff}ul{list-style:none;padding:0}li{margin:8px 0}button{background:#0B4FA0;color:#fff;border:0;padding:12px 22px;border-radius:999px;font:600 1rem system-ui,sans-serif;cursor:pointer}button:disabled{opacity:.4;cursor:default}a{color:#0B4FA0}</style></head>
+<body><h1>Avant de vous lancer</h1>
+<p id="s">Vérification de votre lien d’accès...</p>
+<p><button data-f="Avant-de-vous-lancer.pdf" disabled>Télécharger le livre (PDF)</button></p>
+<p>Gardez l’adresse complète de cette page : elle vous permet de revenir télécharger.</p>
+<p>Problème avec le fichier ? Répondez à votre reçu Stripe sous 14 jours.</p>
+<p><a href="../../">Pa a Pa</a></p>
+<script>
+(async()=>{
+const s=document.getElementById('s'),btns=[...document.querySelectorAll('button[data-f]')];
+const bad=()=>{s.textContent='Ce téléchargement s’ouvre depuis la page affichée juste après le paiement. Si vous avez payé et voyez ce message, répondez à votre reçu Stripe.';btns.forEach(b=>b.disabled=true)};
+const get=async(key,f)=>{const r=await fetch(f+'.bin');if(!r.ok)throw 0;const d=new Uint8Array(await r.arrayBuffer());return crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},key,d.slice(12))};
+try{
+const h=location.hash.slice(1).replace(/-/g,'+').replace(/_/g,'/');
+const raw=Uint8Array.from(atob(h),c=>c.charCodeAt(0));
+if(raw.length!==32)return bad();
+const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+await get(key,btns[0].dataset.f);
+s.textContent='Merci ! Votre paiement est passé. Touchez pour télécharger :';
+btns.forEach(b=>{b.disabled=false;b.onclick=async()=>{try{
+const u=URL.createObjectURL(new Blob([await get(key,b.dataset.f)],{type:'application/pdf'}));
+const a=document.createElement('a');a.href=u;a.download=b.dataset.f;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);
+}catch(e){s.textContent='Le téléchargement a échoué. Vérifiez votre connexion et réessayez.'}}});
+}catch(e){bad()}
+})();
+</script></body></html>
