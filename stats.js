@@ -23,5 +23,7 @@
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('a[href*="#/test"]');
     if (a) window.track('clic-tester' + location.pathname.replace('/pa-a-pa', ''));
+    var l = e.target.closest && e.target.closest('a[href$="livre/"]');
+    if (l) window.track('clic-livre' + location.pathname.replace('/pa-a-pa', ''));
   }, true);
 })();
