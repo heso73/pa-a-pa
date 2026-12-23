@@ -255,3 +255,4 @@
 - https://heso73.github.io/pa-a-pa/world/es/guias/colombia-declaracion-de-renta-independientes/
 - https://heso73.github.io/pa-a-pa/world/es/guias/mexico-iva-sin-umbral-resico/
 - https://heso73.github.io/pa-a-pa/world/fr/guides/maroc-tva-seuil-500000-auto-entrepreneur/
+- https://heso73.github.io/pa-a-pa/world/fr/guides/rdc-creer-entreprise-impot-tva/
