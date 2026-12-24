@@ -52,6 +52,14 @@ while file:
             file.append(t)
 problemes += [f'guide inatteignable : {f}' for f in pages if re.search(r'gui(des|as)/', f) and f not in vus]
 
+# Pages pays World : une par pays, avec tous ses guides
+for d in glob.glob('world/*/guides'):
+    hub = os.path.dirname(d) + '/index.html'
+    if os.path.exists(hub):
+        doivent_etre_sur(hub, [d + '/*/index.html'])
+    else:
+        problemes.append(f'page pays absente : {hub} (lancer scripts/pages_pays.py)')
+
 # Pages françaises qui parlent beaucoup de micro-entreprise : lien partenaire attendu
 for f in glob.glob('*.html') + glob.glob('guides/*/index.html'):
     s = lire(f)
