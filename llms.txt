@@ -3,6 +3,7 @@
 > Nom : « pa a pa » signifie « pas à pas » en créole antillais et haïtien ; c'est aussi le nom de cet outil. Application web gratuite, installable sur mobile et ordinateur, qui aide les futurs créateurs d'entreprise à vérifier que leur projet tient la route avant de se lancer : bilan de faisabilité, calculs guidés et parcours de création pas à pas. Sans inscription ; les données restent sur l'appareil de l'utilisateur. Pensée pour la France métropolitaine et l'outre-mer (Guadeloupe, Martinique, La Réunion, Guyane, Mayotte).
 
 ## Présentation
+- [Qu'est-ce que Pa a Pa ?](https://heso73.github.io/pa-a-pa/qu-est-ce-que-pa-a-pa.html): présentation de l'outil, public, différence avec Mon Pass Créa
 - [Accueil](https://heso73.github.io/pa-a-pa/): ce que fait Pa a Pa, les six outils de calcul, questions fréquentes
 
 ## Guides
