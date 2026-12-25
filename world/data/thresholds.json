@@ -1,6 +1,6 @@
 {
  "name": "Pa a Pa World: small business tax registration thresholds",
- "updated": "2026-12-11",
+ "updated": "2026-12-25",
  "licence_note": "Planning information, not tax advice. Always confirm with the tax authority.",
  "countries": [
   {
@@ -733,6 +733,26 @@
    ],
    "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
    "checked_on": "2026-12-02"
+  },
+  {
+   "country": "Slovakia",
+   "region": "Europe",
+   "tax": "VAT",
+   "main_threshold": "€50,000 turnover in a calendar year (€62,500 for immediate registration)",
+   "deadline_to_register": "Request within 5 working days of passing a limit",
+   "guide_url": "https://heso73.github.io/pa-a-pa/world/slovakia/guides/vat-registration-threshold-slovakia/",
+   "official_sources": [
+    {
+     "title": "Slovak Financial Administration: compulsory VAT registration",
+     "url": "https://www.financnasprava.sk/sk/podnikatelia/dane/dan-z-pridanej-hodnoty/registracna-povinnost-pre-dph"
+    },
+    {
+     "title": "Slovak Financial Administration: starter pack for new individual taxpayers",
+     "url": "https://www.financnasprava.sk/sk/podnikatelia/zivotne-situacie/start-fo"
+    }
+   ],
+   "verification_note": "Figures checked on 25 December 2026 against the official sources above.",
+   "checked_on": "2026-12-25"
   }
  ]
 }

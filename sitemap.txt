@@ -256,3 +256,6 @@ https://heso73.github.io/pa-a-pa/world/united-arab-emirates/
 https://heso73.github.io/pa-a-pa/world/united-kingdom/
 https://heso73.github.io/pa-a-pa/world/united-states/
 https://heso73.github.io/pa-a-pa/qu-est-ce-que-pa-a-pa.html
+https://heso73.github.io/pa-a-pa/world/slovakia/guides/vat-registration-threshold-slovakia/
+https://heso73.github.io/pa-a-pa/world/slovakia/guides/sole-trader-contributions-tax-slovakia/
+https://heso73.github.io/pa-a-pa/world/slovakia/
