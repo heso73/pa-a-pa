@@ -834,7 +834,7 @@ nav.steps .sm{display:none}
   Object.keys(S.quiz).forEach(k=>{ if(/^q\d+$/.test(k)) delete S.quiz[k]; });
   const DIMS={
     motivation:{label:'Motivation et disponibilité',color:'var(--lagon)',
-      tip:'Estimez le temps réel que vous pouvez consacrer à l\'activité chaque semaine, puis adaptez vos objectifs de chiffre d\'affaires à ce temps. Démarrer à temps partiel est une voie sereine et tout à fait légitime.'},
+      tip:'Estimez le temps réel que vous pouvez consacrer à l\'activité chaque semaine, puis adaptez vos objectifs de chiffre d\'affaires à ce temps. Démarrer à temps partiel est une voie sereine et tout à fait légitime. Fixez aussi à l\'avance une date pour faire le point et ce que vous changerez si les ventes tardent.'},
     marche:{label:'Marché et clients',color:'var(--madras)',
       tip:'Avant tout investissement, testez votre offre : 10 à 20 échanges avec des clients potentiels, une prévente, un stand sur un marché ou un salon local. Annoncez votre prix : c\'est là que l\'intérêt devient une vraie intention d\'achat.'},
     finances:{label:'Finances',color:'var(--coral)',
@@ -867,6 +867,7 @@ nav.steps .sm{display:none}
   // « mod » : la question n'apparaît que pour les activités listées.
   const QS=[
     {id:'heures',h:'Comptez seulement le temps vraiment disponible. Entre réaliser le travail, chercher des clients et faire l\'administratif, une activité demande souvent plus de temps qu\'on ne l\'imagine.',d:'motivation',q:'Combien d\'heures par semaine pouvez-vous y consacrer ?',o:['Plus de 35 heures','Entre 20 et 35 heures','Entre 10 et 20 heures','Moins de 10 heures']},
+    {id:'rebond',h:'Les débuts sont souvent plus lents que prévu. Décider à l\'avance quand faire le point et quoi changer aide à tenir sans s\'entêter.',d:'motivation',q:'Si les ventes tardent les premiers mois, qu\'avez-vous prévu ?',o:['Une date pour faire le point et ce que je changerai (offre, prix, clients visés)','J\'ai des idées de changements, sans date précise','Je verrai sur le moment','Je n\'y ai pas encore pensé']},
     {id:'preuve',h:'Une idée devient un marché quand quelqu\'un accepte de payer. Un compliment ne suffit pas : ce qui compte, c\'est un prix annoncé et une réponse.',d:'marche',q:'Des clients potentiels ont-ils déjà réagi à votre offre ?',o:['Oui : j\'ai déjà des ventes, des précommandes ou des devis acceptés','Oui : plusieurs m\'ont confirmé le prix qu\'ils paieraient','Seuls mes proches m\'ont donné leur avis','Pas encore']},
     {id:'cout',h:'Le coût de revient, c\'est tout ce que vous dépensez pour réaliser une vente (achats, matières, déplacements, frais). Votre prix doit le couvrir et, en plus, vous rémunérer.',d:'finances',q:'Savez-vous ce que vous coûte chaque vente, et à quel prix vendre pour vous rémunérer ?',o:['Oui, je l\'ai calculé','J\'en ai une estimation','Je comptais m\'aligner sur les prix du marché','Non']},
     {id:'treso',h:'La trésorerie, c\'est l\'argent dont vous disposez pour tenir. Au début, les ventes arrivent lentement alors que les dépenses, et vos besoins personnels, commencent tout de suite.',d:'finances',q:'Combien de mois pourriez-vous vivre sans revenu de l\'activité ?',o:['Plus de 12 mois','De 6 à 12 mois','De 3 à 6 mois','Moins de 3 mois']},
