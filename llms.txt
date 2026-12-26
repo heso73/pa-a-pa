@@ -10,6 +10,7 @@
 
 ## Guides
 - [Prix de revient et prix de vente](https://heso73.github.io/pa-a-pa/prix-de-revient-prix-de-vente.html): formule et deux exemples chiffrés
+- [Principe de Pareto](https://heso73.github.io/pa-a-pa/principe-de-pareto.html): quels produits font la marge, calculateur 80/20 (aussi en [español](https://heso73.github.io/pa-a-pa/world/es/herramientas/analisis-de-pareto/) et [English](https://heso73.github.io/pa-a-pa/world/tools/pareto-analysis/))
 - [Seuil de rentabilité](https://heso73.github.io/pa-a-pa/seuil-de-rentabilite.html): formule, exemples et simulateur
 - [Calcul du BFR](https://heso73.github.io/pa-a-pa/calcul-bfr.html): besoin en fonds de roulement, formule et exemple
 - [Seuil de TVA 2026](https://heso73.github.io/pa-a-pa/seuil-tva-franchise-en-base.html): franchise en base de TVA, seuils 2026 (Guadeloupe, Martinique, Réunion comme en métropole) et calculateur

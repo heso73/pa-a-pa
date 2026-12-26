@@ -261,3 +261,6 @@ https://heso73.github.io/pa-a-pa/world/slovakia/guides/sole-trader-contributions
 https://heso73.github.io/pa-a-pa/world/slovakia/
 https://heso73.github.io/pa-a-pa/exemple-de-bilan.html
 https://heso73.github.io/pa-a-pa/comment-votre-score-est-calcule.html
+https://heso73.github.io/pa-a-pa/principe-de-pareto.html
+https://heso73.github.io/pa-a-pa/world/es/herramientas/analisis-de-pareto/
+https://heso73.github.io/pa-a-pa/world/tools/pareto-analysis/

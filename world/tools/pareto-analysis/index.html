@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pareto principle: which products make your margin? (free 80/20 calculator) | Pa a Pa</title>
+<meta name="description" content="The 80/20 rule for a small business: find the products, services or customers that bring most of your margin. Free calculator.">
+<link rel="canonical" href="https://heso73.github.io/pa-a-pa/world/tools/pareto-analysis/">
+<link rel="alternate" hreflang="fr" href="https://heso73.github.io/pa-a-pa/principe-de-pareto.html">
+<link rel="alternate" hreflang="es" href="https://heso73.github.io/pa-a-pa/world/es/herramientas/analisis-de-pareto/">
+<link rel="alternate" hreflang="en" href="https://heso73.github.io/pa-a-pa/world/tools/pareto-analysis/">
+<meta property="og:title" content="Pareto principle: which products make your margin?">
+<meta property="og:description" content="The 80/20 rule for a small business: find the products, services or customers that bring most of your margin. Free calculator.">
+<meta property="og:url" content="https://heso73.github.io/pa-a-pa/world/tools/pareto-analysis/">
+<meta property="og:image" content="https://heso73.github.io/pa-a-pa/icons/icon-512.png">
+<link rel="icon" type="image/png" href="../../../icons/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7FC; --surface:#FFFFFF; --ink:#0B1B3A; --muted:#51628A; --line:#D6E0EE;
+  --lagon:#0B4FA0; --lagon-soft:#E6EFFB; --madras:#22B8CF; --coral:#C8453A; --leaf:#2F8F5B; --amber-soft:#FFF3D6; --amber-soft:#FFF3D6;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#060F26; --surface:#0D1B3D; --ink:#E8EEF9; --muted:#9FB0CF; --line:#1E2F57; --lagon:#6BAEF5; --lagon-soft:#122552; --madras:#5CD3E6; --coral:#F0786C; --leaf:#6CCB92; --amber-soft:#3A2F14; }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{background:linear-gradient(135deg,#061440 0%,#0A3585 60%,#0B5EA8 100%);color:#F4F7FC}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--serif);font-size:1.35rem;color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--lagon);color:#fff;font:600 1rem var(--sans);text-decoration:none;padding:12px 22px;border-radius:999px}
+.btn.small{padding:8px 16px;font-size:.95rem}
+.btn.ghost{background:none;color:var(--lagon);border:1.5px solid var(--lagon)}
+@media (prefers-color-scheme:dark){.btn{color:#06122B}}
+.top .btn{background:#F5B83D;color:#0B1B3A}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:32px 0 16px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.25;margin:40px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:1.15rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.box ul{margin:0;padding-left:1.2em}
+.box li{margin:6px 0}
+.formula{background:var(--lagon-soft);border-radius:16px;padding:16px 20px;font-weight:600;font-size:1.1rem;margin:16px 0}
+p.small{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:1rem;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--lagon-soft);border-bottom:0}
+.scrollx{overflow-x:auto}
+.cta{background:var(--lagon-soft);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin:36px 0;text-align:center}
+.cta p{margin:0 0 14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 2px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--muted);font-size:.92rem}
+a{color:var(--lagon)}
+textarea{width:100%;min-height:170px;font:16px var(--sans);padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+tr.top80 td{background:var(--lagon-soft);font-weight:600}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pareto principle: which products make your margin?", "url": "https://heso73.github.io/pa-a-pa/world/tools/pareto-analysis/", "inLanguage": "en", "applicationCategory": "BusinessApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script src="../../../stats.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="../../../">Pa a Pa</a><a class="btn small" href="../viability-report/">Test my project</a></div></header>
+<main class="wrap">
+<h1>Pareto principle: which products make your margin?</h1>
+<p class="lead">A small share of your products or customers often brings most of the margin. This calculator finds them.</p>
+<h2>The 80/20 rule</h2>
+<p>In the late 19th century the economist Vilfredo Pareto observed that about 80% of the land in Italy was owned by 20% of the population. Joseph Juran later applied the idea to quality management. It is not an exact law: the split may be 70/30 or 90/10. Your figures show yours.</p>
+<h2>Work out yours</h2>
+<p><label for="d">One line per product, service or customer: name ; sales ; cost (same period).</label></p>
+<textarea id="d">Custom cakes ; 2400 ; 900
+Bread ; 3000 ; 2100
+Pastries ; 1200 ; 600
+Drinks ; 500 ; 350
+Sandwiches ; 700 ; 480</textarea>
+<p><button class="btn" type="button" id="go">Analyse</button></p>
+<p class="small">Your figures stay on your device.</p>
+<div id="out" aria-live="polite"></div>
+<h2>What to do next</h2>
+<ul><li>Protect the highlighted lines: never run out of them.</li><li>Review the others: raise the price, cut the cost or stop selling them.</li><li>Before dropping a product, check it does not bring in customers who buy the others.</li><li>Run the figures again every quarter.</li></ul>
+<div class="cta"><p><strong>No sales yet?</strong><br>Test your project first with the viability report.</p><a class="btn" href="../viability-report/">Test my project</a></div>
+<p>See also : <a href="../break-even-calculator/">Break-even calculator</a></p>
+</main>
+<footer><div class="wrap"><p><a href="https://heso73.github.io/pa-a-pa/principe-de-pareto.html" hreflang="fr">Français</a> · <a href="https://heso73.github.io/pa-a-pa/world/es/herramientas/analisis-de-pareto/" hreflang="es">Español</a></p></div></footer>
+<script>
+(function(){
+var T={"cols": ["Name", "Margin", "Cumulative"], "res": "{n} of {N} lines bring at least 80% of the positive margin.", "loss": "Sold at a loss: ", "err": "Enter at least one line with a positive margin: name ; sales ; cost."},LANG="en";
+function num(s){s=(s||"").replace(/[^0-9,.\-]/g,"");
+ if(LANG==="en")s=s.replace(/,/g,"");
+ else if(s.indexOf(",")>-1)s=s.replace(/\./g,"").replace(",",".");
+ else if(/^-?\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,"");
+ return s===""?NaN:Number(s);}
+function el(tag,txt,parent){var e=document.createElement(tag);if(txt!==null)e.textContent=txt;parent.appendChild(e);return e;}
+function run(){
+ var rows=[],out=document.getElementById("out");out.textContent="";
+ document.getElementById("d").value.split("\n").forEach(function(line){
+  var c=line.split(/[;\t]/),s=num(c[1]),k=c.length>2&&c[2].trim()!==""?num(c[2]):0;
+  if(c[0].trim()&&isFinite(s)&&isFinite(k))rows.push({n:c[0].trim(),m:s-k});});
+ rows.sort(function(a,b){return b.m-a.m;});
+ var total=rows.reduce(function(a,r){return a+Math.max(r.m,0);},0);
+ if(!total){el("p",T.err,out);return;}
+ var summary=el("p",null,out),box=el("div",null,out);box.className="scrollx";
+ var tb=el("table",null,box),h=el("tr",null,tb);T.cols.forEach(function(x){el("th",x,h);});
+ var cum=0,n=0,losses=[];
+ rows.forEach(function(r){
+  var tr=el("tr",null,tb);
+  if(r.m>0&&cum<total*0.8-1e-9){tr.className="top80";n++;}
+  if(r.m<0)losses.push(r.n);
+  cum+=Math.max(r.m,0);
+  el("td",r.n,tr);el("td",r.m.toLocaleString(LANG,{maximumFractionDigits:2}),tr);el("td",r.m>0?Math.round(cum/total*100)+" %":"–",tr);});
+ summary.textContent=T.res.replace("{n}",n).replace("{N}",rows.length);
+ summary.style.fontWeight="700";
+ if(losses.length)el("p",T.loss+losses.join(", "),out);
+}
+document.getElementById("go").addEventListener("click",function(){run();if(window.track)window.track("pareto-en");});
+run();
+})();
+</script>
+</body>
+</html>
