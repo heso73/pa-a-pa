@@ -74,7 +74,7 @@ for d in sorted(glob.glob('world/*/guides')):
 </html>
 '''
     if pays == 'fr':
-        for a, b in (('<html lang="en">', '<html lang="fr">'), ('Skip to content', 'Aller au contenu'), ('All countries', 'Tous les pays'),
+        for a, b in (('<html lang="en">', '<html lang="fr">'), ('Skip to content', 'Aller au contenu'), ('With calculator.', 'Avec calculateur.'), ('All countries', 'Tous les pays'),
                      ('› Guides en français</p>', '› En français</p>'), ('Guides for Guides en français', 'Les guides'),
                      ('Test your project</h2>', 'Testez votre projet</h2>'),
                      ('../tools/viability-report/">Viability report: will your idea pay your bills?', 'outils/rapport-de-viabilite/">Rapport de viabilité : votre idée vous fera-t-elle vivre ?'),
