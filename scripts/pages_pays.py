@@ -5,7 +5,8 @@ import glob, html, re, datetime
 B = 'https://heso73.github.io/pa-a-pa/'
 NOMS = {'united-arab-emirates': 'United Arab Emirates', 'united-kingdom': 'United Kingdom',
         'united-states': 'United States', 'new-zealand': 'New Zealand', 'saudi-arabia': 'Saudi Arabia',
-        'south-africa': 'South Africa', 'sri-lanka': 'Sri Lanka'}
+        'south-africa': 'South Africa', 'sri-lanka': 'Sri Lanka',
+        'fr': 'Guides en français'}
 
 def nom_de(p):
     return NOMS.get(p, p.title())
@@ -29,6 +30,9 @@ for d in sorted(glob.glob('world/*/guides')):
     titre = f'Starting a business in {le}{nom}: guides and calculators'
     desc = html.escape(f'Free small business guides for {le}{nom}: tax thresholds and deadlines from official sources, with calculators.')
     url = f'{B}world/{pays}/'
+    if pays == 'fr':
+        titre = 'Créer son entreprise : guides et calculateurs en français'
+        desc = html.escape('Guides gratuits en français pour créer son entreprise : seuils fiscaux d’après les sources officielles, avec calculateurs.')
     urls.append(url)
     page = f'''<!DOCTYPE html>
 <html lang="en">
@@ -36,7 +40,7 @@ for d in sorted(glob.glob('world/*/guides')):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#061440">
-<title>{titre}</title>
+<title>{titre} | Pa a Pa, test your business idea</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
 <meta name="robots" content="index,follow,max-snippet:-1">
@@ -69,6 +73,17 @@ for d in sorted(glob.glob('world/*/guides')):
 </body>
 </html>
 '''
+    if pays == 'fr':
+        for a, b in (('<html lang="en">', '<html lang="fr">'), ('Skip to content', 'Aller au contenu'), ('All countries', 'Tous les pays'),
+                     ('› Guides en français</p>', '› En français</p>'), ('Guides for Guides en français', 'Les guides'),
+                     ('Test your project</h2>', 'Testez votre projet</h2>'),
+                     ('../tools/viability-report/">Viability report: will your idea pay your bills?', 'outils/rapport-de-viabilite/">Rapport de viabilité : votre idée vous fera-t-elle vivre ?'),
+                     ('../tools/break-even-calculator/">Break-even calculator', 'outils/calculateur-seuil-de-rentabilite/">Seuil de rentabilité'),
+                     ('../tools/price-and-margin-calculator/">Price and margin calculator', 'outils/calculateur-prix-et-marge/">Prix et marge'),
+                     ('../tools/sales-tracker/">Sales tracker with tax threshold alert', 'outils/suivi-des-ventes-avec-alerte/">Suivi des ventes avec alerte de seuil'),
+                     ('Figures are planning estimates, not accounting, tax or legal advice.', 'Les chiffres sont des estimations, pas un conseil comptable, fiscal ou juridique.'),
+                     ('About and method', 'Méthode'), ('>Privacy<', '>Confidentialité<')):
+            page = page.replace(a, b)
     open(f'world/{pays}/index.html', 'w', encoding='utf-8').write(page)
 
 for f in ('sitemap.xml', 'sitemap-main.xml', 'sitemap-pages.xml'):
