@@ -110,6 +110,7 @@ h3{font-size:1.1rem;margin:0 0 6px}
 /* forms */
 .field{display:grid;gap:6px;margin-bottom:14px}
 .field label{font-weight:600;font-size:.95rem}
+#qMarchBox[hidden]{display:none}
 .field small{color:var(--muted);font-size:.85rem}
 input[type=number],select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
 .adv{margin:4px 0 12px}.adv>summary{cursor:pointer;font-weight:600;font-size:.92rem;color:var(--lagon);padding:6px 0}.adv[open]>summary{margin-bottom:6px}
@@ -247,7 +248,41 @@ nav.steps .sm{display:none}
 
 <!-- ===== 1. TESTER ===== -->
 <section class="panel on" id="tester" role="tabpanel">
-  <h2>Mon projet est-il prêt ?</h2>
+  <div class="block" id="rapide">
+    <h2>Combien devez-vous vendre pour en vivre ?</h2>
+    <p class="qprog" style="margin:0 0 16px">Quelques réponses, un chiffre.</p>
+    <div class="field">
+      <label for="qAct">Ce que je vends</label>
+      <select id="qAct">
+        <option value="bic">Des services, de l'artisanat</option>
+        <option value="vente">Des produits ou de la restauration</option>
+        <option value="bnc">Du conseil, de la formation, du web</option>
+        <option value="cipav">Une profession libérale réglementée (Cipav)</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="qFrais">Mes frais par mois (€)</label>
+      <input type="number" id="qFrais" min="0" step="50" inputmode="numeric" placeholder="Ex. 600">
+      <small id="qFraisHint"></small>
+    </div>
+    <div class="field" id="qMarchBox" hidden>
+      <label for="qMarch">Sur 100 € de ventes, combien me coûte la marchandise ? (€)</label>
+      <input type="number" id="qMarch" min="0" max="95" step="5" inputmode="numeric" placeholder="Ex. 40">
+    </div>
+    <div class="field">
+      <label for="qBesoin">Ce qu'il me faut pour vivre par mois (€)</label>
+      <input type="number" id="qBesoin" min="0" step="50" inputmode="numeric" placeholder="Ex. 1600">
+    </div>
+    <div class="field">
+      <label for="qRegion">Où je crée</label>
+      <select id="qRegion"></select>
+    </div>
+    <div class="note ok" id="qRes" aria-live="polite" hidden></div>
+    <p class="qprog" id="qHyp" style="margin:10px 0 0" hidden>Estimation en micro-entreprise, taux 2026. Détail et réglages dans le simulateur plus bas.</p>
+    <div class="row" style="margin-top:16px"><button class="btn" type="button" id="qGo">Mon projet tient-il la route ?</button></div>
+  </div>
+
+  <h2 id="quizTitle">Mon projet est-il prêt ?</h2>
   <p class="lead">Deux questions pour adapter le questionnaire à votre activité, puis des questions honnêtes sur quatre piliers, expliquées en mots simples, et une simulation chiffrée. Il n'y a pas de mauvaise réponse : le but est de savoir où consolider avant d'investir.</p>
 
   <div class="block">
@@ -314,7 +349,7 @@ nav.steps .sm{display:none}
         <input type="number" id="tauxDom" min="0" max="40" step="0.1" placeholder="Laissez vide pour utiliser le calcul ci-dessus">
         <small>Relevez-le sur autoentrepreneur.urssaf.fr ou auprès de la CGSS de votre département : il remplace le calcul ci-dessus.</small>
       </div>
-      <label class="check"><input type="checkbox" id="acre" checked> Je bénéficie de l'ACRE (cotisations réduites la première année)</label>
+      <label class="check"><input type="checkbox" id="acre"> Je bénéficie de l'ACRE (réservée à certains créateurs, sur demande à l'Urssaf)</label>
       <details class="adv"><summary>Options avancées</summary>
       <label class="check"><input type="checkbox" id="vl"> J'opte pour le versement libératoire de l'impôt (l'impôt sur le revenu est payé avec vos cotisations, à un pourcentage fixe du chiffre d'affaires ; sous conditions de revenus)</label>
       </details>
@@ -1028,7 +1063,7 @@ nav.steps .sm{display:none}
     const autoDom=autoRate!==null;
     const tc=useDom?tDom:(autoDom?autoRate:r.c*(acre?0.75:1)), rate=(tc+r.cfp+(vl?r.vl:0))/100;
     const cot=ca*tc/100, cfp=ca*r.cfp/100, imp=vl?ca*r.vl/100:0;
-    const reste=ca-cot-cfp-imp-chg-finMonthly, ecart=reste-besoin; simLast={reste,ecart,cot:cot+cfp+imp,ca,chg,besoin,ep};
+    const reste=ca-cot-cfp-imp-chg-finMonthly, ecart=reste-besoin; simLast={reste,ecart,cot:cot+cfp+imp,ca,chg,besoin,ep,rate};
     lastPointMort=rate<1?(besoin+chg+finMonthly)/(1-rate):0;
     $('simTable').innerHTML=`
       <tr><td>Chiffre d'affaires</td><td>${eur(ca)}</td></tr>
@@ -1863,6 +1898,47 @@ nav.steps .sm{display:none}
   const HASHES={'#fin':'toolFin','#prix':'toolPrix','#seuil':'toolSeuil','#bfr':'toolBfr','#statut':'toolStat','#prevision':'toolPrev'};
   if(HASHES[location.hash]){ openTab('calculs',{scroll:false}); openTool(HASHES[location.hash],{scroll:true}); }
   if(triDone() && answered()===visQ().length) showResult(true);
+  /* ---------- premier écran : combien vendre ---------- */
+  (function(){
+    S.quick=S.quick||{};
+    const ids=['qFrais','qMarch','qBesoin'];
+    $('qRegion').innerHTML=$('region').innerHTML;
+    ids.forEach(id=>{ if(S.quick[id]!==undefined) $(id).value=S.quick[id]; });
+    const fire=(id,v)=>{ $(id).value=v; $(id).dispatchEvent(new Event('input',{bubbles:true})); };
+    function calc(push){
+      const act=$('act').value, vente=act==='vente';
+      $('qAct').value=act; $('qRegion').value=$('region').value;
+      $('qMarchBox').hidden=!vente;
+      $('qFraisHint').textContent=vente?'Sans la marchandise : local, assurance, téléphone, transport…':'Matériel, carburant, téléphone, assurance, logiciel…';
+      const b=$('qBesoin').value, f=$('qFrais').value, m=vente?$('qMarch').value:'0';
+      const res=$('qRes');
+      if(b===''||f===''||m===''||+b<=0){ res.hidden=true; $('qHyp').hidden=true; return; }
+      res.hidden=false; $('qHyp').hidden=false;
+      if($('region').value==='mayotte'&&!vente&&$('tauxDom').value===''){
+        res.className='note warn'; res.textContent='À Mayotte, indiquez votre taux de cotisations dans le simulateur plus bas pour obtenir ce chiffre.'; return;
+      }
+      const reste=1-simLast.rate-(+m)/100;
+      if(reste<=0){ res.className='note warn'; res.textContent='À ce coût de marchandise, chaque vente vous fait perdre de l\'argent : augmentez le prix ou achetez moins cher.'; return; }
+      const ca=Math.ceil((+b+(+f)+finMonthly)/reste);
+      if(push){ fire('besoin',b); fire('chg',Math.round(+f+ca*(+m)/100)); }
+      res.className='note ok';
+      res.innerHTML='Il vous faut vendre environ <strong style="font-size:1.5rem;display:block">'+eur(ca)+' par mois</strong>'+
+        (ca*12>R[act].plaf?'<span style="display:block">Ce niveau dépasse le plafond annuel de la micro-entreprise ('+eur(R[act].plaf)+').</span>':'');
+      if(push&&window.track) track('calcul-rapide');
+    }
+    ids.forEach(id=>$(id).addEventListener('input',()=>{ S.quick[id]=$(id).value; save(); calc(true); }));
+    $('qAct').addEventListener('change',()=>{ fire('act',$('qAct').value); calc(true); });
+    $('qRegion').addEventListener('change',()=>{ $('region').value=$('qRegion').value; $('region').dispatchEvent(new Event('change',{bubbles:true})); calc(true); });
+    $('region').addEventListener('change',()=>calc(false));
+    simIds.forEach(id=>$(id).addEventListener('input',e=>{
+      if(id==='besoin'&&e.isTrusted&&$('qBesoin').value!==''){ $('qBesoin').value=S.quick.qBesoin=$('besoin').value; save(); }
+      if(id==='chg'&&e.isTrusted&&$('act').value!=='vente'&&$('qFrais').value!==''){ $('qFrais').value=S.quick.qFrais=$('chg').value; save(); }
+      calc(false);
+    }));
+    $('qGo').addEventListener('click',()=>$('quizTitle').scrollIntoView({behavior:'smooth',block:'start'}));
+    calc(false);
+  })();
+
 })();
 </script>
 
