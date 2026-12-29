@@ -264,3 +264,5 @@ https://heso73.github.io/pa-a-pa/comment-votre-score-est-calcule.html
 https://heso73.github.io/pa-a-pa/principe-de-pareto.html
 https://heso73.github.io/pa-a-pa/world/es/herramientas/analisis-de-pareto/
 https://heso73.github.io/pa-a-pa/world/tools/pareto-analysis/
+https://heso73.github.io/pa-a-pa/world/luxembourg/guides/vat-franchise-threshold-luxembourg/
+https://heso73.github.io/pa-a-pa/world/greece/guides/vat-small-business-exemption-greece/
