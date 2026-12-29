@@ -158,6 +158,9 @@ footer p{margin:0 0 8px}
   .net{opacity:.55;-webkit-mask-image:none;mask-image:none}
   body{font-size:17px}
   .hero{padding:28px 0 56px}
+  .hero .row,.hero p.small{display:none}
+  .hero .lead{margin:0}
+  .hero h1{font-size:2.1rem;margin:0 0 12px}
   .hero-grid,.duo,.duo.rev{grid-template-columns:1fr;gap:36px}
   .duo.rev .shots-wrap{order:2}
   .proof .wrap{grid-template-columns:1fr}
@@ -169,6 +172,7 @@ footer p{margin:0 0 8px}
 @media (max-width:420px){.shots{gap:12px}.shots figure:nth-child(2){margin-top:28px}.res-n{font-size:2.3rem}}
 .idees{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .idees button{width:100%;height:100%;display:flex;flex-direction:column;text-align:left;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:18px;padding:18px 20px;cursor:pointer}
+.idee-i{font-size:2.6rem;line-height:1.2}
 .idee-t{font-weight:700}
 .idee-n{font-family:var(--display);font-size:3rem;line-height:1.1;color:var(--accent)}
 .idee-u{font-size:.95rem}
@@ -198,14 +202,14 @@ if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.se
 <div class="wrap hero-grid">
 <div>
 <p class="eyebrow">Gratuit · Sans inscription · France et outre-mer</p>
-<h1>Pa a Pa : testez votre projet d'entreprise, et voyez s'il <em>tient la route</em></h1>
-<p class="lead">Un bilan de faisabilité en 4 piliers, 6 outils de calcul qui se parlent et des guides chiffrés aux taux 2026, pour ceux qui pensent créer une entreprise. Chaque calcul est expliqué en mots simples, jusqu'au pilotage de l'activité.</p>
+<h1>Combien devez-vous vendre pour <em>ne pas perdre d'argent</em> ?</h1>
+<p class="lead">Réponse immédiate, gratuite, sans inscription.</p>
 <div class="row"><a class="btn sun" href="app/">Tester mon projet, gratuit</a></div>
 <p class="small">Sans inscription. Vos données restent sur votre appareil. S'installe sur téléphone et ordinateur.</p>
 </div>
 
 <form class="demo" id="demo" onsubmit="return false" aria-labelledby="demo-t">
-<h2 id="demo-t">Essayez : combien devez-vous vendre pour ne pas perdre d'argent ?</h2>
+<h2 id="demo-t">Votre calcul</h2>
 <p class="hint">Bougez les curseurs, le résultat suit.</p>
 <div class="fld"><label for="d-prix">Prix de vente <output id="o-prix" for="d-prix">25 €</output></label><input type="range" id="d-prix" min="2" max="300" step="1" value="25"></div>
 <div class="fld"><label for="d-cout">Ce que chaque vente vous coûte <output id="o-cout" for="d-cout">10 €</output></label><input type="range" id="d-cout" min="0" max="300" step="1" value="10"></div>
@@ -237,12 +241,12 @@ if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.se
 <h2>Combien de ventes pour tenir ? Six idées passées au calcul</h2>
 <p class="intro">Choisissez celle qui ressemble à la vôtre, puis mettez vos propres chiffres. Les montants sont des exemples, pas des moyennes du métier ; les cotisations ne sont pas comptées.</p>
 <ul class="idees">
-<li><button type="button" data-p="60" data-c="8" data-f="450"><span class="idee-t">Lavage auto à domicile</span><span class="idee-n">9</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Un lavage à 60 €, qui coûte 8 € · 450 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
-<li><button type="button" data-p="180" data-c="25" data-f="700"><span class="idee-t">Nettoyage haute pression</span><span class="idee-n">5</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Un chantier à 180 €, qui coûte 25 € · 700 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
-<li><button type="button" data-p="12" data-c="5" data-f="900"><span class="idee-t">Plats à emporter</span><span class="idee-n">129</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Un repas à 12 €, qui coûte 5 € · 900 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
-<li><button type="button" data-p="55" data-c="8" data-f="800"><span class="idee-t">Toilettage à domicile</span><span class="idee-n">18</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Un toilettage à 55 €, qui coûte 8 € · 800 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
-<li><button type="button" data-p="45" data-c="6" data-f="500"><span class="idee-t">Entretien de jardins</span><span class="idee-n">13</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Une intervention à 45 €, qui coûte 6 € · 500 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
-<li><button type="button" data-p="25" data-c="11" data-f="300"><span class="idee-t">T-shirts en ligne</span><span class="idee-n">22</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Un t-shirt à 25 €, qui coûte 11 € · 300 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
+<li><button type="button" data-p="60" data-c="8" data-f="450"><span class="idee-i" aria-hidden="true">🚗</span><span class="idee-t">Lavage auto à domicile</span><span class="idee-n">9</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Un lavage à 60 €, qui coûte 8 € · 450 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
+<li><button type="button" data-p="180" data-c="25" data-f="700"><span class="idee-i" aria-hidden="true">💦</span><span class="idee-t">Nettoyage haute pression</span><span class="idee-n">5</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Un chantier à 180 €, qui coûte 25 € · 700 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
+<li><button type="button" data-p="12" data-c="5" data-f="900"><span class="idee-i" aria-hidden="true">🍱</span><span class="idee-t">Plats à emporter</span><span class="idee-n">129</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Un repas à 12 €, qui coûte 5 € · 900 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
+<li><button type="button" data-p="55" data-c="8" data-f="800"><span class="idee-i" aria-hidden="true">🐶</span><span class="idee-t">Toilettage à domicile</span><span class="idee-n">18</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Un toilettage à 55 €, qui coûte 8 € · 800 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
+<li><button type="button" data-p="45" data-c="6" data-f="500"><span class="idee-i" aria-hidden="true">🌿</span><span class="idee-t">Entretien de jardins</span><span class="idee-n">13</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Une intervention à 45 €, qui coûte 6 € · 500 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
+<li><button type="button" data-p="25" data-c="11" data-f="300"><span class="idee-i" aria-hidden="true">👕</span><span class="idee-t">T-shirts en ligne</span><span class="idee-n">22</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Un t-shirt à 25 €, qui coûte 11 € · 300 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
 </ul>
 </div>
 </section>
