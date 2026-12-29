@@ -110,8 +110,8 @@ a{color:var(--lagon)}
  if(n)return ['warn','You must register for VAT. File your application within 30 days of being required to register.'];
  if(!(t>=0)){return ['','Enter your taxable supplies and imports to see the result.'];}
  if(t>375000)return ['warn','Your taxable supplies and imports exceed AED 375,000. VAT registration is mandatory. Apply within 30 days.'];
- if(t>187500)return ['','You are below the mandatory threshold of AED 375,000 but above AED 187,500, so you may register voluntarily. Margin left before mandatory registration: '+fmt(375000-t)+'.'];
- return ['','You are below AED 187,500. Margin left before mandatory registration: '+fmt(375000-t)+'. Voluntary registration may also be possible on taxable expenses above AED 187,500.'];}
+ if(t>187500)return ['','You are at or below the mandatory threshold of AED 375,000 but above AED 187,500, so you may register voluntarily. Margin left before mandatory registration: '+fmt(375000-t)+'.'];
+ return ['','You are at or below AED 187,500. Margin left before mandatory registration: '+fmt(375000-t)+'. Voluntary registration may also be possible on taxable expenses above AED 187,500.'];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
 })();

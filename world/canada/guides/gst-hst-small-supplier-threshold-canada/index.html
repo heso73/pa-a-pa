@@ -110,7 +110,7 @@ a{color:var(--lagon)}
  function calc(){var q=parseFloat(document.getElementById('q').value),t=parseFloat(document.getElementById('t').value);
  if(!(q>=0)||!(t>=0)){return ['','Enter both amounts to see the result.'];}
  if(q>30000||t>30000)return ['warn','Your revenue is over $30,000. You are no longer a small supplier: charge GST/HST from the sale that took you over, and register within 29 days.'];
- return ['','You are below the $30,000 limit in both tests. Margin left over four quarters: '+fmt(30000-t)+'. You do not have to register, but you can register voluntarily.'];}
+ return ['','You are at or below the $30,000 limit in both tests. Margin left over four quarters: '+fmt(30000-t)+'. You do not have to register, but you can register voluntarily.'];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
 })();

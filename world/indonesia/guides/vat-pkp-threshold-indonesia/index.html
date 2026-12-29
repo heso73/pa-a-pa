@@ -108,7 +108,7 @@ a{color:var(--lagon)}
  function calc(){var t=parseFloat(document.getElementById('t').value),L=4800000000;
  if(!(t>=0)){return ['','Enter your turnover to see the result.'];}
  if(t>L)return ['warn','Your turnover is over Rp4.8 billion. You must report your business to be confirmed as a PKP by the end of the month after the month in which you passed the limit.'];
- return ['','You are below the Rp4.8 billion limit. Margin left this year: '+fmt(L-t)+'. You do not have to register, but you may choose to.'];}
+ return ['','You are at or below the Rp4.8 billion limit. Margin left this year: '+fmt(L-t)+'. You do not have to register, but you may choose to.'];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
 })();

@@ -111,7 +111,7 @@ a{color:var(--lagon)}
  if(!(t>=0)){return ['','Enter your turnover to see the result.'];}
  var lim=(k==='g'||k==='m')?85000:42500;
  if(t>lim)return ['warn','Your turnover is over '+fmt(lim)+'. VAT registration is obligatory.'];
- return ['','You are below '+fmt(lim)+'. Margin left: '+fmt(lim-t)+'. Registration is not obligatory, but you may choose to register.'];}
+ return ['','You are at or below '+fmt(lim)+'. Margin left: '+fmt(lim-t)+'. Registration is not obligatory, but you may choose to register.'];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
 })();

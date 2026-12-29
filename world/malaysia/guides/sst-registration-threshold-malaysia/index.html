@@ -111,7 +111,7 @@ a{color:var(--lagon)}
  var lim=k==='1500000'?1500000:500000;
  if(!(t>=0)){return ['','Enter your taxable turnover to see the result.'];}
  if(t>lim)return ['warn','Your taxable turnover is over '+fmt(lim)+' in 12 months. You are liable to register.'];
- return ['','You are below '+fmt(lim)+'. Margin left: '+fmt(lim-t)+'. Registration is not required, but voluntary registration may be possible.'];}
+ return ['','You are at or below '+fmt(lim)+'. Margin left: '+fmt(lim-t)+'. Registration is not required, but voluntary registration may be possible.'];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
 })();

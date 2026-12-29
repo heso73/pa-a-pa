@@ -130,7 +130,7 @@ a{color:var(--lagon)}
    return;
   }
   if(t>lim){r.className='warn';r.textContent='Your turnover is above '+fmt(lim)+'. You must apply for GST registration within 30 days from the date you became liable.';}
-  else{r.className='';r.textContent='You are below the limit of '+fmt(lim)+'. Margin left: '+fmt(left)+'. Registration is not required on turnover alone.';}
+  else{r.className='';r.textContent='You are at or below the limit of '+fmt(lim)+'. Margin left: '+fmt(left)+'. Registration is not required on turnover alone.';}
  }
  ['kind','sp','t'].forEach(function(id){var e=document.getElementById(id);e.addEventListener('input',run);e.addEventListener('change',run);});
 })();

@@ -108,8 +108,8 @@ a{color:var(--lagon)}
  function calc(){var t=parseFloat(document.getElementById('t').value);
  if(!(t>=0)){return ['','Enter your taxable supplies to see the result.'];}
  if(t>2300000)return ['warn','Your taxable supplies are over R2.3 million. VAT registration is compulsory.'];
- if(t>120000)return ['','You are below the compulsory threshold of R2.3 million. You may apply for voluntary registration because you are above R120 000. Margin left before compulsory registration: '+fmt(2300000-t)+'.'];
- return ['','You are below R120 000, the voluntary registration threshold. Margin left before compulsory registration: '+fmt(2300000-t)+'.'];}
+ if(t>120000)return ['','You are at or below the compulsory threshold of R2.3 million. You may apply for voluntary registration because you are above R120 000. Margin left before compulsory registration: '+fmt(2300000-t)+'.'];
+ return ['','You are at or below R120 000, the voluntary registration threshold. Margin left before compulsory registration: '+fmt(2300000-t)+'.'];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
 })();

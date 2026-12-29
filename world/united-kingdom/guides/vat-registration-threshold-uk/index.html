@@ -110,7 +110,7 @@ a{color:var(--lagon)}
  if(!(t>=0)){return ['','Enter your taxable turnover to see the result.'];}
  if(t>90000)return ['warn','Your 12-month turnover is over £90,000. You must register for VAT within 30 days of the end of the month in which you went over the limit.'];
  if(n)return ['warn','You expect to go over £90,000 in the next 30 days. You must register for VAT now.'];
- return ['','You are below £90,000. Margin left: '+fmt(90000-t)+'. Registration is not required, but you can register voluntarily.'];}
+ return ['','You are at or below £90,000. Margin left: '+fmt(90000-t)+'. Registration is not required, but you can register voluntarily.'];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
 })();

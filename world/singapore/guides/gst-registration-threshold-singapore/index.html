@@ -110,7 +110,7 @@ a{color:var(--lagon)}
  if(n)return ['warn','You must apply for GST registration within 30 days from the date you reasonably expect your taxable turnover to exceed S$1 million.'];
  if(!(t>=0)){return ['','Enter your taxable turnover to see the result.'];}
  if(t>1000000)return ['warn','Your taxable turnover is over S$1 million. You must apply for GST registration within 30 days of the end of the calendar year, so by 30 January.'];
- return ['','You are below S$1 million. Margin left: '+fmt(1000000-t)+'. Registration is not required on this test. Check the forward-looking test each time your forecast changes.'];}
+ return ['','You are at or below S$1 million. Margin left: '+fmt(1000000-t)+'. Registration is not required on this test. Check the forward-looking test each time your forecast changes.'];}
  function run(){var r=calc(),e=document.getElementById('res');e.className=r[0];e.textContent=r[1];}
  Array.prototype.forEach.call(document.querySelectorAll('.calc input,.calc select'),function(e){e.addEventListener('input',run);e.addEventListener('change',run);});
 })();
