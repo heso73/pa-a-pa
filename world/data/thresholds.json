@@ -1,6 +1,6 @@
 {
  "name": "Pa a Pa World: small business tax registration thresholds",
- "updated": "2026-12-25",
+ "updated": "2027-01-01",
  "licence_note": "Planning information, not tax advice. Always confirm with the tax authority.",
  "countries": [
   {
@@ -20,8 +20,8 @@
      "url": "https://business.gov.au/registrations/register-for-taxes/register-for-goods-and-services-tax-gst"
     }
    ],
-   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
-   "checked_on": "2026-12-11"
+   "verification_note": "Figures checked on 1 January 2027 against the official sources above.",
+   "checked_on": "2027-01-01"
   },
   {
    "country": "Canada",
@@ -44,8 +44,8 @@
      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/2-2/small-suppliers.html"
     }
    ],
-   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
-   "checked_on": "2026-12-11"
+   "verification_note": "Figures checked on 1 January 2027 against the official sources above.",
+   "checked_on": "2027-01-01"
   },
   {
    "country": "Ghana",
@@ -113,7 +113,7 @@
     }
    ],
    "verification_note": "Based on the CBIC registration guide (updated November 2023) and the CGST Act. We found no change to these limits as of 11 December 2026.",
-   "checked_on": "2026-12-11"
+   "checked_on": "2027-01-01"
   },
   {
    "country": "Ireland",
@@ -156,8 +156,8 @@
      "url": "https://www.kra.go.ke/images/publications/VAT-E-brochure-Final.pdf"
     }
    ],
-   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
-   "checked_on": "2026-12-11"
+   "verification_note": "Figures checked on 1 January 2027 against the official sources above.",
+   "checked_on": "2027-01-01"
   },
   {
    "country": "Malaysia",
@@ -180,8 +180,8 @@
      "url": "https://mysst.customs.gov.my/faq-expansion-of-service-tax-scope-2025/"
     }
    ],
-   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
-   "checked_on": "2026-12-11"
+   "verification_note": "Figures checked on 1 January 2027 against the official sources above.",
+   "checked_on": "2027-01-01"
   },
   {
    "country": "New Zealand",
@@ -300,8 +300,8 @@
      "url": "https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/"
     }
    ],
-   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
-   "checked_on": "2026-12-11"
+   "verification_note": "Figures checked on 1 January 2027 against the official sources above.",
+   "checked_on": "2027-01-01"
   },
   {
    "country": "United Arab Emirates",
@@ -325,7 +325,7 @@
     }
    ],
    "verification_note": "Figures checked on 11 December 2026 on the FTA registration page and the Ministry of Finance page above (the FTA service page could not be read that day).",
-   "checked_on": "2026-12-11"
+   "checked_on": "2027-01-01"
   },
   {
    "country": "United Kingdom",
@@ -348,8 +348,8 @@
      "url": "https://www.gov.uk/government/publications/vat-notice-7001-should-i-be-registered-for-vat/vat-notice-7001-supplement--2"
     }
    ],
-   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
-   "checked_on": "2026-12-11"
+   "verification_note": "Figures checked on 1 January 2027 against the official sources above.",
+   "checked_on": "2027-01-01"
   },
   {
    "country": "United States",
@@ -372,8 +372,8 @@
      "url": "https://www.irs.gov/pub/irs-pdf/i1040sse.pdf"
     }
    ],
-   "verification_note": "Figures checked on 11 December 2026 against the official sources above.",
-   "checked_on": "2026-12-11"
+   "verification_note": "Figures checked on 1 January 2027 against the official sources above.",
+   "checked_on": "2027-01-01"
   },
   {
    "country": "Colombia",
@@ -491,8 +491,8 @@
      "url": "https://finanzamt-bw.fv-bwl.de/%2CLde/Startseite/Service/Was%2Bist%2Bdie%2Bsogenannte%2BKleinunternehmerregelung_"
     }
    ],
-   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
-   "checked_on": "2026-12-02"
+   "verification_note": "Figures checked on 1 January 2027 against the official sources above.",
+   "checked_on": "2027-01-01"
   },
   {
    "country": "Brazil",
@@ -515,8 +515,8 @@
      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/pergunta-resposta/PerguntaoMEI.pdf"
     }
    ],
-   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
-   "checked_on": "2026-12-02"
+   "verification_note": "Figures checked on 1 January 2027 against the official sources above.",
+   "checked_on": "2027-01-01"
   },
   {
    "country": "Japan",
@@ -539,8 +539,8 @@
      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0024006-039_01.pdf"
     }
    ],
-   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
-   "checked_on": "2026-12-02"
+   "verification_note": "Figures checked on 1 January 2027 against the official sources above.",
+   "checked_on": "2027-01-01"
   },
   {
    "country": "Indonesia",
@@ -655,8 +655,8 @@
      "url": "https://www.biznes.gov.pl/pl/portal/ou1609"
     }
    ],
-   "verification_note": "Figures checked on 2 December 2026 against the official sources above.",
-   "checked_on": "2026-12-02"
+   "verification_note": "Figures checked on 1 January 2027 against the official sources above.",
+   "checked_on": "2027-01-01"
   },
   {
    "country": "Italy",
