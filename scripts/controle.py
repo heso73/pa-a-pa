@@ -24,14 +24,18 @@ def liens(f):
             t = os.path.normpath(os.path.join(t, 'index.html'))
         yield h, t
 
-pages = [f for f in glob.glob('**/*.html', recursive=True) if not os.path.basename(f).startswith('google')]
+def renvoi(f):
+    return 'http-equiv="refresh"' in lire(f)
+
+pages = [f for f in glob.glob('**/*.html', recursive=True)
+         if not os.path.basename(f).startswith('google') and not renvoi(f)]
 problemes = [f'lien cassé : {f} -> {h}' for f in pages for h, t in liens(f) if not os.path.exists(t)]
 
 def doivent_etre_sur(accueil, motifs):
     presents = {t for _, t in liens(accueil)}
     for motif in motifs:
         for g in glob.glob(motif, recursive=True):
-            if g not in presents:
+            if g not in presents and not renvoi(g):
                 problemes.append(f'guide absent de {accueil} : {g}')
 
 # Guides France : à la racine et sous guides/

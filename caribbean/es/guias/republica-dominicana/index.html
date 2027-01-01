@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061440">
+<title>República Dominicana: calculadoras de ITBIS, ISR, doble sueldo y salario mínimo | Pa a Pa</title>
+<meta name="description" content="República Dominicana en una sola guía: ITBIS, ISR, doble sueldo (regalía pascual) y salario mínimo, con calculadoras gratis y fuentes oficiales.">
+<link rel="canonical" href="https://heso73.github.io/pa-a-pa/caribbean/es/guias/republica-dominicana/">
+<meta name="robots" content="index,follow,max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_DO">
+<meta property="og:site_name" content="Pa a Pa Caribe">
+<meta property="og:title" content="República Dominicana: calculadoras de ITBIS, ISR, doble sueldo y salario mínimo">
+<meta property="og:description" content="República Dominicana en una sola guía: ITBIS, ISR, doble sueldo (regalía pascual) y salario mínimo, con calculadoras gratis y fuentes oficiales.">
+<meta property="og:url" content="https://heso73.github.io/pa-a-pa/caribbean/es/guias/republica-dominicana/">
+<meta property="og:image" content="https://heso73.github.io/pa-a-pa/caribbean/icons/og-es.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../../caribbean/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../../../../caribbean/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F7FC; --surface:#FFFFFF; --ink:#0B1B3A; --muted:#51628A; --line:#D6E0EE;
+  --lagon:#0B4FA0; --lagon-soft:#E6EFFB; --madras:#22B8CF; --coral:#C8453A; --leaf:#2F8F5B; --amber-soft:#FFF3D6; --amber-soft:#FFF3D6;
+  --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#060F26; --surface:#0D1B3D; --ink:#E8EEF9; --muted:#9FB0CF; --line:#1E2F57; --lagon:#6BAEF5; --lagon-soft:#122552; --madras:#5CD3E6; --coral:#F0786C; --leaf:#6CCB92; --amber-soft:#3A2F14; }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{background:linear-gradient(135deg,#061440 0%,#0A3585 60%,#0B5EA8 100%);color:#F4F7FC}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--serif);font-size:1.35rem;color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--lagon);color:#fff;font:600 1rem var(--sans);text-decoration:none;padding:12px 22px;border-radius:999px}
+.btn.small{padding:8px 16px;font-size:.95rem}
+.btn.ghost{background:none;color:var(--lagon);border:1.5px solid var(--lagon)}
+@media (prefers-color-scheme:dark){.btn{color:#06122B}}
+.top .btn{background:#F5B83D;color:#0B1B3A}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:32px 0 16px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.25;margin:40px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:1.15rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+.box ul{margin:0;padding-left:1.2em}
+.box li{margin:6px 0}
+.formula{background:var(--lagon-soft);border-radius:16px;padding:16px 20px;font-weight:600;font-size:1.1rem;margin:16px 0}
+p.small{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:1rem;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--lagon-soft);border-bottom:0}
+.scrollx{overflow-x:auto}
+.cta{background:var(--lagon-soft);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin:36px 0;text-align:center}
+.cta p{margin:0 0 14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 2px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--muted);font-size:.92rem}
+a{color:var(--lagon)}
+
+.related{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:30px 0}.related ul{margin:8px 0 0;padding-left:1.2em}.related li{margin:6px 0}.crumbs{font-size:.92rem;color:var(--muted);margin:22px 0 0}.crumbs a{color:var(--muted)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://heso73.github.io/pa-a-pa/caribbean/es/guias/republica-dominicana/#article", "headline": "Impuestos y sueldos en la República Dominicana: guía completa para trabajadores y pequeños negocios", "description": "República Dominicana en una sola guía: ITBIS, ISR, doble sueldo (regalía pascual) y salario mínimo, con calculadoras gratis y fuentes oficiales.", "inLanguage": "es", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "mainEntityOfPage": "https://heso73.github.io/pa-a-pa/caribbean/es/guias/republica-dominicana/", "author": {"@type": "Organization", "name": "Pa a Pa Caribe", "url": "https://heso73.github.io/pa-a-pa/caribbean/es/"}, "publisher": {"@type": "Organization", "name": "Pa a Pa Caribe", "url": "https://heso73.github.io/pa-a-pa/caribbean/es/"}, "image": "https://heso73.github.io/pa-a-pa/caribbean/icons/og-es.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pa a Pa Caribe", "item": "https://heso73.github.io/pa-a-pa/caribbean/es/"}, {"@type": "ListItem", "position": 2, "name": "Impuestos y sueldos en la República Dominicana: guía completa para trabajadores y pequeños negocios", "item": "https://heso73.github.io/pa-a-pa/caribbean/es/guias/republica-dominicana/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Desde cuánto se paga ISR en República Dominicana en 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Cuando la renta anual neta pasa de RD$416,220, unos RD$34,685 al mes. Por debajo de esa cifra el trabajador está exento."}}, {"@type": "Question", "name": "¿Qué tasas de ISR hay en 2026?", "acceptedAnswer": {"@type": "Answer", "text": "15 % de RD$416,220 a RD$624,329; 20 % hasta RD$867,123; 25 % por encima, según la escala de la DGII."}}, {"@type": "Question", "name": "¿Qué cambia en 2027?", "acceptedAnswer": {"@type": "Answer", "text": "La Ley 30-26 eleva la renta anual exenta a RD$480,000 (RD$40,000 al mes) y cambia los tramos: 15 %, 20 %, 25 % y un 27 % para rentas muy altas."}}, {"@type": "Question", "name": "¿Los aportes a la TSS reducen el ISR?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. La DGII acepta las aportaciones a la seguridad social como descuento antes de calcular el impuesto, y la calculadora lo aplica."}}, {"@type": "Question", "name": "¿Esta calculadora es asesoría fiscal?", "acceptedAnswer": {"@type": "Answer", "text": "No. Es una estimación para planificar. Confirma con la DGII o con tu contador."}}, {"@type": "Question", "name": "¿Cuándo se paga el doble sueldo en 2026?", "acceptedAnswer": {"@type": "Answer", "text": "A más tardar el 20 de diciembre, según el artículo 220 del Código de Trabajo. En 2026 es domingo, y el empleador puede pagarlo antes."}}, {"@type": "Question", "name": "¿Cómo se calcula el doble sueldo?", "acceptedAnswer": {"@type": "Answer", "text": "Los salarios ordinarios del año entre 12. No entran las horas extra ni la participación en los beneficios."}}, {"@type": "Question", "name": "¿Paga ISR el doble sueldo?", "acceptedAnswer": {"@type": "Answer", "text": "No. El artículo 33 de la Ley 30-26 lo deja exento del impuesto sobre la renta aunque supere cinco salarios mínimos."}}, {"@type": "Question", "name": "¿Cuál es el tope?", "acceptedAnswer": {"@type": "Answer", "text": "El monto obligatorio no puede pasar de cinco salarios mínimos, pero el empleador puede pagar una suma mayor."}}, {"@type": "Question", "name": "¿Y si trabajé menos de un año?", "acceptedAnswer": {"@type": "Answer", "text": "Se paga en proporción al tiempo trabajado en el año."}}, {"@type": "Question", "name": "¿Me toca si renuncio o me despiden antes de diciembre?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El plazo del 20 de diciembre aplica aunque el contrato haya terminado antes, y se paga la parte proporcional."}}, {"@type": "Question", "name": "¿Cuál es el salario mínimo en República Dominicana en 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Depende del tamaño de la empresa. En el sector privado no sectorizado va de RD$16,993.20 (microempresas) a RD$29,988.00 (grandes empresas) desde el 1 de febrero de 2026."}}, {"@type": "Question", "name": "¿Cuánto es el salario mínimo en zonas francas?", "acceptedAnswer": {"@type": "Answer", "text": "RD$20,875.00 al mes desde el 1 de junio de 2026, según la resolución CNS-03-2025."}}, {"@type": "Question", "name": "¿Quién fija el salario mínimo?", "acceptedAnswer": {"@type": "Answer", "text": "El Comité Nacional de Salarios del Ministerio de Trabajo, con representantes del Gobierno, los empleadores y los trabajadores."}}, {"@type": "Question", "name": "¿Se paga ISR con el salario mínimo?", "acceptedAnswer": {"@type": "Answer", "text": "No. El ingreso anual de un salario mínimo queda por debajo de la renta anual exenta de RD$416,220 en 2026. Sí se descuentan el seguro de salud y las pensiones."}}, {"@type": "Question", "name": "¿Cuál es la tasa del ITBIS en República Dominicana?", "acceptedAnswer": {"@type": "Answer", "text": "18 % en la tasa general, según la DGII."}}, {"@type": "Question", "name": "¿Cómo quito el ITBIS de un precio?", "acceptedAnswer": {"@type": "Answer", "text": "Divide el total con ITBIS entre 1.18. La diferencia es el impuesto."}}, {"@type": "Question", "name": "¿Desde qué monto de ventas debo cobrar ITBIS?", "acceptedAnswer": {"@type": "Answer", "text": "No hay un mínimo: aplica desde la primera venta de un bien o servicio gravado."}}, {"@type": "Question", "name": "¿Cada cuánto se declara el ITBIS?", "acceptedAnswer": {"@type": "Answer", "text": "Cada mes, a más tardar el día 20 del mes siguiente."}}]}]}</script>
+<script src="../../../../stats.js" defer></script>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../../">Pa a Pa Caribe</a>
+<a class="btn small" href="../../">Abrir la aplicación</a>
+</div>
+</header>
+
+<main class="wrap">
+<p class="crumbs"><a href="../../">Pa a Pa Caribe</a> › Impuestos y sueldos en la República Dominicana: guía completa para trabajadores y pequeños negocios</p>
+<h1>Impuestos y sueldos en la República Dominicana: guía completa para trabajadores y pequeños negocios</h1>
+<p class="lead">Todo en una página: el ITBIS, el impuesto sobre la renta, el doble sueldo y el salario mínimo.</p>
+<nav class="box" aria-label="Contenido"><strong>En esta página</strong><ul><li><a href="#calculadora-isr-republica-dominicana">Calculadora de ISR en República Dominicana</a></li><li><a href="#calculadora-doble-sueldo-regalia-pascual-republica-dominicana">Calculadora del doble sueldo (regalía pascual) en República Dominicana</a></li><li><a href="#salario-minimo-republica-dominicana-2026">Salario mínimo en República Dominicana en 2026</a></li><li><a href="#calculadora-itbis-republica-dominicana">Calculadora de ITBIS en República Dominicana</a></li></ul></nav>
+<style>.calc{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}.calc label{display:block;font-weight:600;margin:12px 0 4px}.calc input,.calc select{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}.calc table{width:100%;border-collapse:collapse;margin-top:14px}.calc td{padding:7px 4px;border-bottom:1px solid var(--line)}.calc td:last-child{text-align:right;font-variant-numeric:tabular-nums}.calc tr.sum td{font-weight:700;border-bottom:0}.calc .note{color:var(--muted);font-size:.92rem;margin-top:10px}</style>
+<section id="calculadora-isr-republica-dominicana">
+<h2>Calculadora de ISR en República Dominicana</h2>
+<p class="lead">El ISR es el impuesto sobre la renta que se retiene al salario. Escribe tu sueldo bruto mensual y obtén el ISR, lo que se descuenta a la TSS y lo que llega a tu cuenta.</p>
+<div class="box">
+<strong>En resumen</strong>
+<ul>
+<li>Escala de 2026: exento hasta RD$416,220 al año; 15 % hasta RD$624,329; 20 % hasta RD$867,123; 25 % por encima.</li>
+<li>Desde 2027, la Ley 30-26 sube la renta exenta a RD$480,000 y agrega un tramo del 27 %.</li>
+<li>Los aportes del empleado a la seguridad social (SFS 3.04 % y AFP 2.87 %) se restan antes de calcular el impuesto.</li>
+</ul>
+</div>
+
+<div class="calc" id="calc-isr"><strong>Calculadora: ISR y salario neto</strong>
+<label for="i-g">Salario bruto mensual (RD$)</label><input id="i-g" inputmode="numeric" min="0" step="500" type="number" value="60000"/>
+<label for="i-y">Escala</label><select id="i-y"><option value="2026">2026: exento hasta RD$416,220 al año</option><option value="2027">Desde 2027 (Ley 30-26): exento hasta RD$480,000 al año</option></select>
+<table><tr><td>Seguro de salud (SFS, 3.04 %)</td><td id="i-s"></td></tr><tr><td>Pensiones (AFP, 2.87 %)</td><td id="i-a"></td></tr><tr><td>Renta gravable mensual</td><td id="i-b"></td></tr><tr><td>ISR por mes</td><td id="i-i"></td></tr><tr class="sum"><td>Total de descuentos</td><td id="i-d"></td></tr><tr class="sum"><td>Neto mensual</td><td id="i-n"></td></tr><tr><td>Tasa efectiva sobre el bruto</td><td id="i-e"></td></tr></table>
+<p class="note">Un solo empleador, sin otros ingresos ni deducciones (por ejemplo gastos educativos). Estimación de orientación: confirma con la DGII o con tu contador.</p></div>
+<script>(function(){function m(n,d){return 'RD$'+n.toLocaleString('en-US',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}function num(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)||v<0?0:v}var T={'2026':[[416220,0],[624329,.15],[867123,.20],[1e15,.25]],'2027':[[480000,0],[685000,.15],[910000,.20],[4800000,.25],[1e15,.27]]};
+function isr(b,y){var t=0,lo=0;T[y].forEach(function(x){if(b>lo)t+=(Math.min(b,x[0])-lo)*x[1];lo=x[0]});return t}
+function run(){var g=num('i-g'),y=document.getElementById('i-y').value,s=Math.min(g,232230)*0.0304,a=Math.min(g,464460)*0.0287,b=Math.max(g-s-a,0),i=isr(b*12,y)/12,d=s+a+i;
+document.getElementById('i-s').textContent=m(s,2);document.getElementById('i-a').textContent=m(a,2);document.getElementById('i-b').textContent=m(b,2);document.getElementById('i-i').textContent=m(i,2);document.getElementById('i-d').textContent=m(d,2);document.getElementById('i-n').textContent=m(g-d,2);document.getElementById('i-e').textContent=g>0?(d/g*100).toFixed(1)+' %':'0 %'}
+['i-g','i-y'].forEach(function(k){document.getElementById(k).addEventListener('input',run)});run()})();</script>
+
+<div class="scrollx"><table><tr><th>Bruto mensual</th><th>Descuentos totales</th><th>De los cuales ISR</th><th>Neto mensual</th></tr><tr><td>RD$16,993.20</td><td>RD$1,004</td><td>RD$0</td><td>RD$15,989</td></tr><tr><td>RD$25,000</td><td>RD$1,478</td><td>RD$0</td><td>RD$23,523</td></tr><tr><td>RD$35,000</td><td>RD$2,069</td><td>RD$0</td><td>RD$32,932</td></tr><tr><td>RD$50,000</td><td>RD$4,809</td><td>RD$1,854</td><td>RD$45,191</td></tr><tr><td>RD$75,000</td><td>RD$10,742</td><td>RD$6,309</td><td>RD$64,258</td></tr><tr><td>RD$100,000</td><td>RD$18,015</td><td>RD$12,105</td><td>RD$81,985</td></tr><tr><td>RD$150,000</td><td>RD$32,732</td><td>RD$23,867</td><td>RD$117,268</td></tr><tr><td>RD$250,000</td><td>RD$61,759</td><td>RD$47,524</td><td>RD$188,241</td></tr></table></div>
+<p>Sueldo mensual, escala de 2026, un solo empleador y sin otros ingresos.</p>
+
+<strong>1.</strong> Del sueldo bruto se restan los aportes del empleado a la TSS: 3.04 % de seguro de salud (SFS, hasta un tope de RD$232,230 al mes) y 2.87 % de pensiones (AFP, hasta RD$464,460 al mes).
+<strong>2.</strong> El resultado, multiplicado por 12, es la renta gravable anual. Si no pasa de RD$416,220 en 2026, no hay ISR.
+<strong>3.</strong> Lo que pasa de esa cifra paga 15 % hasta RD$624,329, luego 20 % hasta RD$867,123 y 25 % por encima. La DGII lo divide en 12 pagos mensuales.
+<p>La escala de 2027 (Ley 30-26) es: exento hasta RD$480,000; 15 % hasta RD$685,000; 20 % hasta RD$910,000; 25 % hasta RD$4.8 millones; 27 % por encima. Si trabajas por cuenta propia, declaras con el formulario IR-1 y puedes tener anticipos. Cifras verificadas el 12 de noviembre de 2026 con la DGII, la resolución CNS-01-2025 del Comité Nacional de Salarios (Ministerio de Trabajo) y la Tesorería de la Seguridad Social (TSS). Confirma el monto vigente con la DGII o con tu contador antes de pagar.</p>
+</section>
+<section id="calculadora-doble-sueldo-regalia-pascual-republica-dominicana">
+<h2>Calculadora del doble sueldo (regalía pascual) en República Dominicana</h2>
+<p class="lead">El doble sueldo, o regalía pascual, es el salario de Navidad que el empleador debe pagar cada año. Escribe tu salario y los meses trabajados para saber cuánto te toca.</p>
+<div class="box">
+<strong>En resumen</strong>
+<ul>
+<li>Se calcula con la suma de los salarios ordinarios del año entre 12. Con un año completo y salario fijo, es un mes de sueldo.</li>
+<li>Se paga a más tardar el 20 de diciembre. En 2026 esa fecha cae en domingo, así que conviene pagarlo antes.</li>
+<li>Si trabajaste menos de un año, se paga en proporción al tiempo trabajado. No incluye horas extra ni participación en los beneficios.</li>
+<li>Está exento del ISR según el artículo 33 de la Ley 30-26, aunque supere cinco salarios mínimos.</li>
+</ul>
+</div>
+
+<div class="calc" id="calc-reg"><strong>Calculadora: doble sueldo (salario de Navidad)</strong>
+<label for="r-sal">Salario ordinario mensual (RD$)</label><input id="r-sal" inputmode="numeric" min="0" step="500" type="number" value="35000"/>
+<label for="r-mes">Meses trabajados en el año (1 a 12)</label><input id="r-mes" inputmode="numeric" max="12" min="1" step="1" type="number" value="12"/>
+<label for="r-cat">Tamaño de la empresa (para el tope legal)</label><select id="r-cat"><option value="29988">Grande: salario mínimo RD$29,988.00</option><option value="27489.6">Mediana: RD$27,489.60</option><option value="18421.2">Pequeña: RD$18,421.20</option><option value="16993.2">Micro: RD$16,993.20</option></select>
+<table><tr><td>Doble sueldo (salario del año ÷ 12)</td><td id="r-reg"></td></tr><tr><td>Tope obligatorio (5 salarios mínimos)</td><td id="r-cap"></td></tr><tr class="sum"><td>ISR sobre el doble sueldo</td><td>RD$0 (exento)</td></tr></table>
+<p class="note" id="r-msg"></p>
+<p class="note">Con salario fijo. No incluye horas extra ni participación en los beneficios. Estimación de orientación, no asesoría laboral.</p></div>
+<script>(function(){function m(n,d){return 'RD$'+n.toLocaleString('en-US',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}function num(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)||v<0?0:v}function run(){var s=num('r-sal'),k=Math.min(Math.max(Math.round(num('r-mes')),0),12),c=parseFloat(document.getElementById('r-cat').value)*5,r=s*k/12;
+document.getElementById('r-reg').textContent=m(r,2);document.getElementById('r-cap').textContent=m(c,2);
+document.getElementById('r-msg').textContent=r>c?'Tu monto pasa el tope de 5 salarios mínimos: ese tope es lo mínimo que el empleador debe pagar por ley, y puede pagar más. El ISR sigue exento.':'Este monto está dentro del tope legal.'}
+['r-sal','r-mes','r-cat'].forEach(function(i){document.getElementById(i).addEventListener('input',run)});run()})();</script>
+
+<div class="scrollx"><table><tr><th>Meses trabajados en el año</th><th>Doble sueldo con salario de RD$25,000</th></tr><tr><td>12</td><td>RD$25,000.00</td></tr><tr><td>10</td><td>RD$20,833.33</td></tr><tr><td>8</td><td>RD$16,666.67</td></tr><tr><td>6</td><td>RD$12,500.00</td></tr><tr><td>3</td><td>RD$6,250.00</td></tr></table></div>
+<p>Ejemplo con un salario fijo de RD$25,000 al mes: el doble sueldo es el salario del año entre 12, en proporción a los meses trabajados.</p>
+
+<p>El Código de Trabajo fija el doble sueldo obligatorio hasta un máximo de cinco salarios mínimos. El empleador puede pagar más si así lo decide, y en ese caso el monto extra también queda exento del ISR.</p>
+<div class="scrollx"><table><tr><th>Tamaño de la empresa</th><th>Salario mínimo mensual</th><th>Tope obligatorio (×5)</th></tr><tr><td>Grande</td><td>RD$29,988.00</td><td>RD$149,940.00</td></tr><tr><td>Mediana</td><td>RD$27,489.60</td><td>RD$137,448.00</td></tr><tr><td>Pequeña</td><td>RD$18,421.20</td><td>RD$92,106.00</td></tr><tr><td>Micro</td><td>RD$16,993.20</td><td>RD$84,966.00</td></tr></table></div>
+<p>Los salarios mínimos son los del sector privado no sectorizado vigentes desde el 1 de febrero de 2026. Cifras verificadas el 18 de noviembre de 2026 con el Código de Trabajo (artículos 219 y 220), la Ley 30-26 (artículo 33) y la resolución CNS-01-2025 del Comité Nacional de Salarios. Confirma el monto con el Ministerio de Trabajo o con tu contador antes de pagar.</p>
+
+<ul>
+<li>Fecha límite: el 20 de diciembre, aunque el contrato haya terminado antes.</li>
+<li>Si un empleado trabajó solo una parte del año, calcula la proporción con los meses trabajados.</li>
+<li>No mezcles el doble sueldo con la participación en los beneficios: son pagos distintos.</li>
+<li>Apártalo desde ahora en tu flujo de caja: es un mes de sueldo adicional por empleado.</li>
+</ul>
+</section>
+<section id="salario-minimo-republica-dominicana-2026">
+<h2>Salario mínimo en República Dominicana en 2026</h2>
+<p class="lead">En República Dominicana no hay un solo salario mínimo: lo fija el Comité Nacional de Salarios según el tamaño de la empresa y el sector. Aquí tienes los montos vigentes en 2026, cuánto queda neto y una calculadora.</p>
+<div class="box">
+<strong>En resumen</strong>
+<ul>
+<li>Sector privado no sectorizado, desde el 1 de febrero de 2026: RD$16,993.20 (microempresa), RD$18,421.20 (pequeña), RD$27,489.60 (mediana) y RD$29,988.00 (grande).</li>
+<li>Zonas francas: RD$20,875.00 desde el 1 de junio de 2026. Hoteles y casinos de 151 trabajadores o más: RD$21,840.00.</li>
+<li>Un salario mínimo de microempresa deja unos RD$15,988.90 netos al mes, después de salud (SFS) y pensiones (AFP). No paga ISR.</li>
+</ul>
+</div>
+
+<div class="scrollx"><table><tr><th>Categoría</th><th>Salario mínimo mensual</th><th>Vigente desde</th></tr><tr><td>Grandes empresas</td><td>RD$29,988.00</td><td>1 de febrero de 2026</td></tr><tr><td>Medianas empresas</td><td>RD$27,489.60</td><td>1 de febrero de 2026</td></tr><tr><td>Pequeñas empresas</td><td>RD$18,421.20</td><td>1 de febrero de 2026</td></tr><tr><td>Microempresas</td><td>RD$16,993.20</td><td>1 de febrero de 2026</td></tr><tr><td>Zonas francas</td><td>RD$20,875.00</td><td>1 de junio de 2026</td></tr><tr><td>Hoteles y casinos (151 trabajadores o más)</td><td>RD$21,840.00</td><td>1 de junio de 2026</td></tr></table></div>
+<p>Los montos del sector privado no sectorizado vienen de la resolución CNS-01-2025 del Comité Nacional de Salarios y aplican desde el 1 de febrero de 2026. Los de zonas francas (CNS-03-2025) y de hoteles y casinos (CNS-04-2025) aplican desde el 1 de junio de 2026. La construcción, la agricultura y otros sectores tienen sus propias resoluciones.</p>
+
+<div class="calc" id="calc-mw"><strong>Calculadora: salario mínimo neto</strong>
+<label for="m-cat">Tamaño de la empresa</label><select id="m-cat"><option value="29988">Grande: RD$29,988.00</option><option value="27489.6">Mediana: RD$27,489.60</option><option value="18421.2">Pequeña: RD$18,421.20</option><option selected="" value="16993.2">Microempresa: RD$16,993.20</option></select>
+<table><tr><td>Salario bruto mensual</td><td id="m-g"></td></tr><tr><td>Seguro de salud (SFS, 3.04 %)</td><td id="m-s"></td></tr><tr><td>Pensiones (AFP, 2.87 %)</td><td id="m-a"></td></tr><tr><td>ISR (impuesto sobre la renta)</td><td id="m-i"></td></tr><tr class="sum"><td>Neto mensual</td><td id="m-n"></td></tr><tr><td>Neto por quincena</td><td id="m-q"></td></tr></table>
+<p class="note">Sin horas extra ni otros descuentos. Estimación de orientación, no asesoría de nómina.</p></div>
+<script>(function(){function m(n,d){return 'RD$'+n.toLocaleString('en-US',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}function num(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)||v<0?0:v}function run(){var g=parseFloat(document.getElementById('m-cat').value),s=g*0.0304,a=g*0.0287,b=(g-s-a)*12,i=b>416220?(Math.min(b,624329)-416220)*0.15/12:0,n=g-s-a-i;
+document.getElementById('m-g').textContent=m(g,2);document.getElementById('m-s').textContent=m(s,2);document.getElementById('m-a').textContent=m(a,2);document.getElementById('m-i').textContent=m(i,2);document.getElementById('m-n').textContent=m(n,2);document.getElementById('m-q').textContent=m(n/2,2)}
+document.getElementById('m-cat').addEventListener('input',run);run()})();</script>
+<p class="source">Fuente oficial: <a href="https://mt.gob.do/transparencia/?folder=645" rel="noopener">Ministerio de Trabajo, resoluciones salariales vigentes</a>. Consultado el 3 de diciembre de 2026.</p>
+
+<p>Al empleado se le descuenta el 3.04 % para el seguro de salud (SFS) y el 2.87 % para pensiones (AFP). Con el salario de microempresa, son RD$516.59 y RD$487.70 al mes. Como el ingreso anual queda por debajo de RD$416,220, no se paga ISR. Quedan unos RD$15,988.90 netos al mes.</p>
+<p>Con el salario de una empresa grande (RD$29,988.00) el neto es de unos RD$28,215.71 al mes. Para otro sueldo, usa la <a href="#calculadora-isr-republica-dominicana">calculadora de ISR</a>. El empleador paga además sus propios aportes: mira la <a href="../calculadora-tss-republica-dominicana/">calculadora de aportes a la TSS</a>. Cifras verificadas el 12 de noviembre de 2026 con la DGII, la resolución CNS-01-2025 del Comité Nacional de Salarios (Ministerio de Trabajo) y la Tesorería de la Seguridad Social (TSS). Confirma el monto vigente con la DGII o con tu contador antes de pagar.</p>
+</section>
+<section id="calculadora-itbis-republica-dominicana">
+<h2>Calculadora de ITBIS en República Dominicana</h2>
+<p class="lead">El ITBIS es el impuesto sobre las ventas de bienes y servicios: 18 % en la tasa general. Escribe un monto para sumarle el ITBIS o para saber cuánto es el precio sin ITBIS dentro de un total.</p>
+<div class="box">
+<strong>En resumen</strong>
+<ul>
+<li>Tasa general del ITBIS: 18 %.</li>
+<li>No existe un mínimo de ventas: se cobra desde la primera venta gravada, con RNC y comprobantes fiscales (NCF).</li>
+<li>Se declara cada mes, a más tardar el día 20 del mes siguiente.</li>
+</ul>
+</div>
+<h3>La calculadora</h3>
+<div class="calc" id="calc-itbis"><strong>Calculadora: sumar o quitar ITBIS (18 %)</strong>
+<label for="v-amt">Monto (RD$)</label><input id="v-amt" inputmode="numeric" min="0" step="10" type="number" value="1000"/>
+<label for="v-mode">Este monto es</label><select id="v-mode"><option value="ex">Sin ITBIS (sumar 18 %)</option><option value="in">Con ITBIS incluido (quitar 18 %)</option></select>
+<table><tr><td>Precio sin ITBIS</td><td id="v-ex"></td></tr><tr><td>ITBIS (18 %)</td><td id="v-tax"></td></tr><tr class="sum"><td>Precio con ITBIS</td><td id="v-in"></td></tr></table>
+<p class="note">Tasa general del 18 %. Algunos bienes y servicios están exentos o tienen otro tratamiento: consulta a la DGII. Estimación, no asesoría fiscal.</p></div>
+<script>(function(){function m(n,d){return 'RD$'+n.toLocaleString('en-US',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}function num(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)||v<0?0:v}function run(){var a=num('v-amt'),md=document.getElementById('v-mode').value;var ex=md==='ex'?a:a/1.18,inc=md==='ex'?a*1.18:a;
+document.getElementById('v-ex').textContent=m(ex,2);document.getElementById('v-tax').textContent=m(inc-ex,2);document.getElementById('v-in').textContent=m(inc,2)}
+['v-amt','v-mode'].forEach(function(i){document.getElementById(i).addEventListener('input',run)});run()})();</script>
+
+<p>Para sumar el ITBIS, multiplica el precio por 1.18. Para quitarlo de un total, divide entre 1.18. Sobre RD$1,180 el ITBIS es de RD$180 y el precio sin ITBIS es de RD$1,000.</p>
+
+<ul>
+<li>Solicita tu <strong>RNC</strong> en la DGII y tus comprobantes fiscales (<strong>NCF</strong>).</li>
+<li>Cobra el ITBIS en tus ventas gravadas y muéstralo en la factura.</li>
+<li>Declara y paga el ITBIS del mes anterior a más tardar el día 20.</li>
+<li>Si tus ingresos no pasan de RD$12,068,181 al año, pregunta a la DGII si te conviene el Régimen Simplificado de Tributación (RST).</li>
+</ul>
+<p>Cifras verificadas el 12 de noviembre de 2026 con la DGII, la resolución CNS-01-2025 del Comité Nacional de Salarios (Ministerio de Trabajo) y la Tesorería de la Seguridad Social (TSS). Confirma el monto vigente con la DGII o con tu contador antes de pagar.</p>
+
+<p>No todo lleva ITBIS: algunos bienes y servicios están exentos o tienen un tratamiento distinto. Consulta tu producto con la DGII antes de cobrar o de pedir el crédito del impuesto.</p>
+</section>
+<div class="cta">
+<p><strong>Prueba tu proyecto con las reglas de República Dominicana</strong><br/>Gratis y sin registro. Escribe tus ventas y tus costos y obtén tus impuestos y lo que te queda.</p>
+<a class="btn" href="../../?c=DO#/test">Probar mi proyecto en República Dominicana</a>
+</div>
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Desde cuánto se paga ISR en República Dominicana en 2026?</summary>
+<p>Cuando la renta anual neta pasa de RD$416,220, unos RD$34,685 al mes. Por debajo de esa cifra el trabajador está exento.</p></details>
+<details><summary>¿Qué tasas de ISR hay en 2026?</summary>
+<p>15 % de RD$416,220 a RD$624,329; 20 % hasta RD$867,123; 25 % por encima, según la escala de la DGII.</p></details>
+<details><summary>¿Qué cambia en 2027?</summary>
+<p>La Ley 30-26 eleva la renta anual exenta a RD$480,000 (RD$40,000 al mes) y cambia los tramos: 15 %, 20 %, 25 % y un 27 % para rentas muy altas.</p></details>
+<details><summary>¿Los aportes a la TSS reducen el ISR?</summary>
+<p>Sí. La DGII acepta las aportaciones a la seguridad social como descuento antes de calcular el impuesto, y la calculadora lo aplica.</p></details>
+<details><summary>¿Esta calculadora es asesoría fiscal?</summary>
+<p>No. Es una estimación para planificar. Confirma con la DGII o con tu contador.</p></details>
+<details><summary>¿Cuándo se paga el doble sueldo en 2026?</summary>
+<p>A más tardar el 20 de diciembre, según el artículo 220 del Código de Trabajo. En 2026 es domingo, y el empleador puede pagarlo antes.</p></details>
+<details><summary>¿Cómo se calcula el doble sueldo?</summary>
+<p>Los salarios ordinarios del año entre 12. No entran las horas extra ni la participación en los beneficios.</p></details>
+<details><summary>¿Paga ISR el doble sueldo?</summary>
+<p>No. El artículo 33 de la Ley 30-26 lo deja exento del impuesto sobre la renta aunque supere cinco salarios mínimos.</p></details>
+<details><summary>¿Cuál es el tope?</summary>
+<p>El monto obligatorio no puede pasar de cinco salarios mínimos, pero el empleador puede pagar una suma mayor.</p></details>
+<details><summary>¿Y si trabajé menos de un año?</summary>
+<p>Se paga en proporción al tiempo trabajado en el año.</p></details>
+<details><summary>¿Me toca si renuncio o me despiden antes de diciembre?</summary>
+<p>Sí. El plazo del 20 de diciembre aplica aunque el contrato haya terminado antes, y se paga la parte proporcional.</p></details>
+<details><summary>¿Cuál es el salario mínimo en República Dominicana en 2026?</summary>
+<p>Depende del tamaño de la empresa. En el sector privado no sectorizado va de RD$16,993.20 (microempresas) a RD$29,988.00 (grandes empresas) desde el 1 de febrero de 2026.</p></details>
+<details><summary>¿Cuánto es el salario mínimo en zonas francas?</summary>
+<p>RD$20,875.00 al mes desde el 1 de junio de 2026, según la resolución CNS-03-2025.</p></details>
+<details><summary>¿Quién fija el salario mínimo?</summary>
+<p>El Comité Nacional de Salarios del Ministerio de Trabajo, con representantes del Gobierno, los empleadores y los trabajadores.</p></details>
+<details><summary>¿Se paga ISR con el salario mínimo?</summary>
+<p>No. El ingreso anual de un salario mínimo queda por debajo de la renta anual exenta de RD$416,220 en 2026. Sí se descuentan el seguro de salud y las pensiones.</p></details>
+<details><summary>¿Cuál es la tasa del ITBIS en República Dominicana?</summary>
+<p>18 % en la tasa general, según la DGII.</p></details>
+<details><summary>¿Cómo quito el ITBIS de un precio?</summary>
+<p>Divide el total con ITBIS entre 1.18. La diferencia es el impuesto.</p></details>
+<details><summary>¿Desde qué monto de ventas debo cobrar ITBIS?</summary>
+<p>No hay un mínimo: aplica desde la primera venta de un bien o servicio gravado.</p></details>
+<details><summary>¿Cada cuánto se declara el ITBIS?</summary>
+<p>Cada mes, a más tardar el día 20 del mes siguiente.</p></details>
+<div class="related"><strong>Para seguir</strong><ul><li><a href="../calculadora-tss-republica-dominicana/">Calculadora de aportes a la TSS</a></li><li><a href="../../republica-dominicana/">Crear un negocio en República Dominicana</a></li><li><a href="../vacaciones-cesantia-preaviso-republica-dominicana/">Vacaciones, preaviso y cesantía en República Dominicana: cómo calcularlos</a></li><li><a href="../factura-electronica-e-cf-micro-pequenas-empresas-republica-dominicana/">Factura electrónica (e-CF) para micro y pequeñas empresas en República Dominicana</a></li><li><a href="../registro-de-comerciante-ivu-puerto-rico/">Registro de Comerciante e IVU en Puerto Rico: cómo empezar a cobrar el impuesto</a></li><li><a href="../como-crear-una-mipyme-en-cuba/">Cómo crear una mipyme en Cuba: pasos, ONAT e impuestos</a></li><li><a href="../como-sacar-rnc-persona-fisica-republica-dominicana/">Cómo sacar el RNC como persona física en República Dominicana</a></li></ul></div>
+<p class="support" style="margin:28px 0 0;padding-top:14px;border-top:1px solid rgba(128,128,128,.3);font-size:.92rem">Pa a Pa sigue siendo gratis. Si esta guía te ayudó, puedes <a href="https://buy.stripe.com/7sYbJ08u2gp3cDU71n3oA00" rel="noopener" target="_blank">apoyarlo libremente</a> (pago seguro con Stripe).</p>
+<div class="official"><h2>Consulte los organismos oficiales</h2><ul><li><a href="https://dgii.gov.do" rel="noopener">Dirección General de Impuestos Internos (DGII)</a></li><li><a href="https://www.tss.gob.do" rel="noopener">Tesorería de la Seguridad Social</a></li><li><a href="https://mt.gob.do" rel="noopener">Ministerio de Trabajo</a></li><li><a href="https://formalizate.gob.do" rel="noopener">Formalízate</a></li></ul></div>
+<section id="astuces-bloc" style="max-width:68ch;margin:32px 0 8px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--surface)"><h3 style="margin:0 0 8px">Recibe consejos para emprendedores</h3><p style="margin:0 0 12px">Opcional: deja tu correo electrónico para recibir consejos para crear y sostener tu negocio. No se envía nada si no rellenas el formulario, y puedes darte de baja en cualquier momento. <a href="https://heso73.github.io/pa-a-pa/caribbean/privacy/#newsletter-es">Más información</a></p><button class="btn small ghost" id="astucesOpen" type="button">Quiero recibir consejos</button><div id="astucesBox"></div><script>(function(){var b=document.getElementById("astucesOpen"),z=document.getElementById("astucesBox");if(!b||!z)return;b.addEventListener("click",function(){var f=document.createElement("iframe");f.src="https://f7ed8c94.sibforms.com/v2/serve/MUIFAEwMxXV0A_IyiqPuksRgaBduTVvNE2gcIKLcD56t7I7QrPJ1hUy10RYjU0ehHrr7N8SoYjoYI1A0dD7krh7-UgiUd4fvdJia6XqBHCe0woZA5Fg5yFWkJNgsUmy7F0A_7IbflLfSRGHlJCYRn_Q7HiStrxKjBEOPAfvfcNLotlqr3l4RzQR_fG9dMGy0qCBaVJOadl_R9KjG9Q==";f.title="Recibe consejos para emprendedores";f.style.cssText="display:block;width:100%;max-width:540px;height:440px;border:0;margin:12px 0 0";z.appendChild(f);b.hidden=true;try{if(window.track)window.track("astuces-guide")}catch(e){}});})();</script></section>
+</main>
+
+<footer>
+<div class="wrap">
+<p>Pa a Pa Caribe : herramienta gratuita para probar una idea de negocio, sin registro. Las cifras son estimaciones de orientación, no asesoría contable, fiscal ni legal.</p>
+<p><a href="../../">Pa a Pa Caribe</a> · <a href="../../../../caribbean/privacy/">Privacidad</a></p>
+</div>
+</footer>
+</body>
+</html>
