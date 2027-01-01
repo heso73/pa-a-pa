@@ -180,6 +180,19 @@ footer p{margin:0 0 8px}
 .idee-go{margin-top:auto;font-weight:600;color:var(--accent);font-size:.95rem}
 @media (max-width:860px){.idees{grid-template-columns:1fr 1fr;gap:12px}.idees button{padding:14px}}
 @media (max-width:420px){.idees{grid-template-columns:1fr}}
+.phone{width:260px;max-width:100%;margin:26px auto 0}
+.phone img{width:100%;height:340px;object-fit:cover;object-position:top;border:8px solid #061440;outline:1px solid rgba(226,236,255,.35);border-radius:32px;box-shadow:0 24px 50px rgba(2,10,40,.5)}
+.phone figcaption{color:var(--on-deep-soft);text-align:center}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:52em}
+.vs>div{background:var(--leaf-soft);border-radius:18px;padding:20px}
+.vs>div.vs-r{background:var(--coral-soft)}
+.vs p{margin:0}.vs-t{font-weight:700}
+.vs-n{font-family:var(--display);font-size:2.6rem;line-height:1.2}
+.frise{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.frise li{border-top:4px solid var(--amber);padding-top:14px}
+.frise strong{display:block;font-family:var(--display);font-weight:400;font-size:1.35rem}
+.go{margin:30px 0 0;text-align:center}
+@media (max-width:620px){.vs,.frise{grid-template-columns:1fr;gap:12px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://heso73.github.io/pa-a-pa/#website", "name": "Pa a Pa", "alternateName": ["Pa a Pa, outil gratuit pour futurs créateurs d'entreprise", "Pa a Pa Caribbean"], "url": "https://heso73.github.io/pa-a-pa/", "inLanguage": "fr", "description": "Application gratuite pour futurs créateurs d'entreprise : bilan de faisabilité, prix de revient, seuil de rentabilité, BFR, choix du statut et prévisionnel sur trois ans. Sans inscription."}, {"@type": "WebApplication", "@id": "https://heso73.github.io/pa-a-pa/#app", "name": "Pa a Pa", "url": "https://heso73.github.io/pa-a-pa/app/", "description": "Application gratuite pour futurs créateurs d'entreprise : bilan de faisabilité, prix de revient, seuil de rentabilité, BFR, choix du statut et prévisionnel sur trois ans. Sans inscription.", "inLanguage": "fr", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Android, iOS, Windows", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "featureList": ["Bilan de faisabilité du projet d'entreprise", "Calcul du prix de revient et du prix de vente", "Seuil de rentabilité", "Besoin en fonds de roulement", "Comparateur de statuts juridiques", "Prévisionnel sur trois ans", "Parcours de création pas à pas", "Suivi mensuel du chiffre d'affaires"], "audience": {"@type": "Audience", "audienceType": "Créateurs et futurs créateurs d'entreprise"}, "isPartOf": {"@id": "https://heso73.github.io/pa-a-pa/#website"}}, {"@type": "WebPage", "@id": "https://heso73.github.io/pa-a-pa/#webpage", "url": "https://heso73.github.io/pa-a-pa/", "name": "Pa a Pa : vérifier que votre projet d'entreprise tient la route (gratuit)", "inLanguage": "fr", "isPartOf": {"@id": "https://heso73.github.io/pa-a-pa/#website"}, "about": {"@id": "https://heso73.github.io/pa-a-pa/#app"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Que signifie « Pa a Pa » ?", "acceptedAnswer": {"@type": "Answer", "text": "« Pa a pa » signifie « pas à pas » en créole antillais et haïtien. C'est aussi le nom de cet outil gratuit : Pa a Pa aide les futurs créateurs d'entreprise à avancer pas à pas, du test de faisabilité au lancement, sans inscription."}}, {"@type": "Question", "name": "Pa a Pa est-il vraiment gratuit ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. L'application et les guides sont gratuits et sans inscription. Pa a Pa peut afficher des liens partenaires, toujours signalés comme tels, sans coût supplémentaire pour vous."}}, {"@type": "Question", "name": "Faut-il créer un compte ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. L'application française ne demande ni compte, ni nom, ni adresse e-mail. Vos réponses et vos chiffres restent enregistrés sur votre appareil, dans la mémoire locale du navigateur, et ne sont pas envoyés à un serveur."}}, {"@type": "Question", "name": "À qui s'adresse Pa a Pa ?", "acceptedAnswer": {"@type": "Answer", "text": "À toute personne qui pense créer une entreprise, quel que soit son secteur, et en particulier aux débutants : chaque question et chaque calcul sont expliqués en mots simples. L'application propose la France métropolitaine, la Guadeloupe, la Martinique, La Réunion, la Guyane et Mayotte."}}, {"@type": "Question", "name": "Que fait Pa a Pa que je ne peux pas faire avec un tableur ?", "acceptedAnswer": {"@type": "Answer", "text": "Il pose des questions adaptées à votre type d'activité, relie les calculs entre eux (les chiffres saisis dans un outil alimentent les autres) et n'affiche que ce qui vous concerne : le besoin en fonds de roulement n'apparaît pas pour une activité payée au comptant, par exemple."}}, {"@type": "Question", "name": "Peut-on installer l'application sur un téléphone ou un ordinateur ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Pa a Pa s'installe comme une application depuis le navigateur et fonctionne ensuite sans connexion. Sur iPhone, l'installation passe par le menu Partager de Safari."}}, {"@type": "Question", "name": "Les résultats remplacent-ils un expert-comptable ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Les montants sont des estimations d'orientation, calculées avec les taux 2026 de la micro-entreprise et des paramètres simplifiés pour les autres statuts. Avant de vous engager, faites-les confirmer par un expert-comptable ou un conseiller en création."}}]}]}</script>
 <script>
@@ -202,11 +215,12 @@ if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.se
 <div class="wrap hero-grid">
 <div>
 <p class="eyebrow">Gratuit · Sans inscription · France et outre-mer</p>
-<h1>Combien devez-vous vendre pour <em>ne pas perdre d'argent</em> ?</h1>
-<p class="lead">Réponse immédiate, gratuite, sans inscription.</p>
+<h1>Vous vendez, mais à la fin du mois <em>il ne reste rien</em> ?</h1>
+<p class="lead">Calculez combien vous devez vendre pour ne pas perdre d'argent. Réponse immédiate.</p>
 <p style="margin:10px 0 0"><a lang="en" hreflang="en" href="world/" style="color:inherit;text-decoration:underline">In English: Pa a Pa World →</a></p>
 <div class="row"><a class="btn sun" href="app/">Tester mon projet, gratuit</a></div>
 <p class="small">Sans inscription. Vos données restent sur votre appareil. S'installe sur téléphone et ordinateur.</p>
+<figure class="phone"><img src="img/app-bilan.webp" width="780" height="1120" alt="Exemple de bilan dans l'application : 71 sur 100, noté sur quatre piliers"><figcaption>Exemple de bilan : votre projet noté sur 100</figcaption></figure>
 </div>
 
 <form class="demo" id="demo" onsubmit="return false" aria-labelledby="demo-t">
@@ -237,6 +251,30 @@ if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.se
 </div>
 </section>
 
+<section class="sec" id="comparaison">
+<div class="wrap">
+<h2>Un chiffre d'affaires n'est pas un bénéfice</h2>
+<p class="intro">Exemple : 40 ventes à 25 € dans le mois, avant cotisations sociales.</p>
+<div class="vs">
+<div><p class="vs-t">Ce que vous encaissez</p><p class="vs-n">1 000 €</p><p>40 ventes × 25 €</p></div>
+<div class="vs-r"><p class="vs-t">Ce qu'il vous reste</p><p class="vs-n">0 €</p><p>1 000 € − 400 € d'achats (40 × 10 €) − 600 € de charges fixes</p></div>
+</div>
+<p class="go"><a class="btn sun" href="app/">Tester mon idée, gratuit</a></p>
+</div>
+</section>
+
+<section class="sec alt" id="frise">
+<div class="wrap">
+<h2>Ce que vous obtenez, et quand</h2>
+<ol class="frise">
+<li><strong>En 1 minute</strong>Le nombre de ventes à faire pour ne pas perdre d'argent.</li>
+<li><strong>En quelques minutes</strong>Votre bilan de projet, noté sur quatre piliers.</li>
+<li><strong>Chaque mois</strong>Le suivi de vos ventes face à votre objectif.</li>
+</ol>
+<p class="go"><a class="btn sun" href="app/">Tester mon idée, gratuit</a></p>
+</div>
+</section>
+
 <section class="sec" id="idees">
 <div class="wrap">
 <h2>Combien de ventes pour tenir ? Six idées passées au calcul</h2>
@@ -249,6 +287,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.se
 <li><button type="button" data-p="45" data-c="6" data-f="500"><span class="idee-i" aria-hidden="true">🌿</span><span class="idee-t">Entretien de jardins</span><span class="idee-n">13</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Une intervention à 45 €, qui coûte 6 € · 500 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
 <li><button type="button" data-p="25" data-c="11" data-f="300"><span class="idee-i" aria-hidden="true">👕</span><span class="idee-t">T-shirts en ligne</span><span class="idee-n">22</span><span class="idee-u">ventes par mois pour ne rien perdre</span><span class="idee-d">Un t-shirt à 25 €, qui coûte 11 € · 300 € de charges par mois</span><span class="idee-go">Tester avec mes chiffres →</span></button></li>
 </ul>
+<p class="go"><a class="btn sun" href="app/">Tester mon idée, gratuit</a></p>
 </div>
 </section>
 <script>document.querySelectorAll('#idees button').forEach(function(b){b.addEventListener('click',function(){var p=document.getElementById('d-prix'),c=document.getElementById('d-cout'),f=document.getElementById('d-fixes');p.value=b.dataset.p;c.max=b.dataset.p;c.value=b.dataset.c;f.value=b.dataset.f;p.dispatchEvent(new Event('input'));document.getElementById('demo').scrollIntoView({block:'start'});if(window.track)window.track('idee-accueil');});});</script>
@@ -269,6 +308,8 @@ if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.se
 </div>
 </div>
 </section>
+
+<div class="wrap"><p class="go"><a class="btn sun" href="app/">Tester mon idée, gratuit</a></p></div>
 
 <section class="sec alt" id="outils">
 <div class="wrap duo rev">
@@ -385,7 +426,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.se
 <p><a href="livre/">Le livre « Avant de vous lancer » (PDF, 9,99 €)</a></p>
 <p>Pa a Pa reste gratuit. Si l'outil vous a aidé, vous pouvez le <a href="https://buy.stripe.com/7sYbJ08u2gp3cDU71n3oA00" target="_blank" rel="noopener">soutenir librement</a> (paiement sécurisé par Stripe).</p>
 <p>Pa a Pa est un outil d'orientation. Les montants sont des estimations et ne remplacent pas l'avis d'un expert-comptable ou d'un conseiller en création.</p>
-<p><a href="app/">Ouvrir l'application</a> · <a href="caribbean/">Pa a Pa Caribbean</a> · <a href="caribbean/es/">Pa a Pa Caribe</a> · <a href="world/">Pa a Pa World</a> · <a href="confidentialite.html">Confidentialité</a> · Dernière mise à jour : 25 décembre 2026</p>
+<p><a href="app/">Ouvrir l'application</a> · <a href="caribbean/">Pa a Pa Caribbean</a> · <a href="caribbean/es/">Pa a Pa Caribe</a> · <a href="world/">Pa a Pa World</a> · <a href="confidentialite.html">Confidentialité</a> · Dernière mise à jour : 1er janvier 2027</p>
 <p><a href="https://postlaunchkit.com/directory/pa-a-pa/"><img src="https://postlaunchkit.com/static/badge-listed-compact.svg" alt="Listed on PostLaunchKit" width="220" height="36"></a></p>
 </div>
 </footer>
