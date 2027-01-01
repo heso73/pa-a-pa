@@ -15,7 +15,7 @@
   "startup": 15000,
   "savings": 25000
  },
- "dataVerifiedOn": "2026-10-04",
+ "dataVerifiedOn": "2027-01-01",
  "status": "published",
  "authorities": {
   "tax": {
@@ -133,27 +133,27 @@
  "incomeTax": {
   "label": "Inkomstenbelasting",
   "allowance": 0,
-  "allowanceNote": "algemene heffingskorting van Cg 2.850 per jaar",
-  "credit": 2850,
+  "allowanceNote": "algemene heffingskorting van Cg 2.915 per jaar",
+  "credit": 2915,
   "brackets": [
    {
-    "upToChargeable": 38225,
+    "upToChargeable": 39094,
     "rate": 0.0975
    },
    {
-    "upToChargeable": 50968,
+    "upToChargeable": 52127,
     "rate": 0.15
    },
    {
-    "upToChargeable": 76452,
+    "upToChargeable": 78190,
     "rate": 0.23
    },
    {
-    "upToChargeable": 108306,
+    "upToChargeable": 110769,
     "rate": 0.3
    },
    {
-    "upToChargeable": 159273,
+    "upToChargeable": 162894,
     "rate": 0.375
    },
    {
@@ -161,7 +161,7 @@
    }
   ],
   "verified": true,
-  "bracketText": "9,75% tot Cg 38.225, 15% tot Cg 50.968, 23% tot Cg 76.452, 30% tot Cg 108.306, 37,5% tot Cg 159.273, daarna 46,5%, min een algemene heffingskorting van Cg 2.850"
+  "bracketText": "9,75% tot Cg 39.094, 15% tot Cg 52.127, 23% tot Cg 78.190, 30% tot Cg 110.769, 37,5% tot Cg 162.894, daarna 46,5%, min een algemene heffingskorting van Cg 2.915"
  },
  "corporateTax": {
   "label": "Winstbelasting",

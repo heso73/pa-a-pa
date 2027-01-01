@@ -15,7 +15,7 @@
   "startup": 8000,
   "savings": 15000
  },
- "dataVerifiedOn": "2026-10-04",
+ "dataVerifiedOn": "2027-01-01",
  "status": "published",
  "authorities": {
   "tax": {
@@ -147,11 +147,11 @@
  ],
  "incomeTax": {
   "label": "Inkomstenbelasting en premies",
-  "allowance": 21956,
+  "allowance": 23266,
   "allowanceNote": "belastingvrije som per jaar",
   "brackets": [
    {
-    "upToChargeable": 53198,
+    "upToChargeable": 54793,
     "rate": 0.294
    },
    {
@@ -159,7 +159,7 @@
    }
   ],
   "verified": true,
-  "bracketText": "29,4% tot US$ 53.198 na de belastingvrije som, daarna 38,4%. Het tarief omvat al de premies voor ouderdom (AOV), weduwen en wezen (AWW) en zorg"
+  "bracketText": "29,4% tot US$ 54.793 na de belastingvrije som, daarna 38,4%. Het tarief omvat al de premies voor ouderdom (AOV), weduwen en wezen (AWW) en zorg"
  },
  "corporateTax": null,
  "salesLevies": [
@@ -204,7 +204,7 @@
   "payrollText": "Elke maand: houd loonbelasting in en betaal de werkgeverspremies over de vorige periode."
  },
  "notes": [
-  "Sint Eustatius hoort als bijzondere gemeente bij Nederland en rekent in Amerikaanse dollars. Inkomstenbelasting, ouderdomsverzekering en zorgpremie zijn voor zelfstandigen één gecombineerde heffing: 29,4% tot US$ 53.198 na een belastingvrije som van US$ 21.956, daarna 38,4%.",
+  "Sint Eustatius hoort als bijzondere gemeente bij Nederland en rekent in Amerikaanse dollars. Inkomstenbelasting, ouderdomsverzekering en zorgpremie zijn voor zelfstandigen één gecombineerde heffing: 29,4% tot US$ 54.793 na een belastingvrije som van US$ 23.266, daarna 38,4%.",
   "De algemene bestedingsbelasting (ABB) is 4% op diensten en 6% op goederen die je zelf maakt. Ingevoerde goederen dragen de belasting bij de invoer.",
   "Een vennootschap betaalt geen winstbelasting. De eigenaar-directeur neemt een gebruikelijk loon op van minstens US$ 43.912, belast als elk loon, plus 10,3% werkgeverspremies daarover. Dividend wordt met 7,5% dividendbelasting belast. Dit zit niet in je schatting.",
   "Ben je eenmanszaak of samenwerkingsverband van personen met een omzet onder US$ 30.000 per jaar (exclusief ABB), dan kun je bij de Belastingdienst ontheffing van de ABB aanvragen. De ABB geef je elk kwartaal aan en je kunt maandelijks vooruitbetalen."

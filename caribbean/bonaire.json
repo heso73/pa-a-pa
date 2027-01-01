@@ -15,7 +15,7 @@
   "startup": 8000,
   "savings": 15000
  },
- "dataVerifiedOn": "2026-10-04",
+ "dataVerifiedOn": "2027-01-01",
  "status": "published",
  "authorities": {
   "tax": {
@@ -147,11 +147,11 @@
  ],
  "incomeTax": {
   "label": "Income tax and premiums",
-  "allowance": 21956,
+  "allowance": 23266,
   "allowanceNote": "tax-free allowance per year",
   "brackets": [
    {
-    "upToChargeable": 53198,
+    "upToChargeable": 54793,
     "rate": 0.294
    },
    {
@@ -159,7 +159,7 @@
    }
   ],
   "verified": true,
-  "bracketText": "29.4% up to US$53,198 after the tax-free allowance, then 38.4%. The rate already includes the old-age (AOV), widows and orphans (AWW) and health premiums"
+  "bracketText": "29.4% up to US$54,793 after the tax-free allowance, then 38.4%. The rate already includes the old-age (AOV), widows and orphans (AWW) and health premiums"
  },
  "corporateTax": null,
  "salesLevies": [
@@ -204,7 +204,7 @@
   "payrollText": "Every month: withhold wage tax and pay the employer premiums for the previous period."
  },
  "notes": [
-  "Bonaire belongs to the Netherlands as a special municipality and pays in US dollars. Income tax, old-age insurance and health premiums are one combined charge for the self-employed: 29.4% up to US$53,198 after a US$21,956 tax-free allowance, then 38.4%.",
+  "Bonaire belongs to the Netherlands as a special municipality and pays in US dollars. Income tax, old-age insurance and health premiums are one combined charge for the self-employed: 29.4% up to US$54,793 after a US$23,266 tax-free allowance, then 38.4%.",
   "The general expenditure tax (ABB) is 6% on services and 8% on goods you make yourself. Goods you import carry the tax at import.",
   "A company pays no profit tax. The owner-director takes a customary salary of at least US$43,912, taxed like any wage, plus 10.3% employer premiums on it. Dividends bear 7.5% dividend tax. These are not in your estimate.",
   "If you are a sole trader or a partnership of individuals with sales under US$30,000 a year (without the ABB), you can ask the tax office for an exemption from the ABB. The ABB is declared every quarter, and you can pay it monthly in advance."

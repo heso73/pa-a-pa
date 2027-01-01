@@ -1,0 +1,239 @@
+# Data watch 2027-01-01
+
+## 1. Review windows open this month
+
+- **Anguilla**: Budget in the first quarter; GST and levy rates
+- **Antigua and Barbuda**: Budget in November or December; Social Security ceilings
+- **Aruba**: Wage and income tax tables are published in January
+- **Bonaire**: Tax Plan is presented in September; new rates apply from 1 January
+- **British Virgin Islands**: Social Security and NHI ceilings change each January
+- **Cayman Islands**: Pension earnings cap and licence fees; Budget in the first quarter
+- **Cuba**: Mipyme tax rules and minimum wage change by decree, often in January
+- **Curaçao**: Income tax brackets and SVB ceilings are published in January
+- **Dominica**: Budget in July; Social Security rate steps up each January
+- **Grenada**: NIS rate and ceiling change in January
+- **Guyana**: Budget presented in the first quarter; NIS ceilings change in January
+- **Haiti**: Fiscal year starts on 1 October; new tax code planned for October 2026
+- **Jamaica**: tax year starts in January; Budget Debate in March
+- **Montserrat**: Budget in the first quarter; income tax allowances; Social Security rate steps
+- **Puerto Rico**: Income tax brackets and Social Security base change each January; budget in June
+- **República Dominicana**: Income tax brackets and social security ceilings are indexed each January
+- **Saba**: Tax Plan is presented in September; new rates apply from 1 January
+- **Saint Kitts and Nevis**: Budget in December; Social Security ceilings
+- **Saint Lucia**: Budget in March; NIC ceilings and income tax allowances
+- **Saint Vincent and the Grenadines**: NIS rate increases from January; budget in December
+- **Sint Eustatius**: Tax Plan is presented in September; new rates apply from 1 January
+- **Sint Maarten**: Income tax tables published late; 2026 tables expected March
+- **Suriname**: Income tax thresholds and the VAT rules are updated yearly
+- **Trinidad and Tobago**: Budget presented in early October; NIS rates change in the new year
+- **US Virgin Islands**: US federal inflation adjustments are published in October or November and mirrored from January
+
+## 2. Data not verified for more than 150 days
+
+- none
+
+## 3. Sources that did not answer
+
+- Jamaica: https://www.miic.gov.jm/registration-business-jamaica/ → URLError
+- Jamaica: https://nht.gov.jm/self-employed-contributions → URLError
+- Jamaica: https://jis.gov.jm/3rd-quarter-estimated-income-tax-payments-due/ → URLError
+- Jamaica: https://www.jamaicatax.gov.jm → URLError
+- Jamaica: https://www.orcjamaica.com → URLError
+- Trinidad and Tobago: https://taxsummaries.pwc.com/trinidad-and-tobago/individual/taxes-on-personal-income → URLError
+- Trinidad and Tobago: https://papers.ttparliament.org/wp-content/uploads/2026/01/The-National-Insurance-Contribution-Amendment-Regulations-2025.pdf → URLError
+- Trinidad and Tobago: https://www.finance.gov.tt/services/income-tax/registering-for-vat/ → URLError
+- Trinidad and Tobago: https://www.nibtt.net/faq/cont_FAQs-rev.html → URLError
+- Trinidad and Tobago: https://www.ird.gov.tt → URLError
+- Trinidad and Tobago: https://ttconnect.gov.tt → URLError
+- Guyana: https://www.gra.gov.gy/?p=16434 → URLError
+- Guyana: https://contributions.nis.org.gy/information_on_contributions → URLError
+- Guyana: https://www.gra.gov.gy/?p=11846 → URLError
+- Guyana: https://www.nis.org.gy/faq → URLError
+- Guyana: https://www.gra.gov.gy → URLError
+- Barbados: https://www.nis.gov.bb/contribution-rates/ → URLError
+- Barbados: https://bra.gov.bb → URLError
+- Barbados: https://taxsummaries.pwc.com/Barbados/Corporate/Other-taxes → URLError
+- Barbados: https://bra.gov.bb/Popular-Topics/Self-Assessment-Self-Employment/Guide-to-Self-Assessment → URLError
+- The Bahamas: https://mondaq.com/financial-services/1494228/business-licence-bill-2023-implications-for-financial-services-entities → URLError
+- The Bahamas: https://www.nib-bahamas.com/Contributions → URLError
+- The Bahamas: https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-bahamashighlights-2026.pdf → URLError
+- The Bahamas: https://inlandrevenue.finance.gov.bs/business-licence/faqs-bl/ → URLError
+- The Bahamas: https://inlandrevenue.finance.gov.bs → URLError
+- Belize: https://vkc.beltraide.bz/business-tax → URLError
+- Belize: https://www.belize.org/trade-investment-zone/investment-regime/tax-regime/ → URLError
+- Belize: https://www.socialsecurity.org.bz/wp-content/uploads/2022/08/Self-Employed-Voluntary.pdf → URLError
+- Belize: https://bts.gov.bz/guide/business-tax-guide → URLError
+- Belize: https://beltraide.bz/belize-invest/why-belize/taxes-in-belize/ → URLError
+- Belize: https://bts.gov.bz → URLError
+- Saint Lucia: https://irdstlucia.gov.lc/images\Documents\Publications\Tax_Facts__Calculations_New_Regime_Version_09_01_26New2026.pdf → URLError
+- Saint Lucia: https://www.govt.lc/services/vat-registration → URLError
+- Saint Lucia: https://taxsummaries.pwc.com/saint-lucia → URLError
+- Saint Lucia: https://irdstlucia.gov.lc/index.php/ird-library/a-z-of-taxes → URLError
+- Saint Lucia: https://irdstlucia.gov.lc → URLError
+- Dominica: https://investdominica.com/doing-business/taxation/ → URLError
+- Dominica: https://dss.dm/faq/ → URLError
+- Dominica: https://ird.gov.dm/media-centre/vat-threshold-increase → URLError
+- Dominica: https://news.gov.dm/component/content/article/dominica-social-security-notice-changes-to-benefit-and-contribution-provisions?catid=29&Itemid=101 → URLError
+- Grenada: https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2025/dttl-tax-grenadahighlights-2025.pdf → URLError
+- Grenada: https://www.nisgrenada.org/ → URLError
+- Grenada: https://www.finance.gd/index.php/taxes/28-taxes/167-all-you-need-to-know-about-personal-income-tax → URLError
+- Saint Vincent and the Grenadines: https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2025/dttl-tax-stvincenthighlights-2025.pdf → URLError
+- Saint Vincent and the Grenadines: https://onenewsstvincent.com/2025/12/30/all-employers-and-employees-reminded-of-nis-increase-from-jan-1-2026/ → URLError
+- Saint Vincent and the Grenadines: https://ird.gov.vc/index.php/faqs → URLError
+- Antigua and Barbuda: https://headoffice-marketing-site-production-a7kpwu.laravel.cloud/antigua-and-barbuda/blog/antigua-and-barbuda-tax-forms → URLError
+- Antigua and Barbuda: https://assets.kpmg.com/content/dam/kpmg/bb/pdf/2023/01/Tax%20NewsFlash%20-%20Caribbean%20Payroll%20Withholding%20Changes%202023.pdf → URLError
+- Antigua and Barbuda: https://ird.gov.ag/wp-content/uploads/2020/06/Frequently_asked_questions_ABST.pdf → URLError
+- Saint Kitts and Nevis: https://www.expanship.com/kn/blog/st-kitts-and-nevis-tax-authority → URLError
+- Saint Kitts and Nevis: https://investstkitts.kn/?p=1656 → URLError
+- Cayman Islands: https://otp.gov.ky/web/dlp/pensions-investigation-unit → URLError
+- Cayman Islands: https://www.caymancompass.com/2026/04/20/pension-offenders-could-face-business-license-crackdown/ → URLError
+- British Virgin Islands: https://careyolsen.com/node/1526 → URLError
+- British Virgin Islands: https://www.celerypayroll.com/en/?p=23993 → URLError
+- Turks and Caicos Islands: https://www.visittci.com/life-and-business/investing/taxes → URLError
+- Anguilla: https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-anguillahighlights-2026.pdf → URLError
+- Anguilla: https://ird.gov.ai/Home/Faqs → URLError
+- Anguilla: https://ird.gov.ai/Content/documents/ISL%20Tax%20Brochure%20202010020112.pdf → URLError
+- Anguilla: https://ird.gov.ai → URLError
+- Montserrat: https://parliament.ms/wp-content/uploads/2026/05/Act-No.-20-of-2024-Income-and-Corporation-Tax-Amendment-Act-2024-For-Assent-23.07.2024-2.pdf → URLError
+- Montserrat: https://www.gov.ms/wp-content/uploads/2022/02/SRO-No.-6-of-2022-Self-Employed-Persons-Amendment-Regulations-.pdf → URLError
+- Montserrat: https://orbitax.com/news/country/article/Montserrat-Increases-Personal--56360 → URLError
+- Aruba: https://www.gobierno.aw/en/cost-of-doing-business → URLError
+- Aruba: https://orbitax.com/news/country/article/Aruba-Individual-Income-Tax-Br-58153 → URLError
+- Aruba: https://aru-www.bdo.global/en-gb/insights/tax-reform-2023-–-the-highlights → UnicodeEncodeError
+- Curaçao: https://www.curacaochronicle.com/post/unknown/curacao-tax-authority-launches-practical-guide-to-help-entrepreneurs-start-and-grow-their-businesses → URLError
+- Curaçao: https://orbitax.com/news/country/article/Curacao-Sets-Individual-Income-57640 → URLError
+- Suriname: https://rootz.tax/wp-content/uploads/2026/03/Rootz-Tax-Lawyers-Suriname-tax-country-guide-2026.pdf → URLError
+- Suriname: https://taxatlas.io/country/suriname → URLError
+- Haiti: https://dgi.gouv.ht/dgi_sev/declaration-definitive-impot-revenu/ → URLError
+- Haiti: https://genecohaiti.net/articles/micro-entreprise-en-haiti-le/ → URLError
+- Haiti: https://dgi.gouv.ht/dgi_sev/la-patente/ → URLError
+- Haiti: https://dgi.gouv.ht → URLError
+- Bonaire: https://www.belastingdienst-cn.nl/onderwerpen/belastingzaken-particulieren/inkomstenbelasting/tarieven-en-belastingvrije-bedragen-inkomstenbelasting → URLError
+- Bonaire: https://www.belastingdienst-cn.nl/onderwerpen/algemene-bestedingsbelasting-bedrijven/tarieven-abb → URLError
+- Bonaire: https://www.belastingdienst-cn.nl/site/binaries/site-content/collections/documents/belastingdienst/lh/tabellen-en-rekenregels-2026/rekenregels-2026/rekenregels-tabellen-lb-en-premies-2026.pdf → URLError
+- Bonaire: https://www.belastingdienst-cn.nl/onderwerpen/belastingzaken-bedrijven/loonheffing/gebruikelijk-loon → URLError
+- Bonaire: https://www.belastingdienst-cn.nl → URLError
+- Sint Maarten: https://www.sintmaartengov.org/Documents/Official%20Publications/AB%202025,%20no.%2025%20Bijlage%20I%20TABEL%20INKOMSTENBELASTING%202025.pdf → URLError
+- Sint Maarten: https://www.szv.sx/publicfiles/868/documents/2026%20SZV%20AOV%20AWW%20Amounts.pdf → URLError
+- Sint Maarten: https://www.szv.sx/publicfiles/868/documents/Check-Lists/SZV%20-%20Wage%20Limits%20&%20Premium_2024_April.pdf → URLError
+- Sint Maarten: https://www.chamberofcommerce.sx/?page_id=2413 → URLError
+- Sint Maarten: https://www.imf.org/-/media/Files/Publications/CR/2021/English/1SXMEA2021001.ashx → URLError
+- Sint Maarten: https://www.sintmaartengov.org → URLError
+- US Virgin Islands: https://bir.vi.gov/content/booklets/tax_structure.pdf → URLError
+- US Virgin Islands: https://chambers.com/content/item/6862 → URLError
+- US Virgin Islands: https://rivermate.com/guides/virgin-islands-us/taxes → URLError
+- US Virgin Islands: https://dlca.vi.gov/boardcertifications/steps/rearequirements/renewbusinesslicense.htm → URLError
+- US Virgin Islands: https://bir.vi.gov → URLError
+- República Dominicana: https://dgii.gov.do/publicacionesOficiales/bibliotecaVirtual/contribuyentes/isr/ISR%20Persona%20Fsica/1-Guia%209%20-%20ISR%20PF.pdf → URLError
+- República Dominicana: https://dgii.gov.do/publicacionesOficiales/bibliotecaVirtual/contribuyentes/rst/Documents/Guia%20de%20Regimen%20Simplificado%20de%20Tributacion%20(RST).pdf → URLError
+- República Dominicana: https://siemprealdia.co/republica-dominicana/derecho-laboral/topes-cotizables-para-seguridad-social/ → URLError
+- República Dominicana: https://dgii.gov.do → URLError
+- Puerto Rico: https://taxsummaries.pwc.com/Puerto-Rico/Corporate/Taxes-on-corporate-income → URLError
+- Puerto Rico: https://hacienda.pr.gov/node/5196 → URLError
+- Puerto Rico: https://hacienda.pr.gov → URLError
+- Cuba: https://www.directoriocubano.info/panorama/asi-seran-los-impuestos-para-las-mipymes-en-cuba/ → URLError
+- Cuba: https://www.periodicocubano.com/gaceta-oficial-publica-los-17-impuestos-que-se-cobraran-en-cuba-durante-el-2026/ → URLError
+- Cuba: https://www.mfp.gob.cu/ficheros/imgnoticias/pdf723.pdf → URLError
+- Cuba: https://www.onat.gob.cu → URLError
+
+## 3b. Sources that block automatic checks (open them by hand when you review the country)
+
+- none
+
+## 4. Figures still provisional
+
+- Jamaica (en): Company income tax rate (25% standard, from a tax summary; the TAJ page was not checked)
+- Jamaica (en): HEART/NSTA rule: the Trust states 3% once the monthly wage bill is above J$14,444; the 'three or more employees' condition is not on its page, and one payroll site gives J$292,300
+- Trinidad and Tobago (en): Budget 2027 (due in October 2026): personal allowance, tax bands and levies may change
+- Trinidad and Tobago (en): NIS for the self-employed: the NIBTT FAQ says the scheme does not yet cover them (this estimate includes it as a precaution); employees pay by earnings class, at 16.2% combined in 2026, reported to rise to 19.2% in January 2027
+- Trinidad and Tobago (en): Health Surcharge amount for the self-employed
+- Trinidad and Tobago (en): Business registration and incorporation fees
+- Trinidad and Tobago (en): The announced move from VAT to a sales tax, with no date found
+- Guyana (en): Whether the self-employed can deduct NIS from taxable income (one guide says yes, another says the GRA 2026 notice does not list it)
+- Guyana (en): Advance payment dates for the self-employed
+- Guyana (en): Business registration and incorporation fees
+- Barbados (en): VAT registration threshold: BDS$350,000 from 1 October 2026 (was BDS$200,000), per PwC, EY and KPMG on the March 2026 budget; some BRA pages may still show BDS$200,000, so confirm with the BRA
+- Barbados (en): Corporation tax: 9% since 2024 (5.5% for registered small businesses up to BDS$2 million) according to Parliament papers, while the BRA corporations page still shows the older sliding scale
+- Barbados (en): Business registration and incorporation fees
+- The Bahamas (en): Business licence and incorporation fees (the initial filing fee is about B$100)
+- The Bahamas (en): Date when self-employed National Insurance contributions are due
+- Belize (en): Social Security banded rates and weekly ceiling for employees and employers (the 7% rate and the BZ$55 to BZ$320 weekly range for the self-employed are confirmed by the Social Security Board)
+- Belize (en): Registration and trade licence fees
+- Belize (en): Annual return date
+- Saint Lucia (en): VAT registration threshold: EC$400,000 on most IRD pages, while one page still shows EC$180,000
+- Saint Lucia (en): National Insurance for the self-employed and corporation tax rate
+- Saint Lucia (en): Business registration fees
+- Dominica (en): Filing and payment dates (VAT returns are reported due by the 20th of the following month)
+- Dominica (en): Business registration fees (the figures found differ between sources)
+- Grenada (en): Top income tax rate: 28% above EC$60,000 in recent sources, 30% on an older Ministry of Finance page
+- Grenada (en): Filing and payment dates (income tax is payable within 90 days after the end of the financial year, according to the Ministry of Finance)
+- Grenada (en): Business registration fees
+- Saint Vincent and the Grenadines (en): Income tax allowance: EC$25,000 reported from 2025 by one source, EC$18,000 to EC$20,000 in others
+- Saint Vincent and the Grenadines (en): Business registration fees
+- Antigua and Barbuda (en): ABST standard rate: 17% in recent sources, 15% in older ones
+- Antigua and Barbuda (en): Business registration fees
+- Antigua and Barbuda (en): Education Levy on pay
+- Saint Kitts and Nevis (en): VAT registration threshold: EC$150,000 for goods and EC$96,000 for certain services in the sources found, none from the IRD itself
+- Saint Kitts and Nevis (en): Unincorporated business tax: the 4% rate and the monthly level that triggers it
+- Saint Kitts and Nevis (en): Business registration fees
+- Cayman Islands (en): Trade and business licence fee for your activity (the fee depends on the activity and the district; the Incentive Programme reduces it for eligible micro and small businesses)
+- Cayman Islands (en): Health insurance premium for your employees
+- British Virgin Islands (en): Trade licence fee for your activity (the Department of Trade says it depends on the category of business and on whether you are a BVIslander; no amounts found)
+- Turks and Caicos Islands (en): Business licence fee for your occupation (new legislation passed in January 2026; fee increases were announced for 2026)
+- Anguilla (en): Business licence fee for your activity
+- Montserrat (en): Business name registration fee
+- Aruba (en): Business licence fee for your activity
+- Aruba (en): Health insurance premium for the self-employed
+- Curaçao (en): Business licence fee for your activity
+- Suriname (en): Thresholds for 2027 (the 2024 to 2026 table is used)
+- Suriname (en): Business licence for your activity
+- Suriname (en): Social premiums for the self-employed
+- Haiti (en): Which commune group your town belongs to (the fixed patente of G 5,000, G 2,500 or G 1,250 is confirmed by the DGI)
+- Bonaire (en): Chamber of Commerce registration fee for your island (the figures found are for the European Netherlands, not for this island)
+- Bonaire (en): Business permit rules of your island government
+- Bonaire (en): ABB return due date (quarterly returns are confirmed by the tax office)
+- Sint Eustatius (en): Chamber of Commerce registration fee for your island (the figures found are for the European Netherlands, not for this island)
+- Sint Eustatius (en): Business permit rules of your island government
+- Sint Eustatius (en): ABB return due date (quarterly returns are confirmed by the tax office)
+- Saba (en): Chamber of Commerce registration fee for your island (the figures found are for the European Netherlands, not for this island)
+- Saba (en): Business permit rules of your island government
+- Saba (en): ABB return due date (quarterly returns are confirmed by the tax office)
+- Sint Maarten (en): 2026 income tax table (not found; the 2025 table is used, top rate 47.5% including the 25% surtax)
+- Sint Maarten (en): Self-employed premium rate (AOV/AWW) and health premium (AVBZ)
+- Sint Maarten (en): Profit tax return date: 30 June in one source, 31 March for the provisional return in another
+- US Virgin Islands (en): Business licence fee for your specific activity (the US$390 yearly renewal is on the DLCA site; the fee for a new licence depends on the activity)
+- US Virgin Islands (en): Territorial unemployment insurance rate for employers
+- US Virgin Islands (en): Economic Development Commission benefits
+- República Dominicana (es): Cotización de seguridad social del propietario (trabajador independiente)
+- República Dominicana (es): Tasa del seguro de riesgos laborales (entre 1.1 % y 1.3 % según la actividad)
+- República Dominicana (es): Tarifas de registro mercantil, nombre comercial y constitución de sociedad
+- República Dominicana (es): Fecha límite de la declaración anual del ISR de personas físicas (31 de marzo en unas fuentes, 120 días tras el cierre en otras)
+- República Dominicana (es): Reglamento del nuevo Régimen Simplificado de la Ley 30-26 (aún sin publicar en las fuentes encontradas)
+- Puerto Rico (es): Estado de la reforma contributiva de individuos (Proyecto del Senado 912): no aprobada en las fuentes encontradas
+- Puerto Rico (es): Tasa de la patente municipal de tu municipio
+- Puerto Rico (es): Tasas del seguro por desempleo y SINOT según tu patronal
+- Cuba (es): Impuesto sobre ingresos personales de los socios y de los trabajadores
+- Cuba (es): Fechas mensuales de declaración y pago
+- Cuba (es): Tarifas de autorización e inscripción
+- Haïti (fr): Le groupe de communes auquel appartient votre ville (la patente fixe de 5 000, 2 500 ou 1 250 gourdes est confirmée par la DGI)
+- Aruba (nl): Vergunningsleges voor jouw activiteit
+- Aruba (nl): Ziektekostenpremie voor zelfstandigen
+- Curaçao (nl): Vergunningsleges voor jouw activiteit
+- Suriname (nl): Grenzen voor 2027 (de tabel van 2024 tot en met 2026 wordt gebruikt)
+- Suriname (nl): Vergunning voor jouw activiteit
+- Suriname (nl): Sociale premies voor zelfstandigen
+- Bonaire (nl): Inschrijftarief van de Kamer van Koophandel voor jouw eiland (de gevonden bedragen gelden voor Europees Nederland, niet voor dit eiland)
+- Bonaire (nl): Vergunningsregels van jouw eilandbestuur
+- Bonaire (nl): Uiterste datum van de ABB-aangifte (kwartaalaangifte is bevestigd door de Belastingdienst)
+- Sint Eustatius (nl): Inschrijftarief van de Kamer van Koophandel voor jouw eiland (de gevonden bedragen gelden voor Europees Nederland, niet voor dit eiland)
+- Sint Eustatius (nl): Vergunningsregels van jouw eilandbestuur
+- Sint Eustatius (nl): Uiterste datum van de ABB-aangifte (kwartaalaangifte is bevestigd door de Belastingdienst)
+- Saba (nl): Inschrijftarief van de Kamer van Koophandel voor jouw eiland (de gevonden bedragen gelden voor Europees Nederland, niet voor dit eiland)
+- Saba (nl): Vergunningsregels van jouw eilandbestuur
+- Saba (nl): Uiterste datum van de ABB-aangifte (kwartaalaangifte is bevestigd door de Belastingdienst)
+- Sint Maarten (nl): Inkomstenbelastingtabel 2026 (niet gevonden; de tabel van 2025 wordt gebruikt, tophoogste tarief 47,5% inclusief de opslag van 25%)
+- Sint Maarten (nl): Premietarief voor zelfstandigen (AOV/AWW) en zorgpremie (AVBZ)
+- Sint Maarten (nl): Datum van de aangifte winstbelasting: 30 juni in één bron, 31 maart voor de voorlopige aangifte in een andere
+
+---
+Process: re-check the figures against the official source, update the country file, set `dataVerifiedOn`, run `node build_pages.js`, bump `VERSION` in `sw.js`, commit with a message starting "Data:", close this issue.
